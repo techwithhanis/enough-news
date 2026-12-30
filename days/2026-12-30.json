@@ -1,6 +1,6 @@
 {
  "day": "2026-12-30",
- "made": "2026-12-30T09:37:08.847Z",
+ "made": "2026-12-30T09:40:00.907Z",
  "title": "Enough News",
  "language": "en",
  "footer": "Made by Tech With Hanish https://techwithhanish.com/?utm_source=enough-news",
@@ -10,17 +10,17 @@
  "stories": [
   {
    "title": "Astronauts conduct third spacewalk to repair ISS cooling system",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5",
-   "source": "KRTV",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmVDMzVQY01iRGhPRk14cm1vd3BhQy03aHhwSDJDaXh6MXFpRUdSbl9wVHZZM1QtMktJTE9hMlFiWklwT3phYWFlWnplSnNUSlBPOGUyblFfZUExYmRNNlQyTlpmcXlMOEJkV3YteEVnMmI3bVRmcXROM0dMS3ZfMnN0bmNtRFFXZkhleE1wbE5NbzhBblo2b0tlQVFjaFQ4V2dsX3V5cEppbUk?oc=5",
+   "source": "KTVH",
    "date": 1798612773000,
    "text": "",
    "topic": "NASA",
    "outlets": [
-    "KRTV",
-    "Scripps News",
-    "23ABC News Bakersfield",
+    "KTVH",
+    "KOAA News 5",
     "WCPO 9 Cincinnati",
     "WTXL ABC 27 Tallahassee News",
+    "KRTV",
     "C-SPAN",
     "cbs19.tv",
     "France 24",
@@ -47,11 +47,11 @@
     "Good Morning America"
    ],
    "keys": [
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5",
-    "news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5",
-    "news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxPMmVDMzVQY01iRGhPRk14cm1vd3BhQy03aHhwSDJDaXh6MXFpRUdSbl9wVHZZM1QtMktJTE9hMlFiWklwT3phYWFlWnplSnNUSlBPOGUyblFfZUExYmRNNlQyTlpmcXlMOEJkV3YteEVnMmI3bVRmcXROM0dMS3ZfMnN0bmNtRFFXZkhleE1wbE5NbzhBblo2b0tlQVFjaFQ4V2dsX3V5cEppbUk?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxNUnhOSjh3RDBBbUc2bjBGeFZuUXRFQ2dwam1paVRfTkd2eHlsOGdUTGFCcGxFYjFNTDVNb0ZlSnlPc09kZ1U0bng0Ui1CQmVMckQ5SUpVOXprNTBoS3dDWXRpZHpZTVFVRkNUU1BmV1ZNNHlWRW95M09DakFtNlBGU0dYbkd5MElveF9pa3dFVW02VXZZOFZxVGE4aF9DNkM4VnVNSWJMNk44Tmc?oc=5",
     "news.google.com/rss/articles/CBMiqwFBVV95cUxNNk52SENfTDZfTDVjRVEwcU4wa01tLXhtUmNCM2lMYW03WDMyT25jV3ZEVlFlLVVqNGt4aEdrTlZoM2VCR1VaMlZBOWNLcEZVb183ZUt4VVVzME5Ob2V2MXlXN212Qi1ZcVF1M2k3Sy1mcFRWUXBOMC1FMWFqNG9xekM5WDNtcXRGUUI3TDhfX3U4aUJzMVRBZlo3djJ3Q3RSdDZSOWVXemVKTDQ?oc=5",
     "news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5",
     "news.google.com/rss/articles/CBMi3AFBVV95cUxQYVU5bnBSazM5emtXUE56U01jejMweFl3aUtTY3BuT3gtcEw2aUhyNW1wQktUendMWFhfYkEzN1JyYzBkTUM5VmU3aExxMFlzamJZNmlvRVNVN1c3VDdUQ3VjLXNncUFlMVhGNjhGOFZwVHF3WmNfUWRaTEZkZWZrcnNSWkVWR0M1SGNacjZzSjgtZHZ0eGQtcUZUbkx2emFNQ1dDUzVYNTlOUTgxbkRRTlJUUTVOMXNjeWQyZHhaSG43bndPd2V1NlpnOXJiWGVYYTBnQU5TQ1JWTzN6?oc=5",
     "news.google.com/rss/articles/CBMi4gFBVV95cUxOZjZ0N19nMTh4Ul9JMlNxR0V4ZGpESGZvLXphbUVIUlU3bmJuRjF6Q29KazV2X0kzOG1fdjA2QndSSXF6Wjk1SGdzZzhxOFdsRExSaXVxNXQ1N0lmanBVRnA2R1l2SEloNDNjR0V0TzlvYWgxME1ER3pDWjlrQjRudkNoMHVOQUsyYk5rdlFLVkhySi1jemhtcFVXTU5IbGVyNFdVU0lVV3ItWjRiNEtQYTY4eEhRcUxzTHNkWndaYnZ6TmctWWN3eDRjVXZNLTN6YWpGeS1ENU13Um9ERjNVN0dB?oc=5",
     "news.google.com/rss/articles/CBMiqwFBVV95cUxQUjlFODNOTEhwUFBRRGdveVhidzM4MldGbFptVWwtNVdza3JRT0djWFNQb0N6c0wyM1Q4WGFBc1ZpbzRjT3pKbW9ENnc2Rm56VFJieF90S1QtMkFYWVdHNFRhaW9EWHRfY1dLdVRfMHdJN21tZnI2em56RzBFTjlnWWpzSThyX0tXWmk1b1NidGZTNVAxMGMxekRMVWFfOFlHVkgzOXh0SnVDaFk?oc=5",
@@ -80,12 +80,8 @@
    ],
    "also": [
     {
-     "source": "Scripps News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5"
-    },
-    {
-     "source": "23ABC News Bakersfield",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5"
+     "source": "KOAA News 5",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUnhOSjh3RDBBbUc2bjBGeFZuUXRFQ2dwam1paVRfTkd2eHlsOGdUTGFCcGxFYjFNTDVNb0ZlSnlPc09kZ1U0bng0Ui1CQmVMckQ5SUpVOXprNTBoS3dDWXRpZHpZTVFVRkNUU1BmV1ZNNHlWRW95M09DakFtNlBGU0dYbkd5MElveF9pa3dFVW02VXZZOFZxVGE4aF9DNkM4VnVNSWJMNk44Tmc?oc=5"
     },
     {
      "source": "WCPO 9 Cincinnati",
@@ -94,6 +90,10 @@
     {
      "source": "WTXL ABC 27 Tallahassee News",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5"
+    },
+    {
+     "source": "KRTV",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5"
     }
    ],
    "points": null,
@@ -246,12 +246,14 @@
     "Palm Beach Daily News",
     "The Florida Times-Union",
     "Sarasota Herald-Tribune",
+    "AOL.com",
     "FOX 35 Orlando",
     "WESH",
     "TalkOfTitusville.com",
     "International Business Times UK",
-    "BBC",
-    "shattered.io"
+    "Space Coast Daily",
+    "shattered.io",
+    "BBC"
    ],
    "keys": [
     "news.google.com/rss/articles/CBMixwFBVV95cUxONHpEdUJYMXFiVWlfTjdGQm5UUHVYMWRDQVZTMDBtOUkxb2RLLXBWbExHQzhXUjdzb01CSERxWWVPaXdzQnFZbFVGT0ZEM3MwTW1WbElPX09YeTlaWGR0c1laTkFmZUc3SlE3VkE5MmlYeUNoM2NOUVBURTJHLXhCUERpU3VOR21uNGhnalVNRVljTnZaRUV2OTljN05XOW04UVdWNGJKVnp2VE1aUDJ3TWRwcmtzUnc5NXhtdnRWTm1HZGc4WVlz?oc=5",
@@ -262,12 +264,14 @@
     "news.google.com/rss/articles/CBMiqgFBVV95cUxNcFJqMVl1V3ZXeldMY2RtNmN2Z1o3ZHFsSG1LaW93SnRCRUdSNm1ERE02anl2dVRoTnZpVU1Db2Z1dHh5YmlReG9WTnFLYTQ1ZkJiOG9pRFFfbVhqQXhTVWJuUFcya2kwQzJDTXFLYXNoS1pXQnBtSEQycWhqVjVyVWY3TzZnSU04QXk0OWh3Z0c4eWtaYkFjLXluc04wZjNBQlFyTHdhX2c4Zw?oc=5",
     "news.google.com/rss/articles/CBMinAFBVV95cUxNZGFPMnhBU3hhUUhLdjhyRWRYOUlMc00zQmxzd3ZPZnBxODNJSndwa0xRWV8yMC15cklYaS1paHpjQkl5UGdFb0N0Vmhkanh6ZXduTzlJXzNxZDlzeUtHUVcxWC1sbG5BLVFTeld0d2xidlZoVThibVh3YlFUdjdpT05RSENNSlFYajZnTTU0ZjhWZUd6SGMtaDJLcGM?oc=5",
     "news.google.com/rss/articles/CBMimgFBVV95cUxQblJyOHpCWm9CMmdzWVNEdUhUWXpGYXlPdnRRY2FXQm9KQkNwNE1xMVk4OU1WeXpyQTJDZ2NLSXJJOENVZEg4WDJIMHZCRF9NXzJnNG13eC1SU1piMkIzYkg3Ujd4dl9QNDMzWVZ4dm5FdEZfaDdWbTgwNlJtSVFQVWNJaF9WdmVBV1gxMnhQYkdVZGJabF9jdWhB?oc=5",
+    "news.google.com/rss/articles/CBMiggFBVV95cUxNb2NXSzJGQlozZG9KUG14ZFhmSllVenlGRmhLU0hkaUE4c3BHRUxrelFZaUJzcFhSRURvOUdQNnF1SDVOLTlwcHZXTkV1X3FVd0swQ0NLNVh0YkFJMS1aNTBfMTBRNlhSWnh0WUUxREFkSkoyYVJsdklKTVhWZWc3bTBB?oc=5",
     "news.google.com/rss/articles/CBMinAFBVV95cUxOSHVWTWhFeGZ6NTFGamdZRkU4RlVCZER5anRmb3ZRMV9WNERQUW5MNnI1WHFkUlp6T204bFFmakdpSUowQzR5WW9OVkNYWnAxczFVeGx5UDRKUDlwbXRXTGJhUjVrRldKODF6anM0QkFtdGZHV2V4SDhpWHRzOXF5eEw2LS1mXzgzMlEzZ09BcUpwYzc2LVhKMWRtd07SAaIBQVVfeXFMUENGVjlNQnh5WURfRFkwNnhwcUFDOWU0SnRuY3hmMXp3azllQ0p4UFhNcHZnRXZFZDNRcmpGcGZxRkJMNndMNE1EbkRvZXZibzZRa014cGpMVGtqNkkyb0U5YUNLWjRwdEp3SFZpeXhZRFJNem93RGh5V3Z2XzJNVk14SGRhVGVSOWg2aDNobUlQRm91ZnI2SDdmcFozM3lZQW5B?oc=5",
     "news.google.com/rss/articles/CBMinAFBVV95cUxNWFhIcW43LTFQWmFvS1VienVhZUlYenVqSGpySEdhZVFlVjVURk9ZeENHcDZFRW5DdWE0S0liejBBTHY3MDZZbkNGQS1PeHBmTlRCMHN2SjdHaFdBZGh5MU9ycGlqMGFVYlNTTHlQRHdFZEtfcHJpT0Y1SDJXNWNXRlJnVHdyZVlFZ21KMndmUTRySUNTLW56YXp4aE4?oc=5",
     "news.google.com/rss/articles/CBMipgFBVV95cUxPdUVCS1ZaNDR6T2JBMm5wb0Jhc2kzclJJQklJeWN6Q25KVnFKdjRieXBKUFJTVmdmSFA4SlpUVVhyVF94UHRUVkRtbm1ieXppdTNCdzBNaXUxaU9DN3RFcWhaVkMtZkdIdzlhQlFfcXJra2ppam52bFZzMnpzQjB4MmhZSFZ4UWZJTUZ3YmV0Q3lwTV9pMkFRaXltTkc1dnpVcWlzUWtB?oc=5",
     "news.google.com/rss/articles/CBMiggFBVV95cUxOZ3VDUnExek5YSlotY0c0TDhjbWZWRkhua1l1WnlXRnlnaTFQc3ZydEJPel92Wjh0emlvdmE1MjBGeE1laXhaeU9DZDM1SG5wN2gyZWZnckY4OGNRQ2lURHRDa29oRjlKZ05EbHNCajNXVUM3ckwxTHFMRjRhYmRoTXdR?oc=5",
-    "news.google.com/rss/articles/CBMiW0FVX3lxTE1vNzZlYlJjWkdpTGdlWDBjSU5oU1BNZW5aelc1NFkxeVZjdXp1dUxWRHlySHViN1pVal9mbVB2NEdra1R2NFU1NmFkc3ZKTjdNTmQ0MF9kbjE0Zlk?oc=5",
-    "news.google.com/rss/articles/CBMihwFBVV95cUxOZTZ0cVBtSXRJTTJqdDRydXdhYW0yTU1yYlgteEUtdnRpeE50aXdSbWRwMjUzSFJtMFVIc1pTYk10ZFgwaXktT0hUMFFfVFdZb2dyeVAyNkx3ZDhac011NHBGWmFoOTZscUZ6VXkwbEVZWUJlcVk3MVhZT0ZmWkVhbHVLcjhjR28?oc=5"
+    "news.google.com/rss/articles/CBMi0wFBVV95cUxPNkxsRFlVZ3ZadlVEcnVLczhyaG1jOGdxZl82UDg0YVRUM1dKaEZlRHhyd25VTnZtdTFoUkRmT2RmOXVyMDhOUnhYS0h0WjFYdjc1Ni13VFEtUi1UeVNpekhZLWtVUVo4MzNPN0NERUMyaWpfMldobVVHMjVlWjFTcnlkLV95eWRjVFU3ZGFUZzNzQ1l3UmtXRWc3NV9jNUQtVTNwNDBzWDJEUGwtbmllM0tPcE9xMGdaVDZMLXkzeTZZMnZ6LTNEWXFwdDlMMUl4YWpF?oc=5",
+    "news.google.com/rss/articles/CBMihwFBVV95cUxOZTZ0cVBtSXRJTTJqdDRydXdhYW0yTU1yYlgteEUtdnRpeE50aXdSbWRwMjUzSFJtMFVIc1pTYk10ZFgwaXktT0hUMFFfVFdZb2dyeVAyNkx3ZDhac011NHBGWmFoOTZscUZ6VXkwbEVZWUJlcVk3MVhZT0ZmWkVhbHVLcjhjR28?oc=5",
+    "news.google.com/rss/articles/CBMiW0FVX3lxTE1vNzZlYlJjWkdpTGdlWDBjSU5oU1BNZW5aelc1NFkxeVZjdXp1dUxWRHlySHViN1pVal9mbVB2NEdra1R2NFU1NmFkc3ZKTjdNTmQ0MF9kbjE0Zlk?oc=5"
    ],
    "also": [
     {
@@ -341,10 +345,10 @@
    "discussion": null
   },
   {
-   "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-   "url": "https://pentester.ca/blog/troomi",
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
    "source": "Hacker News",
-   "date": 1798612817000,
+   "date": 1798581722000,
    "text": "",
    "topic": "security",
    "outlets": [
@@ -353,19 +357,19 @@
     "news.lavx.hu"
    ],
    "keys": [
-    "pentester.ca/blog/troomi",
-    "news.google.com/rss/articles/CBMitwFBVV95cUxPQm5xa2N1eEQta2gxbDNua3pER0dKTTFTeUNDc0poQkIyQTJvd1czSGwtQXFiajZ0VkhyeVNmZTd3RnlSZjFSWkdXd0FMSFlELVdvSjhiczFXY0dJRHdRejRRMHdjallLUkNZRmJ5c2lIdWF2YmQ2MkZybGJhbHYzU0twaWJwbFNxa0dJRUt0Z2NrdV9BdkZnY0cxaXJ4WWVfRWlRdFpWZm0yVXZBQzFuVk5qSUJLdDQ?oc=5"
+    "openwall.com/lists/oss-security/2026/12/29/9",
+    "news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
    ],
    "also": [
     {
      "source": "news.lavx.hu",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQm5xa2N1eEQta2gxbDNua3pER0dKTTFTeUNDc0poQkIyQTJvd1czSGwtQXFiajZ0VkhyeVNmZTd3RnlSZjFSWkdXd0FMSFlELVdvSjhiczFXY0dJRHdRejRRMHdjallLUkNZRmJ5c2lIdWF2YmQ2MkZybGJhbHYzU0twaWJwbFNxa0dJRUt0Z2NrdV9BdkZnY0cxaXJ4WWVfRWlRdFpWZm0yVXZBQzFuVk5qSUJLdDQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
     }
    ],
-   "points": 201,
+   "points": 244,
    "pointsFrom": "Hacker News",
-   "comments": 69,
-   "discussion": "https://news.ycombinator.com/item?id=51108351"
+   "comments": 39,
+   "discussion": "https://news.ycombinator.com/item?id=51109304"
   },
   {
    "title": "SpiceJet extends suspension of scheduled flight operations till January 21 amid financial distress",
@@ -488,31 +492,30 @@
    "discussion": null
   },
   {
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "source": "Hacker News",
-   "date": 1798581722000,
+   "title": "Huawei openPangu releases five Ascend engineering reports with code",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjd4ZGQ2dS1HYlNuVlJIMUp2SnhZMUc1SFpVd0NfZHpCMjhmVFBCcVIwYVZFMmZmZlJXeVBIYUhOaHhUMldMVlByZllrM1B5OTFRT2NyNU1ITzhmTFRoVzVaV3NHTTZfVDdPZ0g0ZHBwRFJhSXZFRlFIcDN0TURJQnJPU3gwa3R1eW11S1NRTVhtZXZfMTZURXF4Nko?oc=5",
+   "source": "news.lavx.hu",
+   "date": 1798605956000,
    "text": "",
-   "topic": "security",
+   "topic": "open source",
    "outlets": [
-    "Hacker News",
-    "Lobsters",
-    "news.lavx.hu"
+    "news.lavx.hu",
+    "Pandaily"
    ],
    "keys": [
-    "openwall.com/lists/oss-security/2026/12/29/9",
-    "news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
+    "news.google.com/rss/articles/CBMinAFBVV95cUxPdjd4ZGQ2dS1HYlNuVlJIMUp2SnhZMUc1SFpVd0NfZHpCMjhmVFBCcVIwYVZFMmZmZlJXeVBIYUhOaHhUMldMVlByZllrM1B5OTFRT2NyNU1ITzhmTFRoVzVaV3NHTTZfVDdPZ0g0ZHBwRFJhSXZFRlFIcDN0TURJQnJPU3gwa3R1eW11S1NRTVhtZXZfMTZURXF4Nko?oc=5",
+    "news.google.com/rss/articles/CBMilgFBVV95cUxQWlg3TTg4dHNyWjRyVUYwVktyRGIwSkhDdE1nYnVBWEZuR0lhelJwNTU0Wmo4N2lKdXh0ZHNVazVjZzlKaGFyZTZfSmE0cV9iYVBhODVQaDA5SENEVnhJWFBXWkdYMlJoc2VVUWhPMXN0MzA3U2k1MFFHdTZ6OUhfS1M5dzVuTlNYV19icnBpMlM0NUxpa2c?oc=5"
    ],
    "also": [
     {
-     "source": "news.lavx.hu",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
+     "source": "Pandaily",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlg3TTg4dHNyWjRyVUYwVktyRGIwSkhDdE1nYnVBWEZuR0lhelJwNTU0Wmo4N2lKdXh0ZHNVazVjZzlKaGFyZTZfSmE0cV9iYVBhODVQaDA5SENEVnhJWFBXWkdYMlJoc2VVUWhPMXN0MzA3U2k1MFFHdTZ6OUhfS1M5dzVuTlNYV19icnBpMlM0NUxpa2c?oc=5"
     }
    ],
-   "points": 244,
-   "pointsFrom": "Hacker News",
-   "comments": 39,
-   "discussion": "https://news.ycombinator.com/item?id=51109304"
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
   }
  ],
  "failed": [],
