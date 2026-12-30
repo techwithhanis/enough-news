@@ -28,6 +28,6 @@ test("saves the day even when somebody pushes at the same moment, and to the sam
   put(join(root, "robot"), "days/world.json", "[3]\n");
   put(join(root, "robot"), "days/2026-12-30.json", "{}\n");
   assert.equal(run(join(root, "robot"), "bash", SAVE), "");
-  assert.equal(run(root, "git", "--git-dir=home.git", "log", "--format=%s"), "News for 2026-12-30\nsecond\nfirst\n");
+  assert.equal(run(root, "git", "--git-dir=home.git", "log", "--format=%s"), "News for 2026-12-30 [skip ci]\nsecond\nfirst\n");
   assert.equal(run(root, "git", "--git-dir=home.git", "show", "main:days/world.json"), "[3]\n");
 });
