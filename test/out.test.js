@@ -31,7 +31,8 @@ test("every language says everything", () => {
   const names = Object.keys(LABELS.en).sort();
   for (const [language, say] of Object.entries(LABELS)) {
     assert.deepEqual(Object.keys(say).sort(), names, language);
-    for (const name of names) assert.deepEqual(say[name].match(/\{\w\}/g)?.sort() ?? [], LABELS.en[name].match(/\{\w\}/g)?.sort() ?? [], `${language}.${name}`);
+    assert.deepEqual(Object.keys(say.regions).sort(), Object.keys(LABELS.en.regions).sort());
+    for (const name of names) if (name !== "regions") assert.deepEqual(say[name].match(/\{\w\}/g)?.sort() ?? [], LABELS.en[name].match(/\{\w\}/g)?.sort() ?? [], `${language}.${name}`);
   }
   assert.match(page(day({ language: "ur" })), /<html lang="ur" dir="rtl">/);
   assert.match(page(day({ language: "hi" })), /बस, इतना काफ़ी है।/);

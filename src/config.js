@@ -1,6 +1,6 @@
 // Reads news.txt: one plain file that says what you care about.
 
-export const DEFAULTS = { stories: 10, hours: 24, language: "en", timezone: "UTC", title: "Enough News", footer: "", issue: false };
+export const DEFAULTS = { stories: 10, hours: 24, language: "en", timezone: "UTC", title: "Enough News", footer: "", world: false, issue: false };
 
 const HEADINGS = {
   "i care about": "topics", topics: "topics", interests: "topics",
@@ -52,6 +52,6 @@ export function readConfig(text) {
     problems.push(`I don't know the language "${config.language}". It should be a short code such as en, hi or es.`);
     config.language = "en";
   }
-  if (!config.sources.length) problems.push('There is nothing under "Read from:". Add a feed address, or a line that says hackernews.');
+  if (!config.sources.length) problems.push('There is nothing under "Read from:". Add a feed address, or a line such as country: India.');
   return { config, problems };
 }

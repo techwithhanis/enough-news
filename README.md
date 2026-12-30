@@ -1,12 +1,12 @@
-# Enough News: a daily news digest that ends
+# Enough News: a daily news digest that ends, with news from 150+ countries
 
 [![test](https://github.com/techwithhanis/enough-news/actions/workflows/test.yml/badge.svg)](https://github.com/techwithhanis/enough-news/actions/workflows/test.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-0f5f43)](LICENSE)
 
-**The ten stories worth your time today. Then it stops.** Enough News reads your RSS feeds, Hacker News, Google News, Mastodon, Bluesky, Telegram and more, puts every report of the same event together, and makes you one page each morning. No API key, no server, no account, no infinite scroll.
+**The ten stories worth your time today. Then it stops.** Enough News reads your RSS feeds, Hacker News, Google News, Mastodon, Bluesky, Telegram and more, puts every report of the same event together, and makes you one page each morning. A second page has the biggest story from each country in the world. No API key, no server, no account, no infinite scroll.
 
-<img src="docs/preview.png" width="100%" alt="Three phone screens: the day's stories with the reason each was picked, the green ending that says That's enough, and the same page in Hindi">
+<img src="docs/preview.png" width="100%" alt="Three phone screens: the day's stories with the reason each was picked, one story from each country with a search box, and the green ending that says That's enough">
 
-[**See today's page**](https://techwithhanis.github.io/enough-news/) · [Get your own](#get-your-own-page) · [Sources](#where-it-can-read-from) · [How it picks](#how-it-picks) · [FAQ](#faq)
+[**See today's page**](https://techwithhanis.github.io/enough-news/) · [**News from every country**](https://techwithhanis.github.io/enough-news/world.html) · [Get your own](#get-your-own-page) · [Sources](#where-it-can-read-from) · [How it picks](#how-it-picks) · [FAQ](#faq)
 
 Try it now in a terminal, with nothing to install:
 
@@ -18,6 +18,7 @@ npx github:techwithhanis/enough-news
 
 - **It ends.** Ten stories, a count of how many are left, and a last screen that lets you go.
 - **One event, one story.** On 30 December 2026 it folded 32 reports of the same spacewalk into a single line. You see the headline, "32 places have it", and links to the others.
+- **The whole world, by name.** Write `country: Kenya` or `country: Bolivia` and its news joins your ten. Write `world yes` and you get a page with one story per country: 152 countries and territories on 30 December 2026, from Mongolia to the Solomon Islands.
 - **It says why.** "You asked for privacy · 4 places have it · 490 points on Hacker News." No mystery algorithm.
 - **No AI needed.** Plain rules you can read pick the stories. If you want a sentence on why each one matters, plug in any AI service, and if that service is down the news still comes out.
 - **One file to change.** It is called `news.txt` and it is written in plain words.
@@ -62,6 +63,7 @@ On a computer, `npx github:techwithhanis/enough-news init` writes both files for
 | --- | --- |
 | `https://…` | Any RSS or Atom feed |
 | `hackernews`, `lobsters` | The front page, with points |
+| `country: Kenya` | News about any of 225 countries and territories, from papers all over the world |
 | `google: electric cars` | Google News for those words, from the last day |
 | `mastodon: #linux` or `mastodon: @name@server` | A tag or a person |
 | `bluesky: @name.bsky.social` | A person's posts |
@@ -84,6 +86,18 @@ If a source fails, the others still come out, and the page tells you which one f
 ## Make it yours
 
 Under `Settings:` you can also write `title My morning`, `hours 48`, and `footer` followed by your own line. An address in it becomes a link.
+
+## News from every country
+
+Add one line under `Settings:`
+
+```
+world yes
+```
+
+and your site gets a `world.html` page with the biggest story from each country, a search box, and `world.json` for your own code.
+
+The news comes from [the GDELT Project](https://www.gdeltproject.org/), which reads papers across the world and publishes what it read every fifteen minutes. Enough News takes 24 of those files, works out which country each headline is really about, and picks the one most papers carry. No key, and nobody is asked 200 questions. When a small country is not in the news today, its last story stays for up to a week, with its date.
 
 ## Languages
 
@@ -129,11 +143,15 @@ Horizon does much more, and if you want an AI editor that researches each story,
 
 - **It doesn't understand the news.** It matches words and counts. Now and then it will pick something dull or keep two reports of one event apart. [Send us the headlines](https://github.com/techwithhanis/enough-news/issues/new/choose) when it does.
 - **Reddit mostly refuses readers without a login.** When it does, the page says so. We don't go around it.
+- **World news is English-language papers for now**, so a headline about Peru may come from a paper in Brazil or Britain, and some small countries are missing on any one day. Which country a story is about is worked out by rules, and they are sometimes wrong.
 - **X, Facebook and Instagram** have no open way in, so they are not here.
 - Some sites block requests from GitHub's servers. You will see "won't let us in" next to their name.
 - GitHub sometimes starts scheduled runs late, by minutes or more.
 
 ## FAQ
+
+**Where can I get news from every country for free, without an API?**
+[Here, every morning](https://techwithhanis.github.io/enough-news/world.html). You can also run your own copy or read [`world.json`](https://techwithhanis.github.io/enough-news/world.json).
 
 **Is there a free daily news digest without an API key?**
 Yes, this is one. It runs on GitHub Actions, which is free for public repositories.
@@ -160,6 +178,8 @@ Bad picks, new languages and new sources are all welcome. See [CONTRIBUTING.md](
 ## Credits
 
 Want something like this built for your business? [Tell us your idea](https://techwithhanish.com/?utm_source=github&utm_medium=readme&utm_campaign=enough-news).
+
+World news from [the GDELT Project](https://www.gdeltproject.org/).
 
 Made by **Shilpa Rani**, founder of [Tech With Hanish](https://techwithhanish.com), a software team that builds web, desktop, Android and iOS apps. [MIT licensed](LICENSE).
 

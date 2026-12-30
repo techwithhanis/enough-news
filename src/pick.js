@@ -124,6 +124,9 @@ function interest(story, topics) {
     else if (topic.words.length > 1 && topic.words.every((word) => both.has(word))) score = 0.45;
     if (score > best.score) best = { score, topic: topic.name };
   }
+  // A source like "country: Kenya" is a wish too.
+  const asked = story.reports.find((r) => r.asked)?.asked;
+  if (asked && best.score < 0.7) best = { score: 0.7, topic: asked };
   return best;
 }
 

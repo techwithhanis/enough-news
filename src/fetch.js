@@ -5,22 +5,23 @@ const MOST = 6_000_000;
 
 export class Unreachable extends Error {}
 
-async function readBody(response) {
+async function readBody(response, raw) {
   const reader = response.body?.getReader();
-  if (!reader) return "";
+  if (!reader) return raw ? Buffer.alloc(0) : "";
   const parts = [];
   let size = 0;
   for (;;) {
     const { done, value } = await reader.read();
     if (done) break;
     size += value.length;
-    if (size > MOST) {
+    if (size > (raw ? 4 * MOST : MOST)) {
       await reader.cancel();
       throw new Unreachable("is far too big");
     }
     parts.push(value);
   }
   const bytes = Buffer.concat(parts);
+  if (raw) return bytes;
   const named = `${response.headers.get("content-type") ?? ""} ${bytes.subarray(0, 200).toString("latin1")}`.match(/(?:charset|encoding)\s*=\s*["']?([\w-]+)/i)?.[1];
   try {
     return new TextDecoder(named ?? "utf-8").decode(bytes);
@@ -48,13 +49,13 @@ export function fetcher({ timeout = 12_000, patience = 8_000, perHost = 2, fetch
     else site.busy--;
   };
 
-  async function attempt(url, site) {
+  async function attempt(url, site, raw) {
     for (let tries = 0; ; tries++) {
       if (site.closed) throw new Unreachable(site.closed);
       let response;
       try {
         response = await fetch(url, { headers: { "user-agent": AGENT, accept: "application/rss+xml, application/atom+xml, application/json, text/html;q=0.8, */*;q=0.5" }, signal: AbortSignal.timeout(timeout), redirect: "follow" });
-        if (response.ok) return { text: await readBody(response), url: response.url || url };
+        if (response.ok) return { [raw ? "bytes" : "text"]: await readBody(response, raw), url: response.url || url };
       } catch (error) {
         if (error instanceof Unreachable) throw error;
         if (tries) throw new Unreachable(error.name === "TimeoutError" ? "took too long" : "did not answer");
@@ -77,11 +78,11 @@ export function fetcher({ timeout = 12_000, patience = 8_000, perHost = 2, fetch
     }
   }
 
-  return async (url) => {
+  return async (url, { bytes = false } = {}) => {
     const site = host(url);
     await enter(site);
     try {
-      return await attempt(url, site);
+      return await attempt(url, site, bytes);
     } finally {
       leave(site);
     }

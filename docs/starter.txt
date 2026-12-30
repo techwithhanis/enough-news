@@ -25,8 +25,12 @@ google: open source
 google: NASA
 devto: webdev
 mastodon: #opensource
+# Any country works, by name. Take away the # to try it:
+# country: Kenya
 
 Settings:
 stories 10
 hours 24
 language en
+# This adds a page with one story from each country:
+# world yes

@@ -1,5 +1,6 @@
 // Every place news can come from. Each one turns a line of news.txt into an
 // address to fetch and a way to read what comes back.
+import { findCountry, countryName } from "./world.js";
 import { plain, readFeed, absolute, date } from "./feeds.js";
 
 const enc = encodeURIComponent;
@@ -101,18 +102,27 @@ export function source(line, language = "en") {
   if (/^https?:\/\//i.test(line)) return { line, ...feed(new URL(line).href) };
   const [, kind, rest = ""] = line.match(/^([a-z]+)\s*(?::\s*(.*))?$/i) ?? [];
   const make = Object.hasOwn(KINDS, kind?.toLowerCase() ?? "") && KINDS[kind.toLowerCase()];
-  if (!make) throw new Error(`is not something I can read from. Use a feed address, or one of: ${Object.keys(KINDS).join(", ")}`);
+  if (!make) throw new Error(`is not something I can read from. Use a feed address, or one of: country, ${Object.keys(KINDS).join(", ")}`);
   const value = rest.trim();
   if (!value && !["hackernews", "lobsters", "devto"].includes(kind.toLowerCase())) throw new Error(`needs something after it, such as ${kind}: linux`);
   return { line, ...make(value, language) };
 }
 
+const COUNTRY = /^country\s*:\s*(.+)$/i;
+
 /** Reads every source. One that fails is reported and never stops the others. */
-export async function collect(lines, get, { language, now = Date.now() } = {}) {
+export async function collect(lines, get, { language, now = Date.now(), world } = {}) {
   const failed = [];
   const lists = await Promise.all(
     [...new Set(lines)].map(async (line) => {
       try {
+        const [, place] = line.match(COUNTRY) ?? [];
+        if (place) {
+          const code = findCountry(place, language);
+          if (!code) throw new Error("is not a country I know. Try its English name");
+          const name = countryName(code, language);
+          return (await world()).filter((item) => item.country === code).map(({ country, sure, ...item }) => ({ ...item, asked: name, line }));
+        }
         const from = source(line, language);
         const { text, url } = await get(from.url);
         let items;

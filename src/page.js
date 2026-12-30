@@ -2,11 +2,11 @@
 import { labels, fill, reasons, RTL } from "./labels.js";
 
 export const escape = (text) => String(text).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const link = (url, text, attributes = "") => `<a href="${escape(url)}"${attributes}>${escape(text)}</a>`;
+export const link = (url, text, attributes = "") => `<a href="${escape(url)}"${attributes}>${escape(text)}</a>`;
 
 export const longDate = (day, language) => new Intl.DateTimeFormat(language, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }).format(new Date(`${day}T12:00:00Z`));
 
-const STYLE = `
+export const STYLE = `
 :root{--paper:#f4f7f0;--ink:#12241b;--soft:#52665a;--rule:#cfdacb;--hot:#c8390f;--end:#0f5f43;--end-ink:#f4f7f0}
 @media(prefers-color-scheme:dark){:root{--paper:#101914;--ink:#e6efe6;--soft:#9db1a4;--rule:#2b3b32;--hot:#ff8a61;--end:#0c4a35}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
@@ -33,6 +33,7 @@ li.read h2,li.read .text,li.read .reasons{opacity:.5}
 #end p{margin:0;font-size:19px;max-width:34ch}
 #end a{color:inherit;text-underline-offset:4px}
 #end .small{font-size:15px;margin-top:40px;max-width:none;line-height:1.9;overflow-wrap:anywhere}
+#end .world{font-size:19px;font-weight:700}
 #end nav a{display:inline-block;padding:8px 0;margin-inline-end:18px}
 :focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 :lang(ur){line-height:2}:lang(hi) h1,:lang(pa) h1,:lang(ur) h1,:lang(hi) .big,:lang(pa) .big{line-height:1.3;letter-spacing:0}:lang(ur) h1,:lang(ur) h2,:lang(ur) .big{line-height:1.9;letter-spacing:0}
@@ -62,7 +63,7 @@ ${more.length ? `<p class="more">${more.join(" ")}</p>` : ""}</li>`;
 }
 
 /** Your own line at the bottom. An address in it becomes a link. */
-const footer = (text) => text.split(/(https?:\/\/\S+)/).map((part, i) => (i % 2 && URL.canParse(part) ? link(part, new URL(part).host) : escape(part))).join("");
+export const footer = (text) => text.split(/(https?:\/\/\S+)/).map((part, i) => (i % 2 && URL.canParse(part) ? link(part, new URL(part).host) : escape(part))).join("");
 
 export function page(day, { days = [], home = "./", address = "" } = {}) {
   const { language, title, stories, read, failed } = day;
@@ -88,6 +89,7 @@ ${address ? `<link rel="canonical" href="${escape(address)}"><meta property="og:
 ${stories.map((story) => item(story, language)).join("\n")}
 </ol></main>
 <footer id="end"><div class="inner"><p class="big">${escape(say.enough)}</p><p>${escape(say.after)}</p>
+${day.world ? `<p class="small world"><a href="${home}world.html">${escape(fill(say.worldLink, { n: number(day.world) }))}</a></p>` : ""}
 ${days.length > 1 ? `<nav class="small" aria-label="${escape(say.earlier)}">${escape(say.earlier)}<br>${days.filter((d) => d !== day.day).slice(0, 14).map((d) => link(`${home}${d}.html`, longDate(d, language))).join("")}</nav>` : ""}
 ${failed.length ? `<p class="small">${escape(say.failed)}: ${failed.map((f) => `${escape(f.line)} (${escape(f.why)})`).join(", ")}</p>` : ""}
 <p class="small"><a href="${home}feed.xml">RSS</a> &nbsp; <a href="${home}latest.json">JSON</a> &nbsp; <a href="https://github.com/techwithhanis/enough-news">Enough News</a></p>
@@ -111,7 +113,7 @@ ${items.map(({ day, story }) => `<item><title>${escape(story.title)}</title><lin
 export const sitemap = (days, address) => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>${escape(address)}</loc><lastmod>${days[0].day}</lastmod></url>
-${days.map(({ day }) => `<url><loc>${escape(address)}${day}.html</loc><lastmod>${day}</lastmod></url>`).join("\n")}
+${days[0].world ? `<url><loc>${escape(address)}world.html</loc><lastmod>${days[0].day}</lastmod></url>\n` : ""}${days.map(({ day }) => `<url><loc>${escape(address)}${day}.html</loc><lastmod>${day}</lastmod></url>`).join("\n")}
 </urlset>
 `;
 

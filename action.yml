@@ -1,5 +1,5 @@
 name: Enough News
-description: "A daily news digest from RSS, Hacker News and more: ten stories, picked for you, on your own page. No API key."
+description: "A daily news digest: ten stories picked for you, and one from each of 150 countries, on your own page. No API key."
 author: Shilpa Rani, Tech With Hanish
 branding: { icon: coffee, color: green }
 inputs:
