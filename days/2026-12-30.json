@@ -1,9 +1,10 @@
 {
  "day": "2026-12-30",
- "made": "2026-12-30T07:13:39.594Z",
+ "made": "2026-12-30T07:15:48.880Z",
  "title": "Enough News",
  "language": "en",
- "read": 336,
+ "footer": "Made by Tech With Hanish https://techwithhanish.com/?utm_source=enough-news",
+ "read": 335,
  "hidden": 0,
  "repeated": 0,
  "stories": [
@@ -17,14 +18,14 @@
    "outlets": [
     "Hacker News",
     "MLQ.ai",
-    "Emergent",
-    "AI Weekly"
+    "AI Weekly",
+    "Emergent"
    ],
    "keys": [
     "github.com/simeronAI/marlin",
     "news.google.com/rss/articles/CBMiiwFBVV95cUxOT1BnXzdfc0QyNWRQazN6akRNb0EwN0JrQm5SNmVUN3l3Q2V0Y3c1aFpyUXhWU01ZamMyMEI0TmZUVmhCNnYwdS1uLUx3Y3ZUSlVxUFJONHdkaWhGbjdFUFo5ck5YTjRwVnlLYml1N1BJbGF2VV9CSG1fblF2Snd5aTJvclV2aHpRWHZj?oc=5",
-    "news.google.com/rss/articles/CBMiekFVX3lxTE4zZk9UNUZ1LXQzcGp3WWM4cHZKN2oxaEVxdFRpcWVCbUpBTHhyekQtN0xLN3hsZHgxLXR5SFZCMmNfbzNGdDlZbFVoOFFhZ3RKNGItTU5ldHpOdTRHTHpZSXZQRGJ5Y1lsY0RYX0pHLXptYjRiTUdvT1J3?oc=5",
-    "news.google.com/rss/articles/CBMiogFBVV95cUxQd2FnZGpBaVVOS1EyQ1JNbGVFNXJSOFFzVjZEa3U0a2hlZW1NQmdwNnJyOFdBdlRxVXduVjBLMFJOalBzOW9OM09DVlE4ZmNUQ2dCWmM2dG1VQ3d1X2cyeUhLeVVyTktpb1BHaDkxakdTLTB0OUpuTHdyZGUyS0YxSU5IREFWeldPalJtVV9heG9PbGdlLWx1QllHem5FTFkzc2c?oc=5"
+    "news.google.com/rss/articles/CBMiogFBVV95cUxQd2FnZGpBaVVOS1EyQ1JNbGVFNXJSOFFzVjZEa3U0a2hlZW1NQmdwNnJyOFdBdlRxVXduVjBLMFJOalBzOW9OM09DVlE4ZmNUQ2dCWmM2dG1VQ3d1X2cyeUhLeVVyTktpb1BHaDkxakdTLTB0OUpuTHdyZGUyS0YxSU5IREFWeldPalJtVV9heG9PbGdlLWx1QllHem5FTFkzc2c?oc=5",
+    "news.google.com/rss/articles/CBMiekFVX3lxTE4zZk9UNUZ1LXQzcGp3WWM4cHZKN2oxaEVxdFRpcWVCbUpBTHhyekQtN0xLN3hsZHgxLXR5SFZCMmNfbzNGdDlZbFVoOFFhZ3RKNGItTU5ldHpOdTRHTHpZSXZQRGJ5Y1lsY0RYX0pHLXptYjRiTUdvT1J3?oc=5"
    ],
    "also": [
     {
@@ -32,31 +33,32 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1BnXzdfc0QyNWRQazN6akRNb0EwN0JrQm5SNmVUN3l3Q2V0Y3c1aFpyUXhWU01ZamMyMEI0TmZUVmhCNnYwdS1uLUx3Y3ZUSlVxUFJONHdkaWhGbjdFUFo5ck5YTjRwVnlLYml1N1BJbGF2VV9CSG1fblF2Snd5aTJvclV2aHpRWHZj?oc=5"
     },
     {
-     "source": "Emergent",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZk9UNUZ1LXQzcGp3WWM4cHZKN2oxaEVxdFRpcWVCbUpBTHhyekQtN0xLN3hsZHgxLXR5SFZCMmNfbzNGdDlZbFVoOFFhZ3RKNGItTU5ldHpOdTRHTHpZSXZQRGJ5Y1lsY0RYX0pHLXptYjRiTUdvT1J3?oc=5"
-    },
-    {
      "source": "AI Weekly",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2FnZGpBaVVOS1EyQ1JNbGVFNXJSOFFzVjZEa3U0a2hlZW1NQmdwNnJyOFdBdlRxVXduVjBLMFJOalBzOW9OM09DVlE4ZmNUQ2dCWmM2dG1VQ3d1X2cyeUhLeVVyTktpb1BHaDkxakdTLTB0OUpuTHdyZGUyS0YxSU5IREFWeldPalJtVV9heG9PbGdlLWx1QllHem5FTFkzc2c?oc=5"
+    },
+    {
+     "source": "Emergent",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZk9UNUZ1LXQzcGp3WWM4cHZKN2oxaEVxdFRpcWVCbUpBTHhyekQtN0xLN3hsZHgxLXR5SFZCMmNfbzNGdDlZbFVoOFFhZ3RKNGItTU5ldHpOdTRHTHpZSXZQRGJ5Y1lsY0RYX0pHLXptYjRiTUdvT1J3?oc=5"
     }
    ],
-   "points": 500,
+   "points": 502,
    "pointsFrom": "Hacker News",
    "comments": 126,
    "discussion": "https://news.ycombinator.com/item?id=51105330"
   },
   {
    "title": "NASA prepares for Artemis III moon mission in 2027. See photos",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5",
-   "source": "Palm Beach Daily News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1zb3lrZmhmNkZ1S19xaW1fSTA2cFE0UlFsSGdkZmluMnRxNWtJemEtTFVKaUR0bE9Na1NFalZVMHd5X1kzQmo4NFV2SmRDRzlIb05OSG1fQ3loT1Rxby1UXzQ2LWY5QkFOR3dZTWQ2SjN2RURaYUxVQW5VTW90UWpWRFk2eHdYVHpvUHpuS01CbmhRYXBnaE1zMjJyV3NBdmRvSWREdkRkOWx6ZzkzVHBzMHJ0dkZUVDFDSFdHMmtKOENFbjI2ag?oc=5",
+   "source": "Sarasota Herald-Tribune",
    "date": 1798610677000,
    "text": "",
    "topic": "NASA",
    "outlets": [
+    "Sarasota Herald-Tribune",
+    "USA Today",
     "Palm Beach Daily News",
     "St. Augustine Record",
     "The Florida Times-Union",
-    "USA Today",
     "AOL.com",
     "FOX 35 Orlando",
     "WESH",
@@ -66,10 +68,11 @@
     "shattered.io"
    ],
    "keys": [
+    "news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1zb3lrZmhmNkZ1S19xaW1fSTA2cFE0UlFsSGdkZmluMnRxNWtJemEtTFVKaUR0bE9Na1NFalZVMHd5X1kzQmo4NFV2SmRDRzlIb05OSG1fQ3loT1Rxby1UXzQ2LWY5QkFOR3dZTWQ2SjN2RURaYUxVQW5VTW90UWpWRFk2eHdYVHpvUHpuS01CbmhRYXBnaE1zMjJyV3NBdmRvSWREdkRkOWx6ZzkzVHBzMHJ0dkZUVDFDSFdHMmtKOENFbjI2ag?oc=5",
+    "news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5",
     "news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5",
     "news.google.com/rss/articles/CBMixgFBVV95cUxQUmd0aWhBeHVhSGhTdmd3Z1dTMXNjWDJWenhXaUdTRG1PVk9CT0xtcXNITG9ydEVXb1FPWFkyakpJM252Q1NDdkJRTDJOeW1SVzJJaThPMjIzaEVSNktnblgzZkZOWl9IanRkWTRZemtpZnNCUm9lemZGT3VFTHhlTDhmTzhpS0MyZWxGQjZIUWNnWXhFYklqZ2h1aURNNXkycXNtS0F5M3dOd2Z2S3ZFMF9OUUo0MUxOSDVVMzVFbWxCSWNLYmc?oc=5",
     "news.google.com/rss/articles/CBMixwFBVV95cUxNRUV3SHU5LWM2OVU1bS05NFMxWS1UQ1ZUQ0Q4cDlBbm5KcnZ5UGtzTzVtLVhPcE5TYkFzYVBvOTBfQTZuWkNfU09BdXpDcHh6WDFfRkF5VE90d3lXOHlUYTJneWlXQ1FneWh1UmVjZjl5YnlDYmp2bThXZml3OG9rX2huNmYzTHN3Q19nOS1ldGlyNkZ3cWQzQThwWmFUbFNSaWh4dmoxR29rOEdWUjBvdFFFQnJQN0JXejZrc1BSX0NRN1FuMUs4?oc=5",
-    "news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5",
     "news.google.com/rss/articles/CBMiqgFBVV95cUxNcFJqMVl1V3ZXeldMY2RtNmN2Z1o3ZHFsSG1LaW93SnRCRUdSNm1ERE02anl2dVRoTnZpVU1Db2Z1dHh5YmlReG9WTnFLYTQ1ZkJiOG9pRFFfbVhqQXhTVWJuUFcya2kwQzJDTXFLYXNoS1pXQnBtSEQycWhqVjVyVWY3TzZnSU04QXk0OWh3Z0c4eWtaYkFjLXluc04wZjNBQlFyTHdhX2c4Zw?oc=5",
     "news.google.com/rss/articles/CBMinAFBVV95cUxNZGFPMnhBU3hhUUhLdjhyRWRYOUlMc00zQmxzd3ZPZnBxODNJSndwa0xRWV8yMC15cklYaS1paHpjQkl5UGdFb0N0Vmhkanh6ZXduTzlJXzNxZDlzeUtHUVcxWC1sbG5BLVFTeld0d2xidlZoVThibVh3YlFUdjdpT05RSENNSlFYajZnTTU0ZjhWZUd6SGMtaDJLcGM?oc=5",
     "news.google.com/rss/articles/CBMimgFBVV95cUxQblJyOHpCWm9CMmdzWVNEdUhUWXpGYXlPdnRRY2FXQm9KQkNwNE1xMVk4OU1WeXpyQTJDZ2NLSXJJOENVZEg4WDJIMHZCRF9NXzJnNG13eC1SU1piMkIzYkg3Ujd4dl9QNDMzWVZ4dm5FdEZfaDdWbTgwNlJtSVFQVWNJaF9WdmVBV1gxMnhQYkdVZGJabF9jdWhB?oc=5",
@@ -83,20 +86,20 @@
    ],
    "also": [
     {
+     "source": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5"
+    },
+    {
+     "source": "Palm Beach Daily News",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5"
+    },
+    {
      "source": "St. Augustine Record",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUmd0aWhBeHVhSGhTdmd3Z1dTMXNjWDJWenhXaUdTRG1PVk9CT0xtcXNITG9ydEVXb1FPWFkyakpJM252Q1NDdkJRTDJOeW1SVzJJaThPMjIzaEVSNktnblgzZkZOWl9IanRkWTRZemtpZnNCUm9lemZGT3VFTHhlTDhmTzhpS0MyZWxGQjZIUWNnWXhFYklqZ2h1aURNNXkycXNtS0F5M3dOd2Z2S3ZFMF9OUUo0MUxOSDVVMzVFbWxCSWNLYmc?oc=5"
     },
     {
      "source": "The Florida Times-Union",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUV3SHU5LWM2OVU1bS05NFMxWS1UQ1ZUQ0Q4cDlBbm5KcnZ5UGtzTzVtLVhPcE5TYkFzYVBvOTBfQTZuWkNfU09BdXpDcHh6WDFfRkF5VE90d3lXOHlUYTJneWlXQ1FneWh1UmVjZjl5YnlDYmp2bThXZml3OG9rX2huNmYzTHN3Q19nOS1ldGlyNkZ3cWQzQThwWmFUbFNSaWh4dmoxR29rOEdWUjBvdFFFQnJQN0JXejZrc1BSX0NRN1FuMUs4?oc=5"
-    },
-    {
-     "source": "USA Today",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5"
-    },
-    {
-     "source": "Palm Beach Daily News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFJqMVl1V3ZXeldMY2RtNmN2Z1o3ZHFsSG1LaW93SnRCRUdSNm1ERE02anl2dVRoTnZpVU1Db2Z1dHh5YmlReG9WTnFLYTQ1ZkJiOG9pRFFfbVhqQXhTVWJuUFcya2kwQzJDTXFLYXNoS1pXQnBtSEQycWhqVjVyVWY3TzZnSU04QXk0OWh3Z0c4eWtaYkFjLXluc04wZjNBQlFyTHdhX2c4Zw?oc=5"
     }
    ],
    "points": null,
@@ -106,16 +109,16 @@
   },
   {
    "title": "Astronauts conduct third spacewalk to repair ISS cooling system",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2drX0ZYcVlnbTFLcUNBM0d6UENDekhvdWlaRnJScHhRb2xDNHRrdjBuSDN5RUdiMUVRUTl1MTBzOEFWYno4T2tJNTNCNGdhcnFEeXRNejBYbTdKQ1hwM2hjQXNxZTViYVMxcjNWMFd3TTBYLXpjLXRrQUNBUFRQZF9TcGRwM0tiNWs5NjhhS0FlZjdXWXVRdXNqVlQtekNHaEZPTDZuUHNPb01mTXZIYV9ieUVSOE9N?oc=5",
-   "source": "News 5 Cleveland WEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5",
+   "source": "WTXL ABC 27 Tallahassee News",
    "date": 1798610100000,
    "text": "",
    "topic": "NASA",
    "outlets": [
-    "News 5 Cleveland WEWS",
     "WTXL ABC 27 Tallahassee News",
-    "Idaho News 6",
-    "Scripps News",
+    "KRTV",
+    "KTVH",
+    "KOAA News 5",
     "23ABC News Bakersfield",
     "WCPO 9 Cincinnati",
     "C-SPAN",
@@ -144,10 +147,10 @@
     "Good Morning America"
    ],
    "keys": [
-    "news.google.com/rss/articles/CBMiuAFBVV95cUxQV2drX0ZYcVlnbTFLcUNBM0d6UENDekhvdWlaRnJScHhRb2xDNHRrdjBuSDN5RUdiMUVRUTl1MTBzOEFWYno4T2tJNTNCNGdhcnFEeXRNejBYbTdKQ1hwM2hjQXNxZTViYVMxcjNWMFd3TTBYLXpjLXRrQUNBUFRQZF9TcGRwM0tiNWs5NjhhS0FlZjdXWXVRdXNqVlQtekNHaEZPTDZuUHNPb01mTXZIYV9ieUVSOE9N?oc=5",
     "news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5",
-    "news.google.com/rss/articles/CBMirgFBVV95cUxNUjdTOWFqME12cXNVb0lBN1dNWXRaNE1YWDQxS1dBek5QUVlQUUxlOHBKNUZNLUx5LXhWWnNxdE1QeEZrUklSdWZGZWpSUEFOLVk1UzlzS1czdGtZTUs3Q1Rqd05lSkJWanZnN0ctQ3NwMFJmVTdHREFiR0pfOXh6TWZsejdJTzIxWFM1cFRncGtVQVBxRzRSSFhKNjR1d1Uxbk1MR0xwejNiWWlQa1E?oc=5",
-    "news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxPMmVDMzVQY01iRGhPRk14cm1vd3BhQy03aHhwSDJDaXh6MXFpRUdSbl9wVHZZM1QtMktJTE9hMlFiWklwT3phYWFlWnplSnNUSlBPOGUyblFfZUExYmRNNlQyTlpmcXlMOEJkV3YteEVnMmI3bVRmcXROM0dMS3ZfMnN0bmNtRFFXZkhleE1wbE5NbzhBblo2b0tlQVFjaFQ4V2dsX3V5cEppbUk?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxNUnhOSjh3RDBBbUc2bjBGeFZuUXRFQ2dwam1paVRfTkd2eHlsOGdUTGFCcGxFYjFNTDVNb0ZlSnlPc09kZ1U0bng0Ui1CQmVMckQ5SUpVOXprNTBoS3dDWXRpZHpZTVFVRkNUU1BmV1ZNNHlWRW95M09DakFtNlBGU0dYbkd5MElveF9pa3dFVW02VXZZOFZxVGE4aF9DNkM4VnVNSWJMNk44Tmc?oc=5",
     "news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5",
     "news.google.com/rss/articles/CBMiqwFBVV95cUxNNk52SENfTDZfTDVjRVEwcU4wa01tLXhtUmNCM2lMYW03WDMyT25jV3ZEVlFlLVVqNGt4aEdrTlZoM2VCR1VaMlZBOWNLcEZVb183ZUt4VVVzME5Ob2V2MXlXN212Qi1ZcVF1M2k3Sy1mcFRWUXBOMC1FMWFqNG9xekM5WDNtcXRGUUI3TDhfX3U4aUJzMVRBZlo3djJ3Q3RSdDZSOWVXemVKTDQ?oc=5",
     "news.google.com/rss/articles/CBMi3AFBVV95cUxQYVU5bnBSazM5emtXUE56U01jejMweFl3aUtTY3BuT3gtcEw2aUhyNW1wQktUendMWFhfYkEzN1JyYzBkTUM5VmU3aExxMFlzamJZNmlvRVNVN1c3VDdUQ3VjLXNncUFlMVhGNjhGOFZwVHF3WmNfUWRaTEZkZWZrcnNSWkVWR0M1SGNacjZzSjgtZHZ0eGQtcUZUbkx2emFNQ1dDUzVYNTlOUTgxbkRRTlJUUTVOMXNjeWQyZHhaSG43bndPd2V1NlpnOXJiWGVYYTBnQU5TQ1JWTzN6?oc=5",
@@ -178,16 +181,16 @@
    ],
    "also": [
     {
-     "source": "WTXL ABC 27 Tallahassee News",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5"
+     "source": "KRTV",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5"
     },
     {
-     "source": "Idaho News 6",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjdTOWFqME12cXNVb0lBN1dNWXRaNE1YWDQxS1dBek5QUVlQUUxlOHBKNUZNLUx5LXhWWnNxdE1QeEZrUklSdWZGZWpSUEFOLVk1UzlzS1czdGtZTUs3Q1Rqd05lSkJWanZnN0ctQ3NwMFJmVTdHREFiR0pfOXh6TWZsejdJTzIxWFM1cFRncGtVQVBxRzRSSFhKNjR1d1Uxbk1MR0xwejNiWWlQa1E?oc=5"
+     "source": "KTVH",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmVDMzVQY01iRGhPRk14cm1vd3BhQy03aHhwSDJDaXh6MXFpRUdSbl9wVHZZM1QtMktJTE9hMlFiWklwT3phYWFlWnplSnNUSlBPOGUyblFfZUExYmRNNlQyTlpmcXlMOEJkV3YteEVnMmI3bVRmcXROM0dMS3ZfMnN0bmNtRFFXZkhleE1wbE5NbzhBblo2b0tlQVFjaFQ4V2dsX3V5cEppbUk?oc=5"
     },
     {
-     "source": "Scripps News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5"
+     "source": "KOAA News 5",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUnhOSjh3RDBBbUc2bjBGeFZuUXRFQ2dwam1paVRfTkd2eHlsOGdUTGFCcGxFYjFNTDVNb0ZlSnlPc09kZ1U0bng0Ui1CQmVMckQ5SUpVOXprNTBoS3dDWXRpZHpZTVFVRkNUU1BmV1ZNNHlWRW95M09DakFtNlBGU0dYbkd5MElveF9pa3dFVW02VXZZOFZxVGE4aF9DNkM4VnVNSWJMNk44Tmc?oc=5"
     },
     {
      "source": "23ABC News Bakersfield",
@@ -214,7 +217,7 @@
     "pentester.ca/blog/troomi"
    ],
    "also": [],
-   "points": 166,
+   "points": 168,
    "pointsFrom": "Hacker News",
    "comments": 60,
    "discussion": "https://news.ycombinator.com/item?id=51108351"
@@ -278,26 +281,6 @@
    "discussion": null
   },
   {
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "source": "Hacker News",
-   "date": 1798581722000,
-   "text": "",
-   "topic": "security",
-   "outlets": [
-    "Hacker News",
-    "Lobsters"
-   ],
-   "keys": [
-    "openwall.com/lists/oss-security/2026/12/29/9"
-   ],
-   "also": [],
-   "points": 217,
-   "pointsFrom": "Hacker News",
-   "comments": 36,
-   "discussion": "https://news.ycombinator.com/item?id=51109304"
-  },
-  {
    "title": "Firefly Aerospace Lands Key Role In NASA-Backed Moon Rover Program As Lunar Outpost Selects Solux System",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzlBT050S1E4TGJEWlVsRTgtRF9XWC1ZazZTV1gySmhqbzhiSWRReFI1X0J4R3dITDlDZW1ETEcwN1lybl9fZmlrY1FHMEZuOUpWcHF1c0puenZqQXZZdWpEV0pRUkF2MlR3RE1lN1gtTnJQQWhSNFBSajA0ellIZnBCMU04blZkMHBQWTZLdWdSTzJSYUN3Uw?oc=5",
    "source": "Yahoo Finance",
@@ -347,6 +330,26 @@
    "pointsFrom": "DEV",
    "comments": 11,
    "discussion": null
+  },
+  {
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "source": "Hacker News",
+   "date": 1798581722000,
+   "text": "",
+   "topic": "security",
+   "outlets": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "keys": [
+    "openwall.com/lists/oss-security/2026/12/29/9"
+   ],
+   "also": [],
+   "points": 218,
+   "pointsFrom": "Hacker News",
+   "comments": 36,
+   "discussion": "https://news.ycombinator.com/item?id=51109304"
   },
   {
    "title": "GitHub - kantiai/kanti-tts: English text to speech in 254 KB, engine included. Plain C99.",
