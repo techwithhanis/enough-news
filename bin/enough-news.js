@@ -31,7 +31,7 @@ const paint = (code, text) => (colour ? `\x1b[${code}m${text}\x1b[0m` : text);
 const clean = (text) => text.replace(/[\u0000-\u001f\u007f-\u009f]/g, "");
 
 function init() {
-  for (const [from, to] of [["news.txt", "news.txt"], ["docs/daily.yml", ".github/workflows/news.yml"]]) {
+  for (const [from, to] of [["docs/starter.txt", "news.txt"], ["docs/daily.yml", ".github/workflows/news.yml"]]) {
     if (existsSync(to)) {
       console.log(`${to} is already here, so I left it alone.`);
       continue;
@@ -61,7 +61,7 @@ async function main() {
   if (command === "init") return init();
   if (!["read", "build"].includes(command)) throw new Error(`I don't know "${command}".\n\n${HELP}`);
 
-  const file = values.file ?? (existsSync("news.txt") ? "news.txt" : join(HERE, "news.txt"));
+  const file = values.file ?? (existsSync("news.txt") ? "news.txt" : join(HERE, "docs/starter.txt"));
   if (!existsSync(file)) throw new Error(`There is no ${file}. Run enough-news init to make one.`);
   const { config, problems } = readConfig(readFileSync(file, "utf8"));
   const warn = (text) => console.error(process.env.GITHUB_ACTIONS ? `::warning::${clean(text)}` : clean(text));

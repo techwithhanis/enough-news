@@ -81,6 +81,10 @@ If a source fails, the others still come out, and the page tells you which one f
 - **A feed reader:** your page has an RSS feed at `feed.xml`.
 - **Your own code:** `latest.json` and `latest.md` are next to it.
 
+## Make it yours
+
+Under `Settings:` you can also write `title My morning`, `hours 48`, and `footer` followed by your own line. An address in it becomes a link.
+
 ## Languages
 
 English, हिन्दी, ਪੰਜਾਬੀ, اردو, Español, 中文 and 한국어. Set `language hi` and the page, the dates and Google News follow. Headlines stay in the language they were written in. [Add yours](CONTRIBUTING.md), it is about fifteen lines.
@@ -154,6 +158,8 @@ No. It shows the headline, a line or two that the feed itself offers, and a link
 Bad picks, new languages and new sources are all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
+
+Want something like this built for your business? [Tell us your idea](https://techwithhanish.com/?utm_source=github&utm_medium=readme&utm_campaign=enough-news).
 
 Made by **Shilpa Rani**, founder of [Tech With Hanish](https://techwithhanish.com), a software team that builds web, desktop, Android and iOS apps. [MIT licensed](LICENSE).
 

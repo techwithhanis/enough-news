@@ -61,7 +61,10 @@ ${why.length ? `<p class="reasons">${why.map(escape).join(" · ")}</p>` : ""}
 ${more.length ? `<p class="more">${more.join(" ")}</p>` : ""}</li>`;
 }
 
-export function page(day, { days = [], home = "./" } = {}) {
+/** Your own line at the bottom. An address in it becomes a link. */
+const footer = (text) => text.split(/(https?:\/\/\S+)/).map((part, i) => (i % 2 && URL.canParse(part) ? link(part, new URL(part).host) : escape(part))).join("");
+
+export function page(day, { days = [], home = "./", address = "" } = {}) {
   const { language, title, stories, read, failed } = day;
   const say = labels(language);
   const number = (n) => n.toLocaleString(language);
@@ -74,7 +77,7 @@ export function page(day, { days = [], home = "./" } = {}) {
 <title>${escape(title)}: ${escape(date)}</title>
 <meta name="description" content="${escape(`${summary} ${stories.slice(0, 3).map((s) => s.title).join(". ")}`.slice(0, 300))}">
 <meta property="og:title" content="${escape(title)}: ${escape(date)}"><meta property="og:description" content="${escape(summary)}">
-<link rel="alternate" type="application/rss+xml" title="${escape(title)}" href="${home}feed.xml">
+${address ? `<link rel="canonical" href="${escape(address)}"><meta property="og:url" content="${escape(address)}">\n` : ""}<link rel="alternate" type="application/rss+xml" title="${escape(title)}" href="${home}feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5f43'/%3E%3Ctext x='16' y='22.5' font-family='system-ui' font-size='17' font-weight='800' fill='%23f4f7f0' text-anchor='middle'%3E10%3C/text%3E%3C/svg%3E">
 <style>${STYLE}</style>
 </head>
@@ -88,6 +91,7 @@ ${stories.map((story) => item(story, language)).join("\n")}
 ${days.length > 1 ? `<nav class="small" aria-label="${escape(say.earlier)}">${escape(say.earlier)}<br>${days.filter((d) => d !== day.day).slice(0, 14).map((d) => link(`${home}${d}.html`, longDate(d, language))).join("")}</nav>` : ""}
 ${failed.length ? `<p class="small">${escape(say.failed)}: ${failed.map((f) => `${escape(f.line)} (${escape(f.why)})`).join(", ")}</p>` : ""}
 <p class="small"><a href="${home}feed.xml">RSS</a> &nbsp; <a href="${home}latest.json">JSON</a> &nbsp; <a href="https://github.com/techwithhanis/enough-news">Enough News</a></p>
+${day.footer ? `<p class="small">${footer(day.footer)}</p>` : ""}
 </div></footer>
 <script>${SCRIPT.trim()}</script>
 </body></html>
@@ -103,6 +107,13 @@ ${items.map(({ day, story }) => `<item><title>${escape(story.title)}</title><lin
 </channel></rss>
 `;
 }
+
+export const sitemap = (days, address) => `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>${escape(address)}</loc><lastmod>${days[0].day}</lastmod></url>
+${days.map(({ day }) => `<url><loc>${escape(address)}${day}.html</loc><lastmod>${day}</lastmod></url>`).join("\n")}
+</urlset>
+`;
 
 export function markdown(day) {
   const say = labels(day.language);

@@ -8,4 +8,5 @@ First version.
 - Puts reports of the same event together and picks up to ten stories, with the reason for each
 - A page, an archive, RSS, JSON and Markdown, in seven languages
 - Runs every day on GitHub Actions, and can send to Slack, Discord, Telegram, a webhook or a GitHub issue
+- Your own title and footer, a sitemap and canonical links
 - Optional one-sentence notes from any OpenAI-compatible service

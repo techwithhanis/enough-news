@@ -1,6 +1,6 @@
 // Reads news.txt: one plain file that says what you care about.
 
-export const DEFAULTS = { stories: 10, hours: 24, language: "en", timezone: "UTC", title: "Enough News", issue: false };
+export const DEFAULTS = { stories: 10, hours: 24, language: "en", timezone: "UTC", title: "Enough News", footer: "", issue: false };
 
 const HEADINGS = {
   "i care about": "topics", topics: "topics", interests: "topics",

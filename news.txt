@@ -30,3 +30,4 @@ Settings:
 stories 10
 hours 24
 language en
+footer Made by Tech With Hanish https://techwithhanish.com/?utm_source=enough-news

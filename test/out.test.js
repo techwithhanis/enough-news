@@ -89,6 +89,12 @@ test("a whole day: read, write, remember, and survive a damaged file", async () 
   assert.equal(next.stories.length, 0);
   write(next, { days, site });
   assert.match(readFileSync(join(site, "index.html"), "utf8"), /A quiet day/);
+  assert.ok(!existsSync(join(site, "sitemap.xml")), "no sitemap without an address");
+  write({ ...next, footer: 'By "me" https://me.example/<x>' }, { days, site, address: "https://me.example/news/" });
+  const html = readFileSync(join(site, "index.html"), "utf8");
+  assert.match(html, /canonical" href="https:\/\/me.example\/news\/"/);
+  assert.ok(html.includes("By &#34;me&#34; <a href") && !html.includes("<x>"));
+  assert.match(readFileSync(join(site, "sitemap.xml"), "utf8"), /news\/2026-12-31.html/);
   assert.equal(today("Asia/Kolkata", Date.parse("2026-12-30T20:00:00Z")), "2026-12-31");
 });
 
