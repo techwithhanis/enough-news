@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: github-pages
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: techwithhanis/enough-news@main
         env:
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }} # Optional.
