@@ -1,0 +1,35 @@
+name: Enough News
+description: "A daily news digest from RSS, Hacker News and more: ten stories, picked for you, on your own page. No API key."
+author: Shilpa Rani, Tech With Hanish
+branding: { icon: coffee, color: green }
+inputs:
+  token: { description: Token used to save the day and open the issue., default: "${{ github.token }}" }
+outputs:
+  page: { description: Address of your page., value: "${{ steps.pages.outputs.base_url }}" }
+runs:
+  using: composite
+  steps:
+    - id: pages
+      uses: actions/configure-pages@v5
+      continue-on-error: true
+    - shell: bash
+      env:
+        GITHUB_TOKEN: ${{ inputs.token }}
+        SITE_URL: ${{ steps.pages.outputs.base_url && format('{0}/', steps.pages.outputs.base_url) }}
+      run: node "$GITHUB_ACTION_PATH/bin/enough-news.js" build --site "$RUNNER_TEMP/site"
+    - name: Save the day
+      shell: bash
+      run: |
+        git add days
+        git diff --cached --quiet && exit 0
+        git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "News for $(ls days | tail -1 | cut -c1-10)"
+        for _ in 1 2 3; do git push -q && exit 0; git pull -q --rebase; done
+        exit 1
+    - if: steps.pages.outcome == 'success'
+      uses: actions/upload-pages-artifact@v3
+      with: { path: "${{ runner.temp }}/site" }
+    - if: steps.pages.outcome == 'success'
+      uses: actions/deploy-pages@v4
+    - if: steps.pages.outcome != 'success'
+      shell: bash
+      run: echo "::warning::The news is ready, but there is no page yet. Turn it on once under Settings, Pages, Source, GitHub Actions."

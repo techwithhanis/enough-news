@@ -1,0 +1,32 @@
+# This is the only file you need to change.
+# Write in your own words, one thing per line.
+
+I care about:
+open source
+web development
+AI
+privacy
+security
+NASA
+climate
+
+Never show:
+crypto
+horoscope
+
+Read from:
+hackernews
+lobsters
+https://feeds.bbci.co.uk/news/technology/rss.xml
+https://feeds.bbci.co.uk/news/science_and_environment/rss.xml
+https://feeds.arstechnica.com/arstechnica/index
+https://www.theverge.com/rss/index.xml
+google: open source
+google: NASA
+devto: webdev
+mastodon: #opensource
+
+Settings:
+stories 10
+hours 24
+language en

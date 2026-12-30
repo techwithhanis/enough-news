@@ -1,0 +1,20 @@
+name: Enough News
+on:
+  schedule: [{ cron: "17 1 * * *" }] # Every day at 01:17 UTC.
+  push: { paths: [news.txt, "src/**", action.yml, .github/workflows/news.yml] }
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency: enough-news
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        env:
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }} # Optional.

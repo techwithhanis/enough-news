@@ -1,0 +1,17 @@
+{
+  "name": "enough-news",
+  "version": "0.1.0",
+  "description": "A daily news digest that ends: ten stories from RSS, Hacker News, Google News and more, picked for you with no API key.",
+  "type": "module",
+  "exports": { ".": "./src/build.js" },
+  "bin": { "enough-news": "bin/enough-news.js" },
+  "files": ["src", "bin", "docs/daily.yml", "news.txt"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "keywords": ["news", "news-aggregator", "daily-digest", "rss", "rss-reader", "hacker-news", "news-digest", "github-actions", "self-hosted", "newsletter", "static-site", "personalized-news", "no-api-key"],
+  "author": "Shilpa Rani, Tech With Hanish (https://techwithhanish.com)",
+  "homepage": "https://github.com/techwithhanis/enough-news#readme",
+  "bugs": "https://github.com/techwithhanis/enough-news/issues",
+  "repository": "github:techwithhanis/enough-news",
+  "license": "MIT"
+}

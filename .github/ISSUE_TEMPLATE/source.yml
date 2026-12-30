@@ -1,0 +1,11 @@
+name: A source does not work, or is missing
+description: A feed that fails, or a place you want to read from.
+labels: [source]
+body:
+  - type: input
+    id: address
+    attributes: { label: "Its address, or the line from news.txt" }
+    validations: { required: true }
+  - type: textarea
+    id: said
+    attributes: { label: "What the log or the bottom of the page said" }

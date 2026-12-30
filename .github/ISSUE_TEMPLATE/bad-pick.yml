@@ -1,0 +1,11 @@
+name: It picked badly
+description: The same story twice, two stories mixed up, or something you never asked for.
+labels: [picking]
+body:
+  - type: textarea
+    id: headlines
+    attributes: { label: "The headlines, copied from the page" }
+    validations: { required: true }
+  - type: textarea
+    id: topics
+    attributes: { label: "The part of news.txt that matters" }
