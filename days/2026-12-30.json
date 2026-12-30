@@ -1,67 +1,149 @@
 {
  "day": "2026-12-30",
- "made": "2026-12-30T07:22:55.860Z",
+ "made": "2026-12-30T09:37:08.847Z",
  "title": "Enough News",
  "language": "en",
  "footer": "Made by Tech With Hanish https://techwithhanish.com/?utm_source=enough-news",
- "read": 1269,
- "hidden": 2,
+ "read": 1276,
+ "hidden": 3,
  "repeated": 0,
  "stories": [
   {
-   "title": "NASA prepares for Artemis III moon mission in 2027. See photos",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1zb3lrZmhmNkZ1S19xaW1fSTA2cFE0UlFsSGdkZmluMnRxNWtJemEtTFVKaUR0bE9Na1NFalZVMHd5X1kzQmo4NFV2SmRDRzlIb05OSG1fQ3loT1Rxby1UXzQ2LWY5QkFOR3dZTWQ2SjN2RURaYUxVQW5VTW90UWpWRFk2eHdYVHpvUHpuS01CbmhRYXBnaE1zMjJyV3NBdmRvSWREdkRkOWx6ZzkzVHBzMHJ0dkZUVDFDSFdHMmtKOENFbjI2ag?oc=5",
-   "source": "Sarasota Herald-Tribune",
-   "date": 1798610677000,
+   "title": "Astronauts conduct third spacewalk to repair ISS cooling system",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5",
+   "source": "KRTV",
+   "date": 1798612773000,
    "text": "",
    "topic": "NASA",
    "outlets": [
-    "Sarasota Herald-Tribune",
-    "USA Today",
-    "Palm Beach Daily News",
-    "St. Augustine Record",
-    "The Florida Times-Union",
-    "AOL.com",
-    "FOX 35 Orlando",
-    "WESH",
-    "TalkOfTitusville.com",
+    "KRTV",
+    "Scripps News",
+    "23ABC News Bakersfield",
+    "WCPO 9 Cincinnati",
+    "WTXL ABC 27 Tallahassee News",
+    "C-SPAN",
+    "cbs19.tv",
+    "France 24",
+    "WCVB",
+    "The Straits Times",
+    "upi",
     "International Business Times UK",
-    "Space Coast Daily",
-    "shattered.io"
+    "CGTN",
+    "Saudi Gazette",
+    "A News",
+    "NASA (.gov)",
+    "CBC",
+    "Howl.Link",
+    "RFI",
+    "Ammon News",
+    "Sharjah24",
+    "WTOL",
+    "South China Morning Post",
+    "Latest news from Azerbaijan",
+    "ABC7 New York",
+    "ABC11 News",
+    "6abc Philadelphia",
+    "ABC News - Breaking News, Latest News and Videos",
+    "Good Morning America"
    ],
    "keys": [
-    "news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1zb3lrZmhmNkZ1S19xaW1fSTA2cFE0UlFsSGdkZmluMnRxNWtJemEtTFVKaUR0bE9Na1NFalZVMHd5X1kzQmo4NFV2SmRDRzlIb05OSG1fQ3loT1Rxby1UXzQ2LWY5QkFOR3dZTWQ2SjN2RURaYUxVQW5VTW90UWpWRFk2eHdYVHpvUHpuS01CbmhRYXBnaE1zMjJyV3NBdmRvSWREdkRkOWx6ZzkzVHBzMHJ0dkZUVDFDSFdHMmtKOENFbjI2ag?oc=5",
-    "news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5",
-    "news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5",
-    "news.google.com/rss/articles/CBMixgFBVV95cUxQUmd0aWhBeHVhSGhTdmd3Z1dTMXNjWDJWenhXaUdTRG1PVk9CT0xtcXNITG9ydEVXb1FPWFkyakpJM252Q1NDdkJRTDJOeW1SVzJJaThPMjIzaEVSNktnblgzZkZOWl9IanRkWTRZemtpZnNCUm9lemZGT3VFTHhlTDhmTzhpS0MyZWxGQjZIUWNnWXhFYklqZ2h1aURNNXkycXNtS0F5M3dOd2Z2S3ZFMF9OUUo0MUxOSDVVMzVFbWxCSWNLYmc?oc=5",
-    "news.google.com/rss/articles/CBMixwFBVV95cUxNRUV3SHU5LWM2OVU1bS05NFMxWS1UQ1ZUQ0Q4cDlBbm5KcnZ5UGtzTzVtLVhPcE5TYkFzYVBvOTBfQTZuWkNfU09BdXpDcHh6WDFfRkF5VE90d3lXOHlUYTJneWlXQ1FneWh1UmVjZjl5YnlDYmp2bThXZml3OG9rX2huNmYzTHN3Q19nOS1ldGlyNkZ3cWQzQThwWmFUbFNSaWh4dmoxR29rOEdWUjBvdFFFQnJQN0JXejZrc1BSX0NRN1FuMUs4?oc=5",
-    "news.google.com/rss/articles/CBMiqgFBVV95cUxNcFJqMVl1V3ZXeldMY2RtNmN2Z1o3ZHFsSG1LaW93SnRCRUdSNm1ERE02anl2dVRoTnZpVU1Db2Z1dHh5YmlReG9WTnFLYTQ1ZkJiOG9pRFFfbVhqQXhTVWJuUFcya2kwQzJDTXFLYXNoS1pXQnBtSEQycWhqVjVyVWY3TzZnSU04QXk0OWh3Z0c4eWtaYkFjLXluc04wZjNBQlFyTHdhX2c4Zw?oc=5",
-    "news.google.com/rss/articles/CBMinAFBVV95cUxNZGFPMnhBU3hhUUhLdjhyRWRYOUlMc00zQmxzd3ZPZnBxODNJSndwa0xRWV8yMC15cklYaS1paHpjQkl5UGdFb0N0Vmhkanh6ZXduTzlJXzNxZDlzeUtHUVcxWC1sbG5BLVFTeld0d2xidlZoVThibVh3YlFUdjdpT05RSENNSlFYajZnTTU0ZjhWZUd6SGMtaDJLcGM?oc=5",
-    "news.google.com/rss/articles/CBMimgFBVV95cUxQblJyOHpCWm9CMmdzWVNEdUhUWXpGYXlPdnRRY2FXQm9KQkNwNE1xMVk4OU1WeXpyQTJDZ2NLSXJJOENVZEg4WDJIMHZCRF9NXzJnNG13eC1SU1piMkIzYkg3Ujd4dl9QNDMzWVZ4dm5FdEZfaDdWbTgwNlJtSVFQVWNJaF9WdmVBV1gxMnhQYkdVZGJabF9jdWhB?oc=5",
-    "news.google.com/rss/articles/CBMiggFBVV95cUxNb2NXSzJGQlozZG9KUG14ZFhmSllVenlGRmhLU0hkaUE4c3BHRUxrelFZaUJzcFhSRURvOUdQNnF1SDVOLTlwcHZXTkV1X3FVd0swQ0NLNVh0YkFJMS1aNTBfMTBRNlhSWnh0WUUxREFkSkoyYVJsdklKTVhWZWc3bTBB?oc=5",
-    "news.google.com/rss/articles/CBMinAFBVV95cUxOSHVWTWhFeGZ6NTFGamdZRkU4RlVCZER5anRmb3ZRMV9WNERQUW5MNnI1WHFkUlp6T204bFFmakdpSUowQzR5WW9OVkNYWnAxczFVeGx5UDRKUDlwbXRXTGJhUjVrRldKODF6anM0QkFtdGZHV2V4SDhpWHRzOXF5eEw2LS1mXzgzMlEzZ09BcUpwYzc2LVhKMWRtd07SAaIBQVVfeXFMUENGVjlNQnh5WURfRFkwNnhwcUFDOWU0SnRuY3hmMXp3azllQ0p4UFhNcHZnRXZFZDNRcmpGcGZxRkJMNndMNE1EbkRvZXZibzZRa014cGpMVGtqNkkyb0U5YUNLWjRwdEp3SFZpeXhZRFJNem93RGh5V3Z2XzJNVk14SGRhVGVSOWg2aDNobUlQRm91ZnI2SDdmcFozM3lZQW5B?oc=5",
-    "news.google.com/rss/articles/CBMinAFBVV95cUxNWFhIcW43LTFQWmFvS1VienVhZUlYenVqSGpySEdhZVFlVjVURk9ZeENHcDZFRW5DdWE0S0liejBBTHY3MDZZbkNGQS1PeHBmTlRCMHN2SjdHaFdBZGh5MU9ycGlqMGFVYlNTTHlQRHdFZEtfcHJpT0Y1SDJXNWNXRlJnVHdyZVlFZ21KMndmUTRySUNTLW56YXp4aE4?oc=5",
-    "news.google.com/rss/articles/CBMipgFBVV95cUxPdUVCS1ZaNDR6T2JBMm5wb0Jhc2kzclJJQklJeWN6Q25KVnFKdjRieXBKUFJTVmdmSFA4SlpUVVhyVF94UHRUVkRtbm1ieXppdTNCdzBNaXUxaU9DN3RFcWhaVkMtZkdIdzlhQlFfcXJra2ppam52bFZzMnpzQjB4MmhZSFZ4UWZJTUZ3YmV0Q3lwTV9pMkFRaXltTkc1dnpVcWlzUWtB?oc=5",
-    "news.google.com/rss/articles/CBMiggFBVV95cUxOZ3VDUnExek5YSlotY0c0TDhjbWZWRkhua1l1WnlXRnlnaTFQc3ZydEJPel92Wjh0emlvdmE1MjBGeE1laXhaeU9DZDM1SG5wN2gyZWZnckY4OGNRQ2lURHRDa29oRjlKZ05EbHNCajNXVUM3ckwxTHFMRjRhYmRoTXdR?oc=5",
-    "news.google.com/rss/articles/CBMi0wFBVV95cUxPNkxsRFlVZ3ZadlVEcnVLczhyaG1jOGdxZl82UDg0YVRUM1dKaEZlRHhyd25VTnZtdTFoUkRmT2RmOXVyMDhOUnhYS0h0WjFYdjc1Ni13VFEtUi1UeVNpekhZLWtVUVo4MzNPN0NERUMyaWpfMldobVVHMjVlWjFTcnlkLV95eWRjVFU3ZGFUZzNzQ1l3UmtXRWc3NV9jNUQtVTNwNDBzWDJEUGwtbmllM0tPcE9xMGdaVDZMLXkzeTZZMnZ6LTNEWXFwdDlMMUl4YWpF?oc=5",
-    "news.google.com/rss/articles/CBMihwFBVV95cUxOZTZ0cVBtSXRJTTJqdDRydXdhYW0yTU1yYlgteEUtdnRpeE50aXdSbWRwMjUzSFJtMFVIc1pTYk10ZFgwaXktT0hUMFFfVFdZb2dyeVAyNkx3ZDhac011NHBGWmFoOTZscUZ6VXkwbEVZWUJlcVk3MVhZT0ZmWkVhbHVLcjhjR28?oc=5"
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5",
+    "news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5",
+    "news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxNNk52SENfTDZfTDVjRVEwcU4wa01tLXhtUmNCM2lMYW03WDMyT25jV3ZEVlFlLVVqNGt4aEdrTlZoM2VCR1VaMlZBOWNLcEZVb183ZUt4VVVzME5Ob2V2MXlXN212Qi1ZcVF1M2k3Sy1mcFRWUXBOMC1FMWFqNG9xekM5WDNtcXRGUUI3TDhfX3U4aUJzMVRBZlo3djJ3Q3RSdDZSOWVXemVKTDQ?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5",
+    "news.google.com/rss/articles/CBMi3AFBVV95cUxQYVU5bnBSazM5emtXUE56U01jejMweFl3aUtTY3BuT3gtcEw2aUhyNW1wQktUendMWFhfYkEzN1JyYzBkTUM5VmU3aExxMFlzamJZNmlvRVNVN1c3VDdUQ3VjLXNncUFlMVhGNjhGOFZwVHF3WmNfUWRaTEZkZWZrcnNSWkVWR0M1SGNacjZzSjgtZHZ0eGQtcUZUbkx2emFNQ1dDUzVYNTlOUTgxbkRRTlJUUTVOMXNjeWQyZHhaSG43bndPd2V1NlpnOXJiWGVYYTBnQU5TQ1JWTzN6?oc=5",
+    "news.google.com/rss/articles/CBMi4gFBVV95cUxOZjZ0N19nMTh4Ul9JMlNxR0V4ZGpESGZvLXphbUVIUlU3bmJuRjF6Q29KazV2X0kzOG1fdjA2QndSSXF6Wjk1SGdzZzhxOFdsRExSaXVxNXQ1N0lmanBVRnA2R1l2SEloNDNjR0V0TzlvYWgxME1ER3pDWjlrQjRudkNoMHVOQUsyYk5rdlFLVkhySi1jemhtcFVXTU5IbGVyNFdVU0lVV3ItWjRiNEtQYTY4eEhRcUxzTHNkWndaYnZ6TmctWWN3eDRjVXZNLTN6YWpGeS1ENU13Um9ERjNVN0dB?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxQUjlFODNOTEhwUFBRRGdveVhidzM4MldGbFptVWwtNVdza3JRT0djWFNQb0N6c0wyM1Q4WGFBc1ZpbzRjT3pKbW9ENnc2Rm56VFJieF90S1QtMkFYWVdHNFRhaW9EWHRfY1dLdVRfMHdJN21tZnI2em56RzBFTjlnWWpzSThyX0tXWmk1b1NidGZTNVAxMGMxekRMVWFfOFlHVkgzOXh0SnVDaFk?oc=5",
+    "news.google.com/rss/articles/CBMinwFBVV95cUxOMFBEYVhzLXdfQzNWcl9ScTFjeHgxLVoySlNLRDRGOEpjRk9qOW9aWWxOOHUzWDBNWUZsZENXdVlscklDQ1dJMkxWMi1FT2w3M1VJNnpEczUwUVNpZ0U3NW9RNTM5a2FoT1k3SVlOQWhlWDQ0Y05rMDJNMldFWjU1c1I2MzRkNTFpbWYtMzVnTEk5X1FYN3M3UlBReWx2Yms?oc=5",
+    "news.google.com/rss/articles/CBMivwFBVV95cUxOUjF3VU15cjdBNXlBN1phRnFRS0ozUnp1WUNWNEJRdW1FV04xVVIxT0ZVM0phVlhaN1o5eFo1MmY0d3pUTDVGVGl4SXdhS2d4bHlQY2VqOTg5RlUzNzlsMmoxNVp1Ul85ejZkTDYtbG5kdlJzSHU1V2FsWmVXVHNGcTZBVW8yRzFNVjJrZ1Q0dWZQZDVyaGZINHFIQUdCeDdpLU5UX3loX19LbHh1Y1JJRi14RGJYakRhNUs0elVzOA?oc=5",
+    "news.google.com/rss/articles/CBMitAFBVV95cUxNWklyU3NLVW93MEU2ZFZaVF9nR3h1QlRqWXBHMFpWZUtKSGpyUThjT3paZ0ZsUElfanNOYzUzV05Hc2ZIajZoTEFkREN2RTN5N2FtMDhLNXdkcUpyNllDZXQtYTMxeTFFdHFPTERvTjBINUNsQ3hLWGRxUkZ1UTR2UHlYZjRMal94YmE4U0pJa01JcGV0WFJUb2VSVGh2dXFyemJvQjNuTWRRMG52WEFYZERLT1_SAboBQVVfeXFMTndGY3pUMkJsYlJTSGFZeFI0bEdIdG1laEVneWxVcXFkVzl4bXRpcXhMVFdMVHhESFlLZmlZXzY5cUYwZVdMcDBSaUMyWFpZQ25KWFZQa2I1cHJpTDNqNFJKdDEwN0hSOUF0TFlqNmxudTBaZnVfY2pWNXQzSXliOG9kcnJtS0RyTkdZcUd6ZXZCeFBucFBRcTlQSHVRblZQaTdXdVJNZGNFVndMaGl2dDFMVGh3WnFkTmxR?oc=5",
+    "news.google.com/rss/articles/CBMiigFBVV95cUxQTWw3UUJQNnA5WXJqOXdpY0FQSUVhNFM3Y1JneTgzR2hXNmUyTEJWbTFMSE4yTDE5YWJDeklyb0NweFFielU4dkxpYkpYT25NMklveFZDNW5ySVAteHVuNlBQTGNhNkx3b2Q3dUdXUVFBQ0h4M20yYXMtSTNBaEJNVzVPVXZfNWY5S0E?oc=5",
+    "news.google.com/rss/articles/CBMiwAFBVV95cUxPZEJRWWQ2RHA4c3lyMl9Pdm03UUFrTDl6VHgwSHlDaTJVWEtJenFUTjFGVXJtbDRZZ1RIT3pmVDFxYVJGYW9sbmhsUUxaYVFUZ0JCUnpXX3MweHpsZklma00yTHFKbmFIV2h0SnM2eDlmRm5tZ2E4UWFva3NFTzg3UkNWbTNzdHVHVkJ6WnNHQldqTFpTa29fLW9CVVN4c3lzYXp1M05FcTVueVlrQkZOR0RmVXNEMkZfeC1WcWpYMVY?oc=5",
+    "news.google.com/rss/articles/CBMitAFBVV95cUxOSTVVREtfZERiaG1EWjdwVkswYkZTOXd1ZWpnRWdSRGlUcHkxZndwTThlcFliWlNBY0UtUkc2a2w2YTg5LUlkbWljMi0yU0drR19RbmQ4NmNQcGw5U0NIUmMxZmFMbkNTUGs2RnlOUlVYcUxyTUVXUFp4bFpTdEotRGRkbFUwVk1Oa001RU14T3oyY244SmsydVRuUVBncjJHb2lTM2VIclcwNG9aSjVxNlgzMW0?oc=5",
+    "news.google.com/rss/articles/CBMiwAFBVV95cUxPR29LZzhIeHdOb2tmdjY1Q0NNb0x2Vl9xQmFLdGFaU3dmeW1zWUUzN0tKSE9tNzUxdWdaVzVlZnpnY3FCeHY2dktPbTdJU1ZJR1FpVEQ0V3BmWnhXOUlVTkVYX2pYTnFkdW5QM0VfTFpHOVU0Q0VYZHkxSnFsbnRqNVFkbWQwNHgzTUNsbG10am5uY0xkSXRPVkdnbUJPTzBCa21QYlVYVk1TdUJuMktXanJoN2JXOWxuMWQtSGNyZ2PSAcYBQVVfeXFMT0F5NVF4LTZPbXBEandqRHlpMjZGeGNfTmM1NEVOVzZBdFZPQ1huaDNmbk10VXV4aXJYcDk1dEZtb3hKZTc4YUktdDBMODk0ZWlwaTBXQUl0OUM3ZU5ENHBpRGhxVFBFYkxhc29odjE0QkxyUldjaUdQMUZlamdNNFBHdVU3ZWdzT2F4ZTZLMDJrbjBDbVFJT2pXMnZtMy1Xc1VOLUdLOTFlSVNnQ01DcDhNMEEzbGR1NVE4b3R6WjBZZ2ZuMm9R?oc=5",
+    "news.google.com/rss/articles/CBMiuwFBVV95cUxNeUx2bG9TTjdxdTgxSjI2R0pjYXkzYjg2WC03OE9GazFCeFF5QjZ6WFJuUkFPU2tNVU9NbWljc05weHJ0NGJsWEVTQVdoVS02dXd4bHBJY2MtalNxaDEyN1k3NzZ4VEllVGVhUEJOSGo0c2k1OUxpbC05QlFvLW9JbURtUXBFNzBZV3NfVjFKOHQ0cElDaDlhVHBmOHEyanNMYVEzWjU3eWc3M09mLTZHX0pzdHpnUGw2UGVr?oc=5",
+    "news.google.com/rss/articles/CBMijAFBVV95cUxPMFNvVFlBcmpuQUc5THdRclRDSzVNSGNYbmk5NmxOcjNndERpdWxmOXpMaUo2cnZTS25EVlpqdHhoZkNTSlBIYTNoVkhMVkd4cXN0X09EdGRSSUlyRnRtZXZvbFlrMU9BbFp1ZWVTbElaU1JobnJsa00tbEV3MlVwYXN6dG9FU19PUUFyVQ?oc=5",
+    "news.google.com/rss/articles/CBMiO0FVX3lxTFBhYWZ3c2R5YXVsN21PdmNRNzFqTzZGSW1CSlBxZmh2UEhoT1ltVUFvRFhQUUJGc0lRblZn?oc=5",
+    "news.google.com/rss/articles/CBMiuwFBVV95cUxPcUpsZURYV1RuZlJmeEwtVXZyRXg5X1dGQjNRUVZOQWZMM2l2QjQ5cHhCWi1hSDZvam0tVGszMDNjN1NQeHhEQ3ZtRnZDRW55d1FiTmtXck5FWll6cWYwMGVIaTdzX243MmFPc1BnYURZNW9paEJ5cy1mSjJFdUZOSGVHeGJQdlNHaVdlLUxsOGZidEkwamxBOHZ0T19CZ0FBTDNjdE82U2NNX1BBMV9RVlN6TjhoTlhqQ01r?oc=5",
+    "news.google.com/rss/articles/CBMiTkFVX3lxTE1pVzJua0tzZ0dqX3U1YkwyMXN4S2F3M0R2UTk1QnpiVG40a1gwMXJfcnVMSXhUb0ZheGtnVW02LXJZMXNlZDRVTXFaNVdKZw?oc=5",
+    "news.google.com/rss/articles/CBMiW0FVX3lxTE9ENDJMVkVhSXJuMTIyUHdxN3REaXlndnAyeUFOWHhJcVhYTFBmNVRDcG94djRBWk90SlQxd1NaLUFKdG5UeUp3eFAxZUtZb0xKVG5wSU01UmRrUU0?oc=5",
+    "news.google.com/rss/articles/CBMihwJBVV95cUxNZHd0emhnSm1RRVJvSjN6bGZaUUNWOFA5RkI2ZVFiT0dWRG4ya2xlVXpRWU9FeTZSOWVuQnQwWEZEdW42dXpDTGZGSmtBVU5Oa3NaZGt2NzFuVVdfWEZDRkF4MUFUbGZZT1A2VGY2RFpkdU9jU3Z3bHhVSTliTVh2eEJPSWVpRFc3TlphUUNRUlc5ZW5lbG9ZbE96aXd1QnZFR0k1OV9GUG5JWTJwX1N5NlpWU1ZERnNlX1NscVo5ZUs3RWQwNW1oRThEVmlFQ2NtM1o5b3Q1c2N6RGlYaU5wN1RBYXpwVXVkZ1pOeWJ3b2xfaWMzbk1USEVWbElKWmpzaXpUd2Jpdw?oc=5",
+    "news.google.com/rss/articles/CBMi5gFBVV95cUxOVGVwa3RSU1lCOXQxMnpZNkcxTWFOcnNQYlVZbXNRbWRnQmU4aXl2TEtYdm92TDdzRmNCcnVIc25OamU1WUg3V29EQzlJUmRzQlJYcV9tVW9yZFhlRXJfbXBDWlBtWFNkakpaRjl1S1ZIWUlMSkEtNEZZaGMxcERXWTE0M2tEd3VCLVI1alRBdnhEYkxqQ3FoTmY0SVotMVJ5Ylhfd25hVzZSc1NfNGJfbERGYWEya21hQjJNVWZ5U21HS3pEMUlWdzZMcWVnNHVJdUJLel94OU1HcXNXWGZmcVhZSWctd9IB5gFBVV95cUxPSEtmTi14LTVLNVpNV09sYkIyYnpOU1FSOTFST0YtOTVaWEprS3loeWgtR2JLVXhtM2J6Sm8wNlZKS1NqNVFlcHRxbm8zUnEtbl9WNEIwTHNjemRVcFZiQWJ1aE1zNy1Ya1dRQXJJR3I3MXNVQ2lDR3NxWWdBckNCb0NKRU9qUEJkeXlwNktxVk5STXExNkc3bDFfNmZrLXN1ek4wbTh4bGlWYTRjVUMxNGVqYVZTOVVqc2FTdUZ4RTNGWXVhUEZvT3lHQVNLTjVOLUIzYUt2NmJIMExhMVdsR3RTdlkwdw?oc=5",
+    "news.google.com/rss/articles/CBMijwFBVV95cUxORVVXRlV2VDBxemdGZW40X04tcXJnYmhBWkJCd2w1Z0xaNDBDd1JuWERxRFhOVm5SeFljWWZmWTgzblZRS2E0UHpsdGVwaXNOTEI4eU5pS1dJaFk2RXM3RlBjTzdoeVBZQVdTZnZpTDBTMEVUV3FKbXZRNmR5MGJ0dnk3RW15Mm1HdWFWU3UzRQ?oc=5",
+    "news.google.com/rss/articles/CBMikAFBVV95cUxNSHRkRndCTHFOb3ZBbHNpMnl6ZjFaMjJQY3hrQ0JtU0RLTjYtRk9GQmU3ZDFYbEdTVmQ4bXJOeHF4d2lGSk1jTHlPMHBMMlpYdXZQNDJISzZMWlJET1dsZUVxdmpIdDZHdFM0Y3IxMmtPNWFfM3NhVm11NFFLM1o4YWlQbnEtaUtrNk5JZUdkVkc?oc=5",
+    "news.google.com/rss/articles/CBMiwwFBVV95cUxQN05BOU1qMjUyNmVlZWtycDc1TTZsMjl6UUVyR2p5bjF2QXJfZ0FDbVoyRmU4NHAxTk5PSE9tTG5FNXlJUHBtekI4cmhUS01Dd3ZaUnYyYlhCOGFxWkNFcXYwekNQS19PYmt3dUlYLVlIeTY5Tmg3TEFDQm1DSHZFeHgzdmFKZl9XcmdidXFlQTNTTUUxVnMyUEwwUE41TDJDWHV1UHBIV3laRzZZSlRCbUJUdFo0Mm9kMG80eFMxQkRzY1k?oc=5",
+    "news.google.com/rss/articles/CBMirgFBVV95cUxQdV8xQTBlQVlKaVl5d1EyOEZpaXp6bDhybEpQelVjay1jRFlVQVVFOV9kWEdmMFVuNXJ6NWpFMHhCbWl6TXdrYjZPRGJWbUVIOVJhOFhWdDBGRUtkcWYyY01yclVPd1JRaUNQclI0SGU1bFVxVGMxS1pwblVmSnA2azlnazRWTEFRTlRFUllUVDljTk5WWnFJOTBOVV8waWZscW9rMDE4cWhKc3hseVE?oc=5",
+    "news.google.com/rss/articles/CBMiTEFVX3lxTE9hVHlUTV9UaFlEU1Rxam03Y3RCUFlkNWNHclFoVF9MZXYzRzVZZUdUQ3JFeWpKNzFtbGNGcHdFUzI5b3M1SDVMa05ScUM?oc=5",
+    "news.google.com/rss/articles/CBMipAFBVV95cUxQaFcwWEUxSDFiZU5VZDZ2UTlxRDQyYUFCNGl3NWk2X2J1Y3NILWVUUjdMa25DWXFSMzJaRFdlZ0sxWEN1YkQ1NUUxOTJtUnU3UG5tR0JWTzZDbjd4aG43QzV0djBUQzk5TjF4QTFzbm0zRV84VUJJY3otWVM3Nl82X2k3NGdNOXYzVFcwOWJjZ09hS2lIcEV2cS1zLU91OHVrbHJCN9IBqgFBVV95cUxOZXlueG1DRnNGUmZORE1HOVE5cVFmTmNrNVVkNFpTbG02WTJYS3lQa2xoZnJoTU9OSDl4VTdHak1ReWdOLXlQRlZOYVNWOGhhWlItLUxweXRMODd1alVkZXVLMExuRkNwNkV2LXZlWWk4Sy1DSUJrMXZmZlcwUFlzNHdfd0lMcm54SFNGbkRjajY2VjBzWWJyM0hfTk1fd3RIbmlvZkROSDJYdw?oc=5",
+    "news.google.com/rss/articles/CBMitwFBVV95cUxPLXBraU14WVlUd2Z1eW5QZ21HV3daZWNuRnVCTklTb0ZFRzFLa2NacmtYQkZTYWtVYUwwdGNvQTFaMHhDcDMtTDBhYnptYVUyZUFEZTJxRTd5a3kzNFhRYmtpMGxwdkgtZnFPUVVrT3lUTWVrRmQtTTR1dmVaTmpzbUt0Y1I3WGlMSEo5aU1xcmlxaGRqSkM2cmdaZV9oeEl1NDRpclFOaWdkTG83cGdjUmR2OTJUMWfSAbwBQVVfeXFMUGxfMHpDbkp5UGhNLUE5bXRmbExWZHhyTExzVXBsdUxTV3pKLXd3OUd2Z3JFd0pyRU42QlNUWHhaMnprYXFqLTJTYWQ0NnBpZktmdEJIQ0RmaVNsMl9GVzAtVGVsbldrUlBBeGtueDhWQTF5b0tkSVJNSGJobFcxSnB1dkpZNnM1cjBHczdXRzhIYlBRbTBHV09GX1FCQ2szdWJhSGVkNGVVakduTlE3NTVqdVp0QmV0R1cyWUw?oc=5"
    ],
    "also": [
     {
-     "source": "USA Today",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5"
+     "source": "Scripps News",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5"
     },
     {
-     "source": "Palm Beach Daily News",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5"
+     "source": "23ABC News Bakersfield",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5"
     },
     {
-     "source": "St. Augustine Record",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUmd0aWhBeHVhSGhTdmd3Z1dTMXNjWDJWenhXaUdTRG1PVk9CT0xtcXNITG9ydEVXb1FPWFkyakpJM252Q1NDdkJRTDJOeW1SVzJJaThPMjIzaEVSNktnblgzZkZOWl9IanRkWTRZemtpZnNCUm9lemZGT3VFTHhlTDhmTzhpS0MyZWxGQjZIUWNnWXhFYklqZ2h1aURNNXkycXNtS0F5M3dOd2Z2S3ZFMF9OUUo0MUxOSDVVMzVFbWxCSWNLYmc?oc=5"
+     "source": "WCPO 9 Cincinnati",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNk52SENfTDZfTDVjRVEwcU4wa01tLXhtUmNCM2lMYW03WDMyT25jV3ZEVlFlLVVqNGt4aEdrTlZoM2VCR1VaMlZBOWNLcEZVb183ZUt4VVVzME5Ob2V2MXlXN212Qi1ZcVF1M2k3Sy1mcFRWUXBOMC1FMWFqNG9xekM5WDNtcXRGUUI3TDhfX3U4aUJzMVRBZlo3djJ3Q3RSdDZSOWVXemVKTDQ?oc=5"
     },
     {
-     "source": "The Florida Times-Union",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUV3SHU5LWM2OVU1bS05NFMxWS1UQ1ZUQ0Q4cDlBbm5KcnZ5UGtzTzVtLVhPcE5TYkFzYVBvOTBfQTZuWkNfU09BdXpDcHh6WDFfRkF5VE90d3lXOHlUYTJneWlXQ1FneWh1UmVjZjl5YnlDYmp2bThXZml3OG9rX2huNmYzTHN3Q19nOS1ldGlyNkZ3cWQzQThwWmFUbFNSaWh4dmoxR29rOEdWUjBvdFFFQnJQN0JXejZrc1BSX0NRN1FuMUs4?oc=5"
+     "source": "WTXL ABC 27 Tallahassee News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
+   "url": "http://www.nepalnational.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+   "source": "nepalnational.com",
+   "date": 1798568100000,
+   "text": "",
+   "topic": "AI",
+   "outlets": [
+    "nepalnational.com",
+    "utahindependent.com",
+    "middleeaststar.com",
+    "japanherald.com",
+    "mainemirror.com",
+    "srilankasource.com",
+    "africaleader.com",
+    "trinidadtimes.com"
+   ],
+   "keys": [
+    "nepalnational.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+    "utahindependent.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+    "middleeaststar.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+    "japanherald.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+    "mainemirror.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+    "srilankasource.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+    "africaleader.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+    "trinidadtimes.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+   ],
+   "also": [
+    {
+     "source": "utahindependent.com",
+     "url": "http://www.utahindependent.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+    },
+    {
+     "source": "middleeaststar.com",
+     "url": "http://www.middleeaststar.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+    },
+    {
+     "source": "japanherald.com",
+     "url": "http://www.japanherald.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+    },
+    {
+     "source": "mainemirror.com",
+     "url": "http://www.mainemirror.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
     }
    ],
    "points": null,
@@ -96,259 +178,54 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2FnZGpBaVVOS1EyQ1JNbGVFNXJSOFFzVjZEa3U0a2hlZW1NQmdwNnJyOFdBdlRxVXduVjBLMFJOalBzOW9OM09DVlE4ZmNUQ2dCWmM2dG1VQ3d1X2cyeUhLeVVyTktpb1BHaDkxakdTLTB0OUpuTHdyZGUyS0YxSU5IREFWeldPalJtVV9heG9PbGdlLWx1QllHem5FTFkzc2c?oc=5"
     }
    ],
-   "points": 502,
+   "points": 524,
    "pointsFrom": "Hacker News",
-   "comments": 126,
+   "comments": 133,
    "discussion": "https://news.ycombinator.com/item?id=51105330"
   },
   {
-   "title": "AI, digital lending and 5G to shape India's technology sector in 2027 as focus shifts to business value",
-   "url": "http://www.laosnews.net/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
+   "title": "Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains",
+   "url": "http://www.laosnews.net/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
    "source": "laosnews.net",
-   "date": 1798567200000,
-   "text": "",
-   "topic": "AI",
-   "outlets": [
-    "laosnews.net",
-    "greekherald.com",
-    "kenyastar.com",
-    "indiagazette.com",
-    "floridastatesman.com",
-    "northkoreatimes.com",
-    "hongkongherald.com",
-    "afghanistansun.com",
-    "sierraleonetimes.com",
-    "cambodiantimes.com",
-    "myanmarnews.net",
-    "russiaherald.com"
-   ],
-   "keys": [
-    "laosnews.net/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "greekherald.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "kenyastar.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "indiagazette.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "floridastatesman.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "northkoreatimes.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "hongkongherald.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "afghanistansun.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "sierraleonetimes.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "cambodiantimes.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "myanmarnews.net/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
-    "russiaherald.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
-   ],
-   "also": [
-    {
-     "source": "greekherald.com",
-     "url": "http://www.greekherald.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
-    },
-    {
-     "source": "kenyastar.com",
-     "url": "http://www.kenyastar.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
-    },
-    {
-     "source": "indiagazette.com",
-     "url": "http://www.indiagazette.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
-    },
-    {
-     "source": "floridastatesman.com",
-     "url": "http://www.floridastatesman.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
-    }
-   ],
-   "points": null,
-   "pointsFrom": null,
-   "comments": null,
-   "discussion": null
-  },
-  {
-   "title": "Telangana Assembly to Reject Delimitation Bill",
-   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-assembly-to-reject-delimitation-bill-2018538",
-   "source": "deccanchronicle.com",
-   "date": 1798614000000,
-   "text": "",
-   "topic": "security",
-   "outlets": [
-    "deccanchronicle.com",
-    "bignewsnetwork.com",
-    "prokerala.com",
-    "siasat.com",
-    "webindia123.com"
-   ],
-   "keys": [
-    "deccanchronicle.com/southern-states/telangana/telangana-assembly-to-reject-delimitation-bill-2018538",
-    "bignewsnetwork.com/news/279533011/telangana-assembly-passes-resolution-rejecting-delimitation-bill",
-    "prokerala.com/news/articles/a1855210.html",
-    "siasat.com/assembly-to-take-up-delimitation-bill-brs-seeks-egg-racket-debate-3610632",
-    "news.webindia123.com/news/Articles/India/20261230/4538350.html"
-   ],
-   "also": [
-    {
-     "source": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279533011/telangana-assembly-passes-resolution-rejecting-delimitation-bill"
-    },
-    {
-     "source": "prokerala.com",
-     "url": "https://www.prokerala.com/news/articles/a1855210.html"
-    },
-    {
-     "source": "siasat.com",
-     "url": "https://www.siasat.com/assembly-to-take-up-delimitation-bill-brs-seeks-egg-racket-debate-3610632/"
-    },
-    {
-     "source": "webindia123.com",
-     "url": "https://news.webindia123.com/news/Articles/India/20261230/4538350.html"
-    }
-   ],
-   "points": null,
-   "pointsFrom": null,
-   "comments": null,
-   "discussion": null
-  },
-  {
-   "title": "Astronauts conduct third spacewalk to repair ISS cooling system",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5",
-   "source": "KRTV",
-   "date": 1798610100000,
-   "text": "",
-   "topic": "NASA",
-   "outlets": [
-    "KRTV",
-    "Scripps News",
-    "23ABC News Bakersfield",
-    "WCPO 9 Cincinnati",
-    "WTXL ABC 27 Tallahassee News",
-    "The Times of India",
-    "cbs19.tv",
-    "C-SPAN",
-    "France 24",
-    "WCVB",
-    "The Straits Times",
-    "upi",
-    "International Business Times UK",
-    "CGTN",
-    "Saudi Gazette",
-    "A News",
-    "NASA (.gov)",
-    "CBC",
-    "Howl.Link",
-    "RFI",
-    "Sharjah24",
-    "NDTV",
-    "South China Morning Post",
-    "WTOL",
-    "Latest news from Azerbaijan",
-    "ABC News - Breaking News, Latest News and Videos",
-    "ABC7 New York",
-    "ABC11 News",
-    "CW39 Houston",
-    "Good Morning America"
-   ],
-   "keys": [
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1IMzNBc19iOTB0TXFUYmk4LUVNdDllV2p0Yzl6cDVkNHRqVGdWaFJmUUtUdzNsMkF5TUxSZXJXNEREVDE2bUw0b2tXUTJOS3hOMUFsNmQ0cy1ZVmV1ekhyajQ5bHJRQWxyUGY5TEwwMlVCejR0NXJwWHZROGhJOU5pbENNMWN5Rktld05iS2ZrRm1RNXBLZml6ZFhXMmVndW0wZ0o0U2FrNkE?oc=5",
-    "news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5",
-    "news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5",
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxNNk52SENfTDZfTDVjRVEwcU4wa01tLXhtUmNCM2lMYW03WDMyT25jV3ZEVlFlLVVqNGt4aEdrTlZoM2VCR1VaMlZBOWNLcEZVb183ZUt4VVVzME5Ob2V2MXlXN212Qi1ZcVF1M2k3Sy1mcFRWUXBOMC1FMWFqNG9xekM5WDNtcXRGUUI3TDhfX3U4aUJzMVRBZlo3djJ3Q3RSdDZSOWVXemVKTDQ?oc=5",
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5",
-    "news.google.com/rss/articles/CBMi7wFBVV95cUxNbjR5WmVJQVNkTjM1SVZhYlNUcmNJcm1pOFBBbjliN0FXOVZFWERZM19tRTY1VjdYMTc0bk1wV0N0dE9LckFJRnM3Mk9jcG1ud0FRdFp5Z0NFbnY0OUsyaUVvTHVZOXA4M0U4YXFHMHlfNHl5WkVINDc0dU8xcXM5WWlENXRuUlBZQ1Mzcm1wRVhiLUtzMUR3dnFYVWdTRC1VV1BtYTZHUE5pczdUbzgzRDJ5c2FQdDIxM3g1cGItbENibVU4bS13N25iUjNIVlJIVzlUZ2FiVlo0VlBxb0hWdk85aVBYcW9SS3NzamNRQdIB9AFBVV95cUxNaVJMSEJGNVF0TGZYWGFHWnJPSlo4XzNZNmE5ai1rVGFHTXdXdzdOX3ZZMWkwT3V1cktKWFRvTXByVVozVkZVQnRYeVNXRjd4SFVWQVdtUzZIV2cwbkhwOXNVeDJ0ZWl1YTljZGE0T3VDZUpMRko0VlVBa2x3dXRIWWJsaTRGMWxQR1loZkRkTjhIYWdJQjltMWpfQkpJREZxbThpblJ2UjRqSlE2aS1EOFFzb3pMUUxDRndYemR5WGIwSHY1UTJWMHprN0tGNXJOdmVxb19rd0t5ZmVhamNXTkZRdXIyNVhOMjIzVlUzd19rRmZp?oc=5",
-    "news.google.com/rss/articles/CBMi4gFBVV95cUxOZjZ0N19nMTh4Ul9JMlNxR0V4ZGpESGZvLXphbUVIUlU3bmJuRjF6Q29KazV2X0kzOG1fdjA2QndSSXF6Wjk1SGdzZzhxOFdsRExSaXVxNXQ1N0lmanBVRnA2R1l2SEloNDNjR0V0TzlvYWgxME1ER3pDWjlrQjRudkNoMHVOQUsyYk5rdlFLVkhySi1jemhtcFVXTU5IbGVyNFdVU0lVV3ItWjRiNEtQYTY4eEhRcUxzTHNkWndaYnZ6TmctWWN3eDRjVXZNLTN6YWpGeS1ENU13Um9ERjNVN0dB?oc=5",
-    "news.google.com/rss/articles/CBMi3AFBVV95cUxQYVU5bnBSazM5emtXUE56U01jejMweFl3aUtTY3BuT3gtcEw2aUhyNW1wQktUendMWFhfYkEzN1JyYzBkTUM5VmU3aExxMFlzamJZNmlvRVNVN1c3VDdUQ3VjLXNncUFlMVhGNjhGOFZwVHF3WmNfUWRaTEZkZWZrcnNSWkVWR0M1SGNacjZzSjgtZHZ0eGQtcUZUbkx2emFNQ1dDUzVYNTlOUTgxbkRRTlJUUTVOMXNjeWQyZHhaSG43bndPd2V1NlpnOXJiWGVYYTBnQU5TQ1JWTzN6?oc=5",
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxQUjlFODNOTEhwUFBRRGdveVhidzM4MldGbFptVWwtNVdza3JRT0djWFNQb0N6c0wyM1Q4WGFBc1ZpbzRjT3pKbW9ENnc2Rm56VFJieF90S1QtMkFYWVdHNFRhaW9EWHRfY1dLdVRfMHdJN21tZnI2em56RzBFTjlnWWpzSThyX0tXWmk1b1NidGZTNVAxMGMxekRMVWFfOFlHVkgzOXh0SnVDaFk?oc=5",
-    "news.google.com/rss/articles/CBMinwFBVV95cUxOMFBEYVhzLXdfQzNWcl9ScTFjeHgxLVoySlNLRDRGOEpjRk9qOW9aWWxOOHUzWDBNWUZsZENXdVlscklDQ1dJMkxWMi1FT2w3M1VJNnpEczUwUVNpZ0U3NW9RNTM5a2FoT1k3SVlOQWhlWDQ0Y05rMDJNMldFWjU1c1I2MzRkNTFpbWYtMzVnTEk5X1FYN3M3UlBReWx2Yms?oc=5",
-    "news.google.com/rss/articles/CBMivwFBVV95cUxOUjF3VU15cjdBNXlBN1phRnFRS0ozUnp1WUNWNEJRdW1FV04xVVIxT0ZVM0phVlhaN1o5eFo1MmY0d3pUTDVGVGl4SXdhS2d4bHlQY2VqOTg5RlUzNzlsMmoxNVp1Ul85ejZkTDYtbG5kdlJzSHU1V2FsWmVXVHNGcTZBVW8yRzFNVjJrZ1Q0dWZQZDVyaGZINHFIQUdCeDdpLU5UX3loX19LbHh1Y1JJRi14RGJYakRhNUs0elVzOA?oc=5",
-    "news.google.com/rss/articles/CBMitAFBVV95cUxNWklyU3NLVW93MEU2ZFZaVF9nR3h1QlRqWXBHMFpWZUtKSGpyUThjT3paZ0ZsUElfanNOYzUzV05Hc2ZIajZoTEFkREN2RTN5N2FtMDhLNXdkcUpyNllDZXQtYTMxeTFFdHFPTERvTjBINUNsQ3hLWGRxUkZ1UTR2UHlYZjRMal94YmE4U0pJa01JcGV0WFJUb2VSVGh2dXFyemJvQjNuTWRRMG52WEFYZERLT1_SAboBQVVfeXFMTndGY3pUMkJsYlJTSGFZeFI0bEdIdG1laEVneWxVcXFkVzl4bXRpcXhMVFdMVHhESFlLZmlZXzY5cUYwZVdMcDBSaUMyWFpZQ25KWFZQa2I1cHJpTDNqNFJKdDEwN0hSOUF0TFlqNmxudTBaZnVfY2pWNXQzSXliOG9kcnJtS0RyTkdZcUd6ZXZCeFBucFBRcTlQSHVRblZQaTdXdVJNZGNFVndMaGl2dDFMVGh3WnFkTmxR?oc=5",
-    "news.google.com/rss/articles/CBMiigFBVV95cUxQTWw3UUJQNnA5WXJqOXdpY0FQSUVhNFM3Y1JneTgzR2hXNmUyTEJWbTFMSE4yTDE5YWJDeklyb0NweFFielU4dkxpYkpYT25NMklveFZDNW5ySVAteHVuNlBQTGNhNkx3b2Q3dUdXUVFBQ0h4M20yYXMtSTNBaEJNVzVPVXZfNWY5S0E?oc=5",
-    "news.google.com/rss/articles/CBMiwAFBVV95cUxPZEJRWWQ2RHA4c3lyMl9Pdm03UUFrTDl6VHgwSHlDaTJVWEtJenFUTjFGVXJtbDRZZ1RIT3pmVDFxYVJGYW9sbmhsUUxaYVFUZ0JCUnpXX3MweHpsZklma00yTHFKbmFIV2h0SnM2eDlmRm5tZ2E4UWFva3NFTzg3UkNWbTNzdHVHVkJ6WnNHQldqTFpTa29fLW9CVVN4c3lzYXp1M05FcTVueVlrQkZOR0RmVXNEMkZfeC1WcWpYMVY?oc=5",
-    "news.google.com/rss/articles/CBMitAFBVV95cUxOSTVVREtfZERiaG1EWjdwVkswYkZTOXd1ZWpnRWdSRGlUcHkxZndwTThlcFliWlNBY0UtUkc2a2w2YTg5LUlkbWljMi0yU0drR19RbmQ4NmNQcGw5U0NIUmMxZmFMbkNTUGs2RnlOUlVYcUxyTUVXUFp4bFpTdEotRGRkbFUwVk1Oa001RU14T3oyY244SmsydVRuUVBncjJHb2lTM2VIclcwNG9aSjVxNlgzMW0?oc=5",
-    "news.google.com/rss/articles/CBMiwAFBVV95cUxPR29LZzhIeHdOb2tmdjY1Q0NNb0x2Vl9xQmFLdGFaU3dmeW1zWUUzN0tKSE9tNzUxdWdaVzVlZnpnY3FCeHY2dktPbTdJU1ZJR1FpVEQ0V3BmWnhXOUlVTkVYX2pYTnFkdW5QM0VfTFpHOVU0Q0VYZHkxSnFsbnRqNVFkbWQwNHgzTUNsbG10am5uY0xkSXRPVkdnbUJPTzBCa21QYlVYVk1TdUJuMktXanJoN2JXOWxuMWQtSGNyZ2PSAcYBQVVfeXFMT0F5NVF4LTZPbXBEandqRHlpMjZGeGNfTmM1NEVOVzZBdFZPQ1huaDNmbk10VXV4aXJYcDk1dEZtb3hKZTc4YUktdDBMODk0ZWlwaTBXQUl0OUM3ZU5ENHBpRGhxVFBFYkxhc29odjE0QkxyUldjaUdQMUZlamdNNFBHdVU3ZWdzT2F4ZTZLMDJrbjBDbVFJT2pXMnZtMy1Xc1VOLUdLOTFlSVNnQ01DcDhNMEEzbGR1NVE4b3R6WjBZZ2ZuMm9R?oc=5",
-    "news.google.com/rss/articles/CBMiuwFBVV95cUxNeUx2bG9TTjdxdTgxSjI2R0pjYXkzYjg2WC03OE9GazFCeFF5QjZ6WFJuUkFPU2tNVU9NbWljc05weHJ0NGJsWEVTQVdoVS02dXd4bHBJY2MtalNxaDEyN1k3NzZ4VEllVGVhUEJOSGo0c2k1OUxpbC05QlFvLW9JbURtUXBFNzBZV3NfVjFKOHQ0cElDaDlhVHBmOHEyanNMYVEzWjU3eWc3M09mLTZHX0pzdHpnUGw2UGVr?oc=5",
-    "news.google.com/rss/articles/CBMijAFBVV95cUxPMFNvVFlBcmpuQUc5THdRclRDSzVNSGNYbmk5NmxOcjNndERpdWxmOXpMaUo2cnZTS25EVlpqdHhoZkNTSlBIYTNoVkhMVkd4cXN0X09EdGRSSUlyRnRtZXZvbFlrMU9BbFp1ZWVTbElaU1JobnJsa00tbEV3MlVwYXN6dG9FU19PUUFyVQ?oc=5",
-    "news.google.com/rss/articles/CBMiO0FVX3lxTFBhYWZ3c2R5YXVsN21PdmNRNzFqTzZGSW1CSlBxZmh2UEhoT1ltVUFvRFhQUUJGc0lRblZn?oc=5",
-    "news.google.com/rss/articles/CBMiuwFBVV95cUxPcUpsZURYV1RuZlJmeEwtVXZyRXg5X1dGQjNRUVZOQWZMM2l2QjQ5cHhCWi1hSDZvam0tVGszMDNjN1NQeHhEQ3ZtRnZDRW55d1FiTmtXck5FWll6cWYwMGVIaTdzX243MmFPc1BnYURZNW9paEJ5cy1mSjJFdUZOSGVHeGJQdlNHaVdlLUxsOGZidEkwamxBOHZ0T19CZ0FBTDNjdE82U2NNX1BBMV9RVlN6TjhoTlhqQ01r?oc=5",
-    "news.google.com/rss/articles/CBMiW0FVX3lxTE9ENDJMVkVhSXJuMTIyUHdxN3REaXlndnAyeUFOWHhJcVhYTFBmNVRDcG94djRBWk90SlQxd1NaLUFKdG5UeUp3eFAxZUtZb0xKVG5wSU01UmRrUU0?oc=5",
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxNVm9MV0lHWGxsR1FmdDZUZU05VGY1enBDQk5yQ2M2cWVnVnh5bXJzb3d2bGZoSXg5VGtlS1pCcWpJMXc5ZGdldzVXZUJkTmU4TWdjZmpXekROUVhnZldiOV9vSTRxRlY3NVFZNFJHbWF0T0dCOUt5R1ZYbDlOdWd6Z1JHeU1DQW5KZDdYQ0FOUDBJaFd2QjhiZ3dNTkZjRkIwSFFpVlJPckZXcGfSAbMBQVVfeXFMT0RMVTIwZzJadkVBOTlfWGtnblc0dzFPR0FkNFlaYm5NczFVcmtkSkxGSDN5RFpOUkw0WXJWcUdVZEpfdC16TnpscFNJMjV4dlQ2NTlwYk5UalVUUC1rSkZQMDhlWDFNRXNfTDU0LWp0ZFVRTEtIMjZBbTR0YmJGSmV5YjZBVWF5VmhRdTZMNENqY1lpMVA2SzJGU2ZQN1lHaEQ4Ym1QRklGdTBUTTFPLVpuc0E?oc=5",
-    "news.google.com/rss/articles/CBMi5gFBVV95cUxOVGVwa3RSU1lCOXQxMnpZNkcxTWFOcnNQYlVZbXNRbWRnQmU4aXl2TEtYdm92TDdzRmNCcnVIc25OamU1WUg3V29EQzlJUmRzQlJYcV9tVW9yZFhlRXJfbXBDWlBtWFNkakpaRjl1S1ZIWUlMSkEtNEZZaGMxcERXWTE0M2tEd3VCLVI1alRBdnhEYkxqQ3FoTmY0SVotMVJ5Ylhfd25hVzZSc1NfNGJfbERGYWEya21hQjJNVWZ5U21HS3pEMUlWdzZMcWVnNHVJdUJLel94OU1HcXNXWGZmcVhZSWctd9IB5gFBVV95cUxPSEtmTi14LTVLNVpNV09sYkIyYnpOU1FSOTFST0YtOTVaWEprS3loeWgtR2JLVXhtM2J6Sm8wNlZKS1NqNVFlcHRxbm8zUnEtbl9WNEIwTHNjemRVcFZiQWJ1aE1zNy1Ya1dRQXJJR3I3MXNVQ2lDR3NxWWdBckNCb0NKRU9qUEJkeXlwNktxVk5STXExNkc3bDFfNmZrLXN1ek4wbTh4bGlWYTRjVUMxNGVqYVZTOVVqc2FTdUZ4RTNGWXVhUEZvT3lHQVNLTjVOLUIzYUt2NmJIMExhMVdsR3RTdlkwdw?oc=5",
-    "news.google.com/rss/articles/CBMihwJBVV95cUxNZHd0emhnSm1RRVJvSjN6bGZaUUNWOFA5RkI2ZVFiT0dWRG4ya2xlVXpRWU9FeTZSOWVuQnQwWEZEdW42dXpDTGZGSmtBVU5Oa3NaZGt2NzFuVVdfWEZDRkF4MUFUbGZZT1A2VGY2RFpkdU9jU3Z3bHhVSTliTVh2eEJPSWVpRFc3TlphUUNRUlc5ZW5lbG9ZbE96aXd1QnZFR0k1OV9GUG5JWTJwX1N5NlpWU1ZERnNlX1NscVo5ZUs3RWQwNW1oRThEVmlFQ2NtM1o5b3Q1c2N6RGlYaU5wN1RBYXpwVXVkZ1pOeWJ3b2xfaWMzbk1USEVWbElKWmpzaXpUd2Jpdw?oc=5",
-    "news.google.com/rss/articles/CBMijwFBVV95cUxORVVXRlV2VDBxemdGZW40X04tcXJnYmhBWkJCd2w1Z0xaNDBDd1JuWERxRFhOVm5SeFljWWZmWTgzblZRS2E0UHpsdGVwaXNOTEI4eU5pS1dJaFk2RXM3RlBjTzdoeVBZQVdTZnZpTDBTMEVUV3FKbXZRNmR5MGJ0dnk3RW15Mm1HdWFWU3UzRQ?oc=5",
-    "news.google.com/rss/articles/CBMiTEFVX3lxTE9hVHlUTV9UaFlEU1Rxam03Y3RCUFlkNWNHclFoVF9MZXYzRzVZZUdUQ3JFeWpKNzFtbGNGcHdFUzI5b3M1SDVMa05ScUM?oc=5",
-    "news.google.com/rss/articles/CBMipAFBVV95cUxQaFcwWEUxSDFiZU5VZDZ2UTlxRDQyYUFCNGl3NWk2X2J1Y3NILWVUUjdMa25DWXFSMzJaRFdlZ0sxWEN1YkQ1NUUxOTJtUnU3UG5tR0JWTzZDbjd4aG43QzV0djBUQzk5TjF4QTFzbm0zRV84VUJJY3otWVM3Nl82X2k3NGdNOXYzVFcwOWJjZ09hS2lIcEV2cS1zLU91OHVrbHJCN9IBqgFBVV95cUxOZXlueG1DRnNGUmZORE1HOVE5cVFmTmNrNVVkNFpTbG02WTJYS3lQa2xoZnJoTU9OSDl4VTdHak1ReWdOLXlQRlZOYVNWOGhhWlItLUxweXRMODd1alVkZXVLMExuRkNwNkV2LXZlWWk4Sy1DSUJrMXZmZlcwUFlzNHdfd0lMcm54SFNGbkRjajY2VjBzWWJyM0hfTk1fd3RIbmlvZkROSDJYdw?oc=5",
-    "news.google.com/rss/articles/CBMikAFBVV95cUxNSHRkRndCTHFOb3ZBbHNpMnl6ZjFaMjJQY3hrQ0JtU0RLTjYtRk9GQmU3ZDFYbEdTVmQ4bXJOeHF4d2lGSk1jTHlPMHBMMlpYdXZQNDJISzZMWlJET1dsZUVxdmpIdDZHdFM0Y3IxMmtPNWFfM3NhVm11NFFLM1o4YWlQbnEtaUtrNk5JZUdkVkc?oc=5",
-    "news.google.com/rss/articles/CBMiwwFBVV95cUxQN05BOU1qMjUyNmVlZWtycDc1TTZsMjl6UUVyR2p5bjF2QXJfZ0FDbVoyRmU4NHAxTk5PSE9tTG5FNXlJUHBtekI4cmhUS01Dd3ZaUnYyYlhCOGFxWkNFcXYwekNQS19PYmt3dUlYLVlIeTY5Tmg3TEFDQm1DSHZFeHgzdmFKZl9XcmdidXFlQTNTTUUxVnMyUEwwUE41TDJDWHV1UHBIV3laRzZZSlRCbUJUdFo0Mm9kMG80eFMxQkRzY1k?oc=5",
-    "news.google.com/rss/articles/CBMisAFBVV95cUxOT28zRklUNzVlYzZvWWdiWS1sQXpjVmxYX3NpQXdBSVU1SlNqZkRwdzRkSFFhandMb0lrOFhRd3lzOXZCY3Zsd2ptckRYUFRlVmQtWVRGOUhOWG9vM3JkbHp4eGgxWEJJZjNwQl8zZXlLQ1JCWVZNWXhNRkVUdHlXSzJtelBSQUpoMG1GWm5sVGtfNzZqZVRhWEQwN3U4dmhIUHBCWHYzZXJKc01SMER0T9IBtgFBVV95cUxONHItSzJvOVc5eEtfbHNBU2tKc3owSXltelY3dExIdUpjV3R6enR5SU9xdF8tRG5Lbzg0STBOSENqak5TamtmYjZLRW5BRENfU0JvdU1md2Ntc0EtQzRnLTIxRmNQNS1leS1Eb3hiWV9RYmlwNktSZXZzVF9yaGpZQ2JpZzBpeWZETXpyYXZmZUtueUpwSEVXWVJfcFBXZWVXZ3FZLWJZZ3RUOHFfWHRid3pvZWNZQQ?oc=5",
-    "news.google.com/rss/articles/CBMitwFBVV95cUxPLXBraU14WVlUd2Z1eW5QZ21HV3daZWNuRnVCTklTb0ZFRzFLa2NacmtYQkZTYWtVYUwwdGNvQTFaMHhDcDMtTDBhYnptYVUyZUFEZTJxRTd5a3kzNFhRYmtpMGxwdkgtZnFPUVVrT3lUTWVrRmQtTTR1dmVaTmpzbUt0Y1I3WGlMSEo5aU1xcmlxaGRqSkM2cmdaZV9oeEl1NDRpclFOaWdkTG83cGdjUmR2OTJUMWfSAbwBQVVfeXFMUGxfMHpDbkp5UGhNLUE5bXRmbExWZHhyTExzVXBsdUxTV3pKLXd3OUd2Z3JFd0pyRU42QlNUWHhaMnprYXFqLTJTYWQ0NnBpZktmdEJIQ0RmaVNsMl9GVzAtVGVsbldrUlBBeGtueDhWQTF5b0tkSVJNSGJobFcxSnB1dkpZNnM1cjBHczdXRzhIYlBRbTBHV09GX1FCQ2szdWJhSGVkNGVVakduTlE3NTVqdVp0QmV0R1cyWUw?oc=5"
-   ],
-   "also": [
-    {
-     "source": "Scripps News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5"
-    },
-    {
-     "source": "23ABC News Bakersfield",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5"
-    },
-    {
-     "source": "WCPO 9 Cincinnati",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNk52SENfTDZfTDVjRVEwcU4wa01tLXhtUmNCM2lMYW03WDMyT25jV3ZEVlFlLVVqNGt4aEdrTlZoM2VCR1VaMlZBOWNLcEZVb183ZUt4VVVzME5Ob2V2MXlXN212Qi1ZcVF1M2k3Sy1mcFRWUXBOMC1FMWFqNG9xekM5WDNtcXRGUUI3TDhfX3U4aUJzMVRBZlo3djJ3Q3RSdDZSOWVXemVKTDQ?oc=5"
-    },
-    {
-     "source": "WTXL ABC 27 Tallahassee News",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5"
-    }
-   ],
-   "points": null,
-   "pointsFrom": null,
-   "comments": null,
-   "discussion": null
-  },
-  {
-   "title": "SpiceJet extends suspension of scheduled flight operations till January 21 amid financial distress",
-   "url": "http://www.londonmercury.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-   "source": "londonmercury.com",
-   "date": 1798596000000,
+   "date": 1798622100000,
    "text": "",
    "topic": "India",
    "outlets": [
-    "londonmercury.com",
-    "cambodiantimes.com",
-    "coloradostar.com",
-    "brazilsun.com",
-    "azerbaijannews.net",
-    "bangladeshsun.com",
-    "batonrougepost.com",
-    "ohiostandard.com",
-    "nepalnational.com",
-    "heraldglobe.com",
-    "newyorktelegraph.com",
-    "hongkongherald.com"
+    "laosnews.net",
+    "taiwansun.com",
+    "kenyastar.com",
+    "middleeaststar.com",
+    "orlandoecho.com",
+    "newyorkstatesman.com",
+    "afghanistansun.com",
+    "southeastasiapost.com"
    ],
    "keys": [
-    "londonmercury.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "cambodiantimes.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "coloradostar.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "brazilsun.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "azerbaijannews.net/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "bangladeshsun.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "batonrougepost.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "ohiostandard.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "nepalnational.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "heraldglobe.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "newyorktelegraph.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
-    "hongkongherald.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+    "laosnews.net/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+    "taiwansun.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+    "kenyastar.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+    "middleeaststar.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+    "orlandoecho.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+    "newyorkstatesman.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+    "afghanistansun.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+    "southeastasiapost.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains"
    ],
    "also": [
     {
-     "source": "cambodiantimes.com",
-     "url": "http://www.cambodiantimes.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+     "source": "taiwansun.com",
+     "url": "http://www.taiwansun.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains"
     },
     {
-     "source": "coloradostar.com",
-     "url": "http://www.coloradostar.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+     "source": "kenyastar.com",
+     "url": "http://www.kenyastar.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains"
     },
     {
-     "source": "brazilsun.com",
-     "url": "http://www.brazilsun.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+     "source": "middleeaststar.com",
+     "url": "http://www.middleeaststar.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains"
     },
     {
-     "source": "azerbaijannews.net",
-     "url": "http://www.azerbaijannews.net/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+     "source": "orlandoecho.com",
+     "url": "http://www.orlandoecho.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains"
     }
    ],
    "points": null,
@@ -357,50 +234,190 @@
    "discussion": null
   },
   {
-   "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
-   "url": "http://www.myanmarnews.net/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-   "source": "myanmarnews.net",
-   "date": 1798563600000,
+   "title": "NASA prepares for Artemis III moon mission in 2027. See photos",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONHpEdUJYMXFiVWlfTjdGQm5UUHVYMWRDQVZTMDBtOUkxb2RLLXBWbExHQzhXUjdzb01CSERxWWVPaXdzQnFZbFVGT0ZEM3MwTW1WbElPX09YeTlaWGR0c1laTkFmZUc3SlE3VkE5MmlYeUNoM2NOUVBURTJHLXhCUERpU3VOR21uNGhnalVNRVljTnZaRUV2OTljN05XOW04UVdWNGJKVnp2VE1aUDJ3TWRwcmtzUnc5NXhtdnRWTm1HZGc4WVlz?oc=5",
+   "source": "Florida Today",
+   "date": 1798610725000,
    "text": "",
-   "topic": "AI",
+   "topic": "NASA",
    "outlets": [
-    "myanmarnews.net",
-    "northkoreatimes.com",
-    "caribbeanherald.com",
-    "sierraleonetimes.com",
-    "cincinnatisun.com",
-    "kenyastar.com",
-    "cambodiantimes.com",
-    "laosnews.net",
-    "indiagazette.com"
+    "Florida Today",
+    "USA Today",
+    "Palm Beach Daily News",
+    "The Florida Times-Union",
+    "Sarasota Herald-Tribune",
+    "FOX 35 Orlando",
+    "WESH",
+    "TalkOfTitusville.com",
+    "International Business Times UK",
+    "BBC",
+    "shattered.io"
    ],
    "keys": [
-    "myanmarnews.net/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-    "northkoreatimes.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-    "caribbeanherald.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-    "sierraleonetimes.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-    "cincinnatisun.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-    "kenyastar.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-    "cambodiantimes.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-    "laosnews.net/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-    "indiagazette.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+    "news.google.com/rss/articles/CBMixwFBVV95cUxONHpEdUJYMXFiVWlfTjdGQm5UUHVYMWRDQVZTMDBtOUkxb2RLLXBWbExHQzhXUjdzb01CSERxWWVPaXdzQnFZbFVGT0ZEM3MwTW1WbElPX09YeTlaWGR0c1laTkFmZUc3SlE3VkE5MmlYeUNoM2NOUVBURTJHLXhCUERpU3VOR21uNGhnalVNRVljTnZaRUV2OTljN05XOW04UVdWNGJKVnp2VE1aUDJ3TWRwcmtzUnc5NXhtdnRWTm1HZGc4WVlz?oc=5",
+    "news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5",
+    "news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5",
+    "news.google.com/rss/articles/CBMixwFBVV95cUxNRUV3SHU5LWM2OVU1bS05NFMxWS1UQ1ZUQ0Q4cDlBbm5KcnZ5UGtzTzVtLVhPcE5TYkFzYVBvOTBfQTZuWkNfU09BdXpDcHh6WDFfRkF5VE90d3lXOHlUYTJneWlXQ1FneWh1UmVjZjl5YnlDYmp2bThXZml3OG9rX2huNmYzTHN3Q19nOS1ldGlyNkZ3cWQzQThwWmFUbFNSaWh4dmoxR29rOEdWUjBvdFFFQnJQN0JXejZrc1BSX0NRN1FuMUs4?oc=5",
+    "news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1zb3lrZmhmNkZ1S19xaW1fSTA2cFE0UlFsSGdkZmluMnRxNWtJemEtTFVKaUR0bE9Na1NFalZVMHd5X1kzQmo4NFV2SmRDRzlIb05OSG1fQ3loT1Rxby1UXzQ2LWY5QkFOR3dZTWQ2SjN2RURaYUxVQW5VTW90UWpWRFk2eHdYVHpvUHpuS01CbmhRYXBnaE1zMjJyV3NBdmRvSWREdkRkOWx6ZzkzVHBzMHJ0dkZUVDFDSFdHMmtKOENFbjI2ag?oc=5",
+    "news.google.com/rss/articles/CBMiqgFBVV95cUxNcFJqMVl1V3ZXeldMY2RtNmN2Z1o3ZHFsSG1LaW93SnRCRUdSNm1ERE02anl2dVRoTnZpVU1Db2Z1dHh5YmlReG9WTnFLYTQ1ZkJiOG9pRFFfbVhqQXhTVWJuUFcya2kwQzJDTXFLYXNoS1pXQnBtSEQycWhqVjVyVWY3TzZnSU04QXk0OWh3Z0c4eWtaYkFjLXluc04wZjNBQlFyTHdhX2c4Zw?oc=5",
+    "news.google.com/rss/articles/CBMinAFBVV95cUxNZGFPMnhBU3hhUUhLdjhyRWRYOUlMc00zQmxzd3ZPZnBxODNJSndwa0xRWV8yMC15cklYaS1paHpjQkl5UGdFb0N0Vmhkanh6ZXduTzlJXzNxZDlzeUtHUVcxWC1sbG5BLVFTeld0d2xidlZoVThibVh3YlFUdjdpT05RSENNSlFYajZnTTU0ZjhWZUd6SGMtaDJLcGM?oc=5",
+    "news.google.com/rss/articles/CBMimgFBVV95cUxQblJyOHpCWm9CMmdzWVNEdUhUWXpGYXlPdnRRY2FXQm9KQkNwNE1xMVk4OU1WeXpyQTJDZ2NLSXJJOENVZEg4WDJIMHZCRF9NXzJnNG13eC1SU1piMkIzYkg3Ujd4dl9QNDMzWVZ4dm5FdEZfaDdWbTgwNlJtSVFQVWNJaF9WdmVBV1gxMnhQYkdVZGJabF9jdWhB?oc=5",
+    "news.google.com/rss/articles/CBMinAFBVV95cUxOSHVWTWhFeGZ6NTFGamdZRkU4RlVCZER5anRmb3ZRMV9WNERQUW5MNnI1WHFkUlp6T204bFFmakdpSUowQzR5WW9OVkNYWnAxczFVeGx5UDRKUDlwbXRXTGJhUjVrRldKODF6anM0QkFtdGZHV2V4SDhpWHRzOXF5eEw2LS1mXzgzMlEzZ09BcUpwYzc2LVhKMWRtd07SAaIBQVVfeXFMUENGVjlNQnh5WURfRFkwNnhwcUFDOWU0SnRuY3hmMXp3azllQ0p4UFhNcHZnRXZFZDNRcmpGcGZxRkJMNndMNE1EbkRvZXZibzZRa014cGpMVGtqNkkyb0U5YUNLWjRwdEp3SFZpeXhZRFJNem93RGh5V3Z2XzJNVk14SGRhVGVSOWg2aDNobUlQRm91ZnI2SDdmcFozM3lZQW5B?oc=5",
+    "news.google.com/rss/articles/CBMinAFBVV95cUxNWFhIcW43LTFQWmFvS1VienVhZUlYenVqSGpySEdhZVFlVjVURk9ZeENHcDZFRW5DdWE0S0liejBBTHY3MDZZbkNGQS1PeHBmTlRCMHN2SjdHaFdBZGh5MU9ycGlqMGFVYlNTTHlQRHdFZEtfcHJpT0Y1SDJXNWNXRlJnVHdyZVlFZ21KMndmUTRySUNTLW56YXp4aE4?oc=5",
+    "news.google.com/rss/articles/CBMipgFBVV95cUxPdUVCS1ZaNDR6T2JBMm5wb0Jhc2kzclJJQklJeWN6Q25KVnFKdjRieXBKUFJTVmdmSFA4SlpUVVhyVF94UHRUVkRtbm1ieXppdTNCdzBNaXUxaU9DN3RFcWhaVkMtZkdIdzlhQlFfcXJra2ppam52bFZzMnpzQjB4MmhZSFZ4UWZJTUZ3YmV0Q3lwTV9pMkFRaXltTkc1dnpVcWlzUWtB?oc=5",
+    "news.google.com/rss/articles/CBMiggFBVV95cUxOZ3VDUnExek5YSlotY0c0TDhjbWZWRkhua1l1WnlXRnlnaTFQc3ZydEJPel92Wjh0emlvdmE1MjBGeE1laXhaeU9DZDM1SG5wN2gyZWZnckY4OGNRQ2lURHRDa29oRjlKZ05EbHNCajNXVUM3ckwxTHFMRjRhYmRoTXdR?oc=5",
+    "news.google.com/rss/articles/CBMiW0FVX3lxTE1vNzZlYlJjWkdpTGdlWDBjSU5oU1BNZW5aelc1NFkxeVZjdXp1dUxWRHlySHViN1pVal9mbVB2NEdra1R2NFU1NmFkc3ZKTjdNTmQ0MF9kbjE0Zlk?oc=5",
+    "news.google.com/rss/articles/CBMihwFBVV95cUxOZTZ0cVBtSXRJTTJqdDRydXdhYW0yTU1yYlgteEUtdnRpeE50aXdSbWRwMjUzSFJtMFVIc1pTYk10ZFgwaXktT0hUMFFfVFdZb2dyeVAyNkx3ZDhac011NHBGWmFoOTZscUZ6VXkwbEVZWUJlcVk3MVhZT0ZmWkVhbHVLcjhjR28?oc=5"
    ],
    "also": [
     {
-     "source": "northkoreatimes.com",
-     "url": "http://www.northkoreatimes.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+     "source": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5"
     },
     {
-     "source": "caribbeanherald.com",
-     "url": "http://www.caribbeanherald.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+     "source": "Palm Beach Daily News",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5"
     },
     {
-     "source": "sierraleonetimes.com",
-     "url": "http://www.sierraleonetimes.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+     "source": "The Florida Times-Union",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUV3SHU5LWM2OVU1bS05NFMxWS1UQ1ZUQ0Q4cDlBbm5KcnZ5UGtzTzVtLVhPcE5TYkFzYVBvOTBfQTZuWkNfU09BdXpDcHh6WDFfRkF5VE90d3lXOHlUYTJneWlXQ1FneWh1UmVjZjl5YnlDYmp2bThXZml3OG9rX2huNmYzTHN3Q19nOS1ldGlyNkZ3cWQzQThwWmFUbFNSaWh4dmoxR29rOEdWUjBvdFFFQnJQN0JXejZrc1BSX0NRN1FuMUs4?oc=5"
     },
     {
-     "source": "cincinnatisun.com",
-     "url": "http://www.cincinnatisun.com/news/279531613/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+     "source": "Sarasota Herald-Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1zb3lrZmhmNkZ1S19xaW1fSTA2cFE0UlFsSGdkZmluMnRxNWtJemEtTFVKaUR0bE9Na1NFalZVMHd5X1kzQmo4NFV2SmRDRzlIb05OSG1fQ3loT1Rxby1UXzQ2LWY5QkFOR3dZTWQ2SjN2RURaYUxVQW5VTW90UWpWRFk2eHdYVHpvUHpuS01CbmhRYXBnaE1zMjJyV3NBdmRvSWREdkRkOWx6ZzkzVHBzMHJ0dkZUVDFDSFdHMmtKOENFbjI2ag?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "AI, digital lending and 5G to shape India's technology sector in 2027 as focus shifts to business value",
+   "url": "http://www.coloradostar.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
+   "source": "coloradostar.com",
+   "date": 1798568100000,
+   "text": "",
+   "topic": "AI",
+   "outlets": [
+    "coloradostar.com",
+    "utahindependent.com",
+    "middleeaststar.com",
+    "mainemirror.com",
+    "trinidadtimes.com",
+    "africaleader.com",
+    "nepalnational.com"
+   ],
+   "keys": [
+    "coloradostar.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
+    "utahindependent.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
+    "middleeaststar.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
+    "mainemirror.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
+    "trinidadtimes.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
+    "africaleader.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value",
+    "nepalnational.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
+   ],
+   "also": [
+    {
+     "source": "utahindependent.com",
+     "url": "http://www.utahindependent.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
+    },
+    {
+     "source": "middleeaststar.com",
+     "url": "http://www.middleeaststar.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
+    },
+    {
+     "source": "mainemirror.com",
+     "url": "http://www.mainemirror.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
+    },
+    {
+     "source": "trinidadtimes.com",
+     "url": "http://www.trinidadtimes.com/news/279531718/ai-digital-lending-and-5g-to-shape-india-technology-sector-in-2027-as-focus-shifts-to-business-value"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+   "url": "https://pentester.ca/blog/troomi",
+   "source": "Hacker News",
+   "date": 1798612817000,
+   "text": "",
+   "topic": "security",
+   "outlets": [
+    "Hacker News",
+    "Lobsters",
+    "news.lavx.hu"
+   ],
+   "keys": [
+    "pentester.ca/blog/troomi",
+    "news.google.com/rss/articles/CBMitwFBVV95cUxPQm5xa2N1eEQta2gxbDNua3pER0dKTTFTeUNDc0poQkIyQTJvd1czSGwtQXFiajZ0VkhyeVNmZTd3RnlSZjFSWkdXd0FMSFlELVdvSjhiczFXY0dJRHdRejRRMHdjallLUkNZRmJ5c2lIdWF2YmQ2MkZybGJhbHYzU0twaWJwbFNxa0dJRUt0Z2NrdV9BdkZnY0cxaXJ4WWVfRWlRdFpWZm0yVXZBQzFuVk5qSUJLdDQ?oc=5"
+   ],
+   "also": [
+    {
+     "source": "news.lavx.hu",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQm5xa2N1eEQta2gxbDNua3pER0dKTTFTeUNDc0poQkIyQTJvd1czSGwtQXFiajZ0VkhyeVNmZTd3RnlSZjFSWkdXd0FMSFlELVdvSjhiczFXY0dJRHdRejRRMHdjallLUkNZRmJ5c2lIdWF2YmQ2MkZybGJhbHYzU0twaWJwbFNxa0dJRUt0Z2NrdV9BdkZnY0cxaXJ4WWVfRWlRdFpWZm0yVXZBQzFuVk5qSUJLdDQ?oc=5"
+    }
+   ],
+   "points": 201,
+   "pointsFrom": "Hacker News",
+   "comments": 69,
+   "discussion": "https://news.ycombinator.com/item?id=51108351"
+  },
+  {
+   "title": "SpiceJet extends suspension of scheduled flight operations till January 21 amid financial distress",
+   "url": "http://www.indiagazette.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+   "source": "indiagazette.com",
+   "date": 1798596900000,
+   "text": "",
+   "topic": "India",
+   "outlets": [
+    "indiagazette.com",
+    "kenyastar.com",
+    "irishsun.com",
+    "texasguardian.com",
+    "myanmarnews.net",
+    "neworleanssun.com",
+    "nigeriasun.com",
+    "newyorkstatesman.com",
+    "europesun.com",
+    "mainemirror.com",
+    "shanghainews.net",
+    "oklahomastar.com"
+   ],
+   "keys": [
+    "indiagazette.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "kenyastar.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "irishsun.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "texasguardian.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "myanmarnews.net/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "neworleanssun.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "nigeriasun.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "newyorkstatesman.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "europesun.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "mainemirror.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "shanghainews.net/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress",
+    "oklahomastar.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+   ],
+   "also": [
+    {
+     "source": "kenyastar.com",
+     "url": "http://www.kenyastar.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+    },
+    {
+     "source": "irishsun.com",
+     "url": "http://www.irishsun.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+    },
+    {
+     "source": "texasguardian.com",
+     "url": "http://www.texasguardian.com/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
+    },
+    {
+     "source": "myanmarnews.net",
+     "url": "http://www.myanmarnews.net/news/279532324/spicejet-extends-suspension-of-scheduled-flight-operations-till-january-21-amid-financial-distress"
     }
    ],
    "points": null,
@@ -410,53 +427,59 @@
   },
   {
    "title": "Inflation likely to ease gradually, return to RBI's 4% target may extend into FY29: Experts",
-   "url": "http://www.bruneinews.net/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-   "source": "bruneinews.net",
-   "date": 1798578000000,
+   "url": "http://www.africaleader.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+   "source": "africaleader.com",
+   "date": 1798578900000,
    "text": "",
    "topic": "India",
    "outlets": [
-    "bruneinews.net",
-    "indiagazette.com",
-    "taiwansun.com",
-    "myanmarnews.net",
-    "arabherald.com",
-    "britainnews.net",
-    "floridastatesman.com",
-    "northkoreatimes.com",
-    "afghanistansun.com",
-    "cincinnatisun.com",
-    "utahindependent.com"
+    "africaleader.com",
+    "londonmercury.com",
+    "trinidadtimes.com",
+    "texasguardian.com",
+    "russiaherald.com",
+    "shanghainews.net",
+    "brazilsun.com",
+    "iranherald.com",
+    "azerbaijannews.net",
+    "bangladeshsun.com",
+    "batonrougepost.com",
+    "newyorkstatesman.com",
+    "mainemirror.com",
+    "oklahomastar.com"
    ],
    "keys": [
-    "bruneinews.net/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "indiagazette.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "taiwansun.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "myanmarnews.net/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "arabherald.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "britainnews.net/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "floridastatesman.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "northkoreatimes.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "afghanistansun.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "cincinnatisun.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
-    "utahindependent.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
+    "africaleader.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "londonmercury.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "trinidadtimes.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "texasguardian.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "russiaherald.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "shanghainews.net/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "brazilsun.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "iranherald.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "azerbaijannews.net/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "bangladeshsun.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "batonrougepost.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "newyorkstatesman.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "mainemirror.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+    "oklahomastar.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
    ],
    "also": [
     {
-     "source": "indiagazette.com",
-     "url": "http://www.indiagazette.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
+     "source": "londonmercury.com",
+     "url": "http://www.londonmercury.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
     },
     {
-     "source": "taiwansun.com",
-     "url": "http://www.taiwansun.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
+     "source": "trinidadtimes.com",
+     "url": "http://www.trinidadtimes.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
     },
     {
-     "source": "myanmarnews.net",
-     "url": "http://www.myanmarnews.net/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
+     "source": "texasguardian.com",
+     "url": "http://www.texasguardian.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
     },
     {
-     "source": "arabherald.com",
-     "url": "http://www.arabherald.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
+     "source": "russiaherald.com",
+     "url": "http://www.russiaherald.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts"
     }
    ],
    "points": null,
@@ -465,94 +488,33 @@
    "discussion": null
   },
   {
-   "title": "RBI invites public comments on draft NBFC branch closure rules",
-   "url": "http://www.taiwansun.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-   "source": "taiwansun.com",
-   "date": 1798578000000,
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "source": "Hacker News",
+   "date": 1798581722000,
    "text": "",
-   "topic": "India",
+   "topic": "security",
    "outlets": [
-    "taiwansun.com",
-    "myanmarnews.net",
-    "arabherald.com",
-    "britainnews.net",
-    "afghanistansun.com",
-    "torontotelegraph.com",
-    "indiagazette.com",
-    "bruneinews.net",
-    "utahindependent.com",
-    "cincinnatisun.com",
-    "prokerala.com"
+    "Hacker News",
+    "Lobsters",
+    "news.lavx.hu"
    ],
    "keys": [
-    "taiwansun.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "myanmarnews.net/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "arabherald.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "britainnews.net/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "afghanistansun.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "torontotelegraph.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "indiagazette.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "bruneinews.net/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "utahindependent.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "cincinnatisun.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules",
-    "prokerala.com/news/articles/a1855057.html"
+    "openwall.com/lists/oss-security/2026/12/29/9",
+    "news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
    ],
    "also": [
     {
-     "source": "myanmarnews.net",
-     "url": "http://www.myanmarnews.net/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules"
-    },
-    {
-     "source": "arabherald.com",
-     "url": "http://www.arabherald.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules"
-    },
-    {
-     "source": "britainnews.net",
-     "url": "http://www.britainnews.net/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules"
-    },
-    {
-     "source": "afghanistansun.com",
-     "url": "http://www.afghanistansun.com/news/279532031/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules"
+     "source": "news.lavx.hu",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
     }
    ],
-   "points": null,
-   "pointsFrom": null,
-   "comments": null,
-   "discussion": null
-  },
-  {
-   "title": "Ant's Inclusion AI open-sources LLaDA3.0-Live duplex speech LLM",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm0zMkEwZmZpLUp1ZVZoUzBEMFZqS3h5MG03UVFoMmhMYkNGbUo2by1tWkYtXzAyWkl3NlNQY3FfeVBkVlZpRUZJWllTNEZtZ21oZ3VpWUpVWG41OHVlTDFJc0VtZ2luWDlSWmZDaTNOWmxia1U2VG5CcFR5Y1h1YXQ1bE1uaDVDSGxaVS1NcE43UQ?oc=5",
-   "source": "AI Weekly",
-   "date": 1798541677000,
-   "text": "",
-   "topic": "open source",
-   "outlets": [
-    "AI Weekly",
-    "Emergent",
-    "MLQ.ai"
-   ],
-   "keys": [
-    "news.google.com/rss/articles/CBMikgFBVV95cUxQSm0zMkEwZmZpLUp1ZVZoUzBEMFZqS3h5MG03UVFoMmhMYkNGbUo2by1tWkYtXzAyWkl3NlNQY3FfeVBkVlZpRUZJWllTNEZtZ21oZ3VpWUpVWG41OHVlTDFJc0VtZ2luWDlSWmZDaTNOWmxia1U2VG5CcFR5Y1h1YXQ1bE1uaDVDSGxaVS1NcE43UQ?oc=5",
-    "news.google.com/rss/articles/CBMie0FVX3lxTE5TTVI0NTJvS1AtVEpSdjRNRGV4b3RWdE80UVY1UzhqZDVtekFsMHdiLW5TcnJnZXIyN0dDOHN5SERhQjZkbF9nYjNnR1ZOTDJZM3JRWnBmdmhsSVh2V0JfcVcwR1FJQVU1UVRqb2RhcS1yOHk2OGladDBlbw?oc=5",
-    "news.google.com/rss/articles/CBMihwFBVV95cUxPM2ZpWXV1ZEl2c0NrZTQySi1UYVY2SnFiYnNkMm4xLWdUNWV2UWNOSmVwbFNFRzFxalBJNGdmbkJQTTBPc19CTFgteDBYWnU0MEpKZkcyMVJHYU1GU1AyNzFvQk9fOHhkMHVKZHdHV1VSMVJiRWhkSWFGYWtpV190eWVSTW9SZVk?oc=5"
-   ],
-   "also": [
-    {
-     "source": "Emergent",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TTVI0NTJvS1AtVEpSdjRNRGV4b3RWdE80UVY1UzhqZDVtekFsMHdiLW5TcnJnZXIyN0dDOHN5SERhQjZkbF9nYjNnR1ZOTDJZM3JRWnBmdmhsSVh2V0JfcVcwR1FJQVU1UVRqb2RhcS1yOHk2OGladDBlbw?oc=5"
-    },
-    {
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2ZpWXV1ZEl2c0NrZTQySi1UYVY2SnFiYnNkMm4xLWdUNWV2UWNOSmVwbFNFRzFxalBJNGdmbkJQTTBPc19CTFgteDBYWnU0MEpKZkcyMVJHYU1GU1AyNzFvQk9fOHhkMHVKZHdHV1VSMVJiRWhkSWFGYWtpV190eWVSTW9SZVk?oc=5"
-    }
-   ],
-   "points": null,
-   "pointsFrom": null,
-   "comments": null,
-   "discussion": null
+   "points": 244,
+   "pointsFrom": "Hacker News",
+   "comments": 39,
+   "discussion": "https://news.ycombinator.com/item?id=51109304"
   }
  ],
  "failed": [],
- "world": 150
+ "world": 172
 }
