@@ -1,7 +1,7 @@
 {
   "name": "enough-news",
   "version": "0.1.0",
-  "description": "A daily news digest that ends: ten stories from RSS, Hacker News, Google News and 150+ countries, picked for you with no API key.",
+  "description": "A daily news digest that ends: ten stories from RSS, Hacker News, Google News and 150 countries, picked for you with no API key.",
   "type": "module",
   "exports": { ".": "./src/build.js" },
   "bin": { "enough-news": "bin/enough-news.js" },

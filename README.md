@@ -1,4 +1,4 @@
-# Enough News: a daily news digest that ends, with news from 150+ countries
+# Enough News: a daily news digest that ends, with news from 150 countries
 
 [![test](https://github.com/techwithhanis/enough-news/actions/workflows/test.yml/badge.svg)](https://github.com/techwithhanis/enough-news/actions/workflows/test.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-0f5f43)](LICENSE)
 
