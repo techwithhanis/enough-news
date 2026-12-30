@@ -1,0 +1,380 @@
+{
+ "day": "2026-12-30",
+ "made": "2026-12-30T06:04:52.448Z",
+ "title": "Enough News",
+ "language": "en",
+ "read": 338,
+ "hidden": 0,
+ "repeated": 0,
+ "stories": [
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "source": "Hacker News",
+   "date": 1798576547000,
+   "text": "",
+   "topic": "open source",
+   "outlets": [
+    "Hacker News",
+    "MLQ.ai",
+    "AI Weekly",
+    "Emergent"
+   ],
+   "keys": [
+    "github.com/simeronAI/marlin",
+    "news.google.com/rss/articles/CBMiiwFBVV95cUxOT1BnXzdfc0QyNWRQazN6akRNb0EwN0JrQm5SNmVUN3l3Q2V0Y3c1aFpyUXhWU01ZamMyMEI0TmZUVmhCNnYwdS1uLUx3Y3ZUSlVxUFJONHdkaWhGbjdFUFo5ck5YTjRwVnlLYml1N1BJbGF2VV9CSG1fblF2Snd5aTJvclV2aHpRWHZj?oc=5",
+    "news.google.com/rss/articles/CBMiogFBVV95cUxQd2FnZGpBaVVOS1EyQ1JNbGVFNXJSOFFzVjZEa3U0a2hlZW1NQmdwNnJyOFdBdlRxVXduVjBLMFJOalBzOW9OM09DVlE4ZmNUQ2dCWmM2dG1VQ3d1X2cyeUhLeVVyTktpb1BHaDkxakdTLTB0OUpuTHdyZGUyS0YxSU5IREFWeldPalJtVV9heG9PbGdlLWx1QllHem5FTFkzc2c?oc=5",
+    "news.google.com/rss/articles/CBMiekFVX3lxTE4zZk9UNUZ1LXQzcGp3WWM4cHZKN2oxaEVxdFRpcWVCbUpBTHhyekQtN0xLN3hsZHgxLXR5SFZCMmNfbzNGdDlZbFVoOFFhZ3RKNGItTU5ldHpOdTRHTHpZSXZQRGJ5Y1lsY0RYX0pHLXptYjRiTUdvT1J3?oc=5"
+   ],
+   "also": [
+    {
+     "source": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1BnXzdfc0QyNWRQazN6akRNb0EwN0JrQm5SNmVUN3l3Q2V0Y3c1aFpyUXhWU01ZamMyMEI0TmZUVmhCNnYwdS1uLUx3Y3ZUSlVxUFJONHdkaWhGbjdFUFo5ck5YTjRwVnlLYml1N1BJbGF2VV9CSG1fblF2Snd5aTJvclV2aHpRWHZj?oc=5"
+    },
+    {
+     "source": "AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2FnZGpBaVVOS1EyQ1JNbGVFNXJSOFFzVjZEa3U0a2hlZW1NQmdwNnJyOFdBdlRxVXduVjBLMFJOalBzOW9OM09DVlE4ZmNUQ2dCWmM2dG1VQ3d1X2cyeUhLeVVyTktpb1BHaDkxakdTLTB0OUpuTHdyZGUyS0YxSU5IREFWeldPalJtVV9heG9PbGdlLWx1QllHem5FTFkzc2c?oc=5"
+    },
+    {
+     "source": "Emergent",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZk9UNUZ1LXQzcGp3WWM4cHZKN2oxaEVxdFRpcWVCbUpBTHhyekQtN0xLN3hsZHgxLXR5SFZCMmNfbzNGdDlZbFVoOFFhZ3RKNGItTU5ldHpOdTRHTHpZSXZQRGJ5Y1lsY0RYX0pHLXptYjRiTUdvT1J3?oc=5"
+    }
+   ],
+   "points": 491,
+   "pointsFrom": "Hacker News",
+   "comments": 123,
+   "discussion": "https://news.ycombinator.com/item?id=51105330"
+  },
+  {
+   "title": "Astronauts conduct third spacewalk to repair ISS cooling system",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5",
+   "source": "23ABC News Bakersfield",
+   "date": 1798610100000,
+   "text": "",
+   "topic": "NASA",
+   "outlets": [
+    "23ABC News Bakersfield",
+    "WCPO 9 Cincinnati",
+    "News 5 Cleveland WEWS",
+    "WTXL ABC 27 Tallahassee News",
+    "Idaho News 6",
+    "Scripps News",
+    "WTVR.com",
+    "C-SPAN",
+    "The Times of India",
+    "cbs19.tv",
+    "France 24",
+    "WCVB",
+    "The Straits Times",
+    "International Business Times UK",
+    "CGTN",
+    "Saudi Gazette",
+    "A News",
+    "NASA (.gov)",
+    "CBC",
+    "Sharjah24",
+    "RFI",
+    "WTOL",
+    "NDTV",
+    "South China Morning Post",
+    "Latest news from Azerbaijan",
+    "ABC7 New York",
+    "ABC11 News",
+    "6abc Philadelphia",
+    "ABC News - Breaking News, Latest News and Videos",
+    "CW39 Houston",
+    "Good Morning America"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMisAFBVV95cUxOQ0VsOXpLNWtCc1ZEZEJDMGJpS0lEZGdZY1o2Y3hzLWZnRjl3YjhiSUx6V2hEWmJOaEg1OVFYeWxzQmlSTG1oQXEycWVSSm9jdjBHQjRtcFpJUmNSTVJWQmZjam9vR05Ha3pSdk04WGFKQVRHaVJHZlRSeEFoUkJaeEJJeGRxMG9Va0phSGlqVzhvNGZlQ1hUbG9fdkZtTXJxcWhUd3lSbDJsQ2VIeDdYdg?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxNNk52SENfTDZfTDVjRVEwcU4wa01tLXhtUmNCM2lMYW03WDMyT25jV3ZEVlFlLVVqNGt4aEdrTlZoM2VCR1VaMlZBOWNLcEZVb183ZUt4VVVzME5Ob2V2MXlXN212Qi1ZcVF1M2k3Sy1mcFRWUXBOMC1FMWFqNG9xekM5WDNtcXRGUUI3TDhfX3U4aUJzMVRBZlo3djJ3Q3RSdDZSOWVXemVKTDQ?oc=5",
+    "news.google.com/rss/articles/CBMiuAFBVV95cUxQV2drX0ZYcVlnbTFLcUNBM0d6UENDekhvdWlaRnJScHhRb2xDNHRrdjBuSDN5RUdiMUVRUTl1MTBzOEFWYno4T2tJNTNCNGdhcnFEeXRNejBYbTdKQ1hwM2hjQXNxZTViYVMxcjNWMFd3TTBYLXpjLXRrQUNBUFRQZF9TcGRwM0tiNWs5NjhhS0FlZjdXWXVRdXNqVlQtekNHaEZPTDZuUHNPb01mTXZIYV9ieUVSOE9N?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5",
+    "news.google.com/rss/articles/CBMirgFBVV95cUxNUjdTOWFqME12cXNVb0lBN1dNWXRaNE1YWDQxS1dBek5QUVlQUUxlOHBKNUZNLUx5LXhWWnNxdE1QeEZrUklSdWZGZWpSUEFOLVk1UzlzS1czdGtZTUs3Q1Rqd05lSkJWanZnN0ctQ3NwMFJmVTdHREFiR0pfOXh6TWZsejdJTzIxWFM1cFRncGtVQVBxRzRSSFhKNjR1d1Uxbk1MR0xwejNiWWlQa1E?oc=5",
+    "news.google.com/rss/articles/CBMitAFBVV95cUxQOF9VQ1hCZG5COHo3Zk50bnkydlRrT0d5UTRMb3ktQXZ1bGQtYm8tM3lVenFvUkpxeEZ6ZFhya0k5ejRvN3J5cUVTQ2NDdjZQcmJXX28tOEphc3ZNSWhIRzlnZTA2SzNXQ3NJQWRrb2JLT2VwTHhaV3FHamU5Z0ZrT3Y3eTVWdURyRVBkQXNUOHIzMTBUX0lXWWR5QzFsd0Q3MU0yYVFGaElydTluUzNFTUNvZGI?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxOejRaMjllbVFrdG5weFc5cXY1UFVDZmhYcHlOclpSUDN5cl9NaTgzVzF0M0F2YWNjYVJiYmFhZGtsQ3dZazZZbmtyN21kRHY0aUN0QVZIZG9ZNExLWTFZNWVGeFBaMUNaTkJPV2J3cHNVU1hsY2oySEktRTJDWnFqSE9wMVNOMXk0TktEa29uSXFfS3phUzJiaUZxQWR1R2pkVVVFX0dTZzRVOXM?oc=5",
+    "news.google.com/rss/articles/CBMi3AFBVV95cUxQYVU5bnBSazM5emtXUE56U01jejMweFl3aUtTY3BuT3gtcEw2aUhyNW1wQktUendMWFhfYkEzN1JyYzBkTUM5VmU3aExxMFlzamJZNmlvRVNVN1c3VDdUQ3VjLXNncUFlMVhGNjhGOFZwVHF3WmNfUWRaTEZkZWZrcnNSWkVWR0M1SGNacjZzSjgtZHZ0eGQtcUZUbkx2emFNQ1dDUzVYNTlOUTgxbkRRTlJUUTVOMXNjeWQyZHhaSG43bndPd2V1NlpnOXJiWGVYYTBnQU5TQ1JWTzN6?oc=5",
+    "news.google.com/rss/articles/CBMi7wFBVV95cUxNbjR5WmVJQVNkTjM1SVZhYlNUcmNJcm1pOFBBbjliN0FXOVZFWERZM19tRTY1VjdYMTc0bk1wV0N0dE9LckFJRnM3Mk9jcG1ud0FRdFp5Z0NFbnY0OUsyaUVvTHVZOXA4M0U4YXFHMHlfNHl5WkVINDc0dU8xcXM5WWlENXRuUlBZQ1Mzcm1wRVhiLUtzMUR3dnFYVWdTRC1VV1BtYTZHUE5pczdUbzgzRDJ5c2FQdDIxM3g1cGItbENibVU4bS13N25iUjNIVlJIVzlUZ2FiVlo0VlBxb0hWdk85aVBYcW9SS3NzamNRQdIB9AFBVV95cUxNaVJMSEJGNVF0TGZYWGFHWnJPSlo4XzNZNmE5ai1rVGFHTXdXdzdOX3ZZMWkwT3V1cktKWFRvTXByVVozVkZVQnRYeVNXRjd4SFVWQVdtUzZIV2cwbkhwOXNVeDJ0ZWl1YTljZGE0T3VDZUpMRko0VlVBa2x3dXRIWWJsaTRGMWxQR1loZkRkTjhIYWdJQjltMWpfQkpJREZxbThpblJ2UjRqSlE2aS1EOFFzb3pMUUxDRndYemR5WGIwSHY1UTJWMHprN0tGNXJOdmVxb19rd0t5ZmVhamNXTkZRdXIyNVhOMjIzVlUzd19rRmZp?oc=5",
+    "news.google.com/rss/articles/CBMi4gFBVV95cUxOZjZ0N19nMTh4Ul9JMlNxR0V4ZGpESGZvLXphbUVIUlU3bmJuRjF6Q29KazV2X0kzOG1fdjA2QndSSXF6Wjk1SGdzZzhxOFdsRExSaXVxNXQ1N0lmanBVRnA2R1l2SEloNDNjR0V0TzlvYWgxME1ER3pDWjlrQjRudkNoMHVOQUsyYk5rdlFLVkhySi1jemhtcFVXTU5IbGVyNFdVU0lVV3ItWjRiNEtQYTY4eEhRcUxzTHNkWndaYnZ6TmctWWN3eDRjVXZNLTN6YWpGeS1ENU13Um9ERjNVN0dB?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxQUjlFODNOTEhwUFBRRGdveVhidzM4MldGbFptVWwtNVdza3JRT0djWFNQb0N6c0wyM1Q4WGFBc1ZpbzRjT3pKbW9ENnc2Rm56VFJieF90S1QtMkFYWVdHNFRhaW9EWHRfY1dLdVRfMHdJN21tZnI2em56RzBFTjlnWWpzSThyX0tXWmk1b1NidGZTNVAxMGMxekRMVWFfOFlHVkgzOXh0SnVDaFk?oc=5",
+    "news.google.com/rss/articles/CBMinwFBVV95cUxOMFBEYVhzLXdfQzNWcl9ScTFjeHgxLVoySlNLRDRGOEpjRk9qOW9aWWxOOHUzWDBNWUZsZENXdVlscklDQ1dJMkxWMi1FT2w3M1VJNnpEczUwUVNpZ0U3NW9RNTM5a2FoT1k3SVlOQWhlWDQ0Y05rMDJNMldFWjU1c1I2MzRkNTFpbWYtMzVnTEk5X1FYN3M3UlBReWx2Yms?oc=5",
+    "news.google.com/rss/articles/CBMivwFBVV95cUxOUjF3VU15cjdBNXlBN1phRnFRS0ozUnp1WUNWNEJRdW1FV04xVVIxT0ZVM0phVlhaN1o5eFo1MmY0d3pUTDVGVGl4SXdhS2d4bHlQY2VqOTg5RlUzNzlsMmoxNVp1Ul85ejZkTDYtbG5kdlJzSHU1V2FsWmVXVHNGcTZBVW8yRzFNVjJrZ1Q0dWZQZDVyaGZINHFIQUdCeDdpLU5UX3loX19LbHh1Y1JJRi14RGJYakRhNUs0elVzOA?oc=5",
+    "news.google.com/rss/articles/CBMiigFBVV95cUxQTWw3UUJQNnA5WXJqOXdpY0FQSUVhNFM3Y1JneTgzR2hXNmUyTEJWbTFMSE4yTDE5YWJDeklyb0NweFFielU4dkxpYkpYT25NMklveFZDNW5ySVAteHVuNlBQTGNhNkx3b2Q3dUdXUVFBQ0h4M20yYXMtSTNBaEJNVzVPVXZfNWY5S0E?oc=5",
+    "news.google.com/rss/articles/CBMiwAFBVV95cUxPZEJRWWQ2RHA4c3lyMl9Pdm03UUFrTDl6VHgwSHlDaTJVWEtJenFUTjFGVXJtbDRZZ1RIT3pmVDFxYVJGYW9sbmhsUUxaYVFUZ0JCUnpXX3MweHpsZklma00yTHFKbmFIV2h0SnM2eDlmRm5tZ2E4UWFva3NFTzg3UkNWbTNzdHVHVkJ6WnNHQldqTFpTa29fLW9CVVN4c3lzYXp1M05FcTVueVlrQkZOR0RmVXNEMkZfeC1WcWpYMVY?oc=5",
+    "news.google.com/rss/articles/CBMitAFBVV95cUxOSTVVREtfZERiaG1EWjdwVkswYkZTOXd1ZWpnRWdSRGlUcHkxZndwTThlcFliWlNBY0UtUkc2a2w2YTg5LUlkbWljMi0yU0drR19RbmQ4NmNQcGw5U0NIUmMxZmFMbkNTUGs2RnlOUlVYcUxyTUVXUFp4bFpTdEotRGRkbFUwVk1Oa001RU14T3oyY244SmsydVRuUVBncjJHb2lTM2VIclcwNG9aSjVxNlgzMW0?oc=5",
+    "news.google.com/rss/articles/CBMiwAFBVV95cUxPR29LZzhIeHdOb2tmdjY1Q0NNb0x2Vl9xQmFLdGFaU3dmeW1zWUUzN0tKSE9tNzUxdWdaVzVlZnpnY3FCeHY2dktPbTdJU1ZJR1FpVEQ0V3BmWnhXOUlVTkVYX2pYTnFkdW5QM0VfTFpHOVU0Q0VYZHkxSnFsbnRqNVFkbWQwNHgzTUNsbG10am5uY0xkSXRPVkdnbUJPTzBCa21QYlVYVk1TdUJuMktXanJoN2JXOWxuMWQtSGNyZ2PSAcYBQVVfeXFMT0F5NVF4LTZPbXBEandqRHlpMjZGeGNfTmM1NEVOVzZBdFZPQ1huaDNmbk10VXV4aXJYcDk1dEZtb3hKZTc4YUktdDBMODk0ZWlwaTBXQUl0OUM3ZU5ENHBpRGhxVFBFYkxhc29odjE0QkxyUldjaUdQMUZlamdNNFBHdVU3ZWdzT2F4ZTZLMDJrbjBDbVFJT2pXMnZtMy1Xc1VOLUdLOTFlSVNnQ01DcDhNMEEzbGR1NVE4b3R6WjBZZ2ZuMm9R?oc=5",
+    "news.google.com/rss/articles/CBMiuwFBVV95cUxNeUx2bG9TTjdxdTgxSjI2R0pjYXkzYjg2WC03OE9GazFCeFF5QjZ6WFJuUkFPU2tNVU9NbWljc05weHJ0NGJsWEVTQVdoVS02dXd4bHBJY2MtalNxaDEyN1k3NzZ4VEllVGVhUEJOSGo0c2k1OUxpbC05QlFvLW9JbURtUXBFNzBZV3NfVjFKOHQ0cElDaDlhVHBmOHEyanNMYVEzWjU3eWc3M09mLTZHX0pzdHpnUGw2UGVr?oc=5",
+    "news.google.com/rss/articles/CBMijAFBVV95cUxPMFNvVFlBcmpuQUc5THdRclRDSzVNSGNYbmk5NmxOcjNndERpdWxmOXpMaUo2cnZTS25EVlpqdHhoZkNTSlBIYTNoVkhMVkd4cXN0X09EdGRSSUlyRnRtZXZvbFlrMU9BbFp1ZWVTbElaU1JobnJsa00tbEV3MlVwYXN6dG9FU19PUUFyVQ?oc=5",
+    "news.google.com/rss/articles/CBMiW0FVX3lxTE9ENDJMVkVhSXJuMTIyUHdxN3REaXlndnAyeUFOWHhJcVhYTFBmNVRDcG94djRBWk90SlQxd1NaLUFKdG5UeUp3eFAxZUtZb0xKVG5wSU01UmRrUU0?oc=5",
+    "news.google.com/rss/articles/CBMiuwFBVV95cUxPcUpsZURYV1RuZlJmeEwtVXZyRXg5X1dGQjNRUVZOQWZMM2l2QjQ5cHhCWi1hSDZvam0tVGszMDNjN1NQeHhEQ3ZtRnZDRW55d1FiTmtXck5FWll6cWYwMGVIaTdzX243MmFPc1BnYURZNW9paEJ5cy1mSjJFdUZOSGVHeGJQdlNHaVdlLUxsOGZidEkwamxBOHZ0T19CZ0FBTDNjdE82U2NNX1BBMV9RVlN6TjhoTlhqQ01r?oc=5",
+    "news.google.com/rss/articles/CBMihwJBVV95cUxNZHd0emhnSm1RRVJvSjN6bGZaUUNWOFA5RkI2ZVFiT0dWRG4ya2xlVXpRWU9FeTZSOWVuQnQwWEZEdW42dXpDTGZGSmtBVU5Oa3NaZGt2NzFuVVdfWEZDRkF4MUFUbGZZT1A2VGY2RFpkdU9jU3Z3bHhVSTliTVh2eEJPSWVpRFc3TlphUUNRUlc5ZW5lbG9ZbE96aXd1QnZFR0k1OV9GUG5JWTJwX1N5NlpWU1ZERnNlX1NscVo5ZUs3RWQwNW1oRThEVmlFQ2NtM1o5b3Q1c2N6RGlYaU5wN1RBYXpwVXVkZ1pOeWJ3b2xfaWMzbk1USEVWbElKWmpzaXpUd2Jpdw?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxNVm9MV0lHWGxsR1FmdDZUZU05VGY1enBDQk5yQ2M2cWVnVnh5bXJzb3d2bGZoSXg5VGtlS1pCcWpJMXc5ZGdldzVXZUJkTmU4TWdjZmpXekROUVhnZldiOV9vSTRxRlY3NVFZNFJHbWF0T0dCOUt5R1ZYbDlOdWd6Z1JHeU1DQW5KZDdYQ0FOUDBJaFd2QjhiZ3dNTkZjRkIwSFFpVlJPckZXcGfSAbMBQVVfeXFMT0RMVTIwZzJadkVBOTlfWGtnblc0dzFPR0FkNFlaYm5NczFVcmtkSkxGSDN5RFpOUkw0WXJWcUdVZEpfdC16TnpscFNJMjV4dlQ2NTlwYk5UalVUUC1rSkZQMDhlWDFNRXNfTDU0LWp0ZFVRTEtIMjZBbTR0YmJGSmV5YjZBVWF5VmhRdTZMNENqY1lpMVA2SzJGU2ZQN1lHaEQ4Ym1QRklGdTBUTTFPLVpuc0E?oc=5",
+    "news.google.com/rss/articles/CBMi5gFBVV95cUxOVGVwa3RSU1lCOXQxMnpZNkcxTWFOcnNQYlVZbXNRbWRnQmU4aXl2TEtYdm92TDdzRmNCcnVIc25OamU1WUg3V29EQzlJUmRzQlJYcV9tVW9yZFhlRXJfbXBDWlBtWFNkakpaRjl1S1ZIWUlMSkEtNEZZaGMxcERXWTE0M2tEd3VCLVI1alRBdnhEYkxqQ3FoTmY0SVotMVJ5Ylhfd25hVzZSc1NfNGJfbERGYWEya21hQjJNVWZ5U21HS3pEMUlWdzZMcWVnNHVJdUJLel94OU1HcXNXWGZmcVhZSWctd9IB5gFBVV95cUxPSEtmTi14LTVLNVpNV09sYkIyYnpOU1FSOTFST0YtOTVaWEprS3loeWgtR2JLVXhtM2J6Sm8wNlZKS1NqNVFlcHRxbm8zUnEtbl9WNEIwTHNjemRVcFZiQWJ1aE1zNy1Ya1dRQXJJR3I3MXNVQ2lDR3NxWWdBckNCb0NKRU9qUEJkeXlwNktxVk5STXExNkc3bDFfNmZrLXN1ek4wbTh4bGlWYTRjVUMxNGVqYVZTOVVqc2FTdUZ4RTNGWXVhUEZvT3lHQVNLTjVOLUIzYUt2NmJIMExhMVdsR3RTdlkwdw?oc=5",
+    "news.google.com/rss/articles/CBMijwFBVV95cUxORVVXRlV2VDBxemdGZW40X04tcXJnYmhBWkJCd2w1Z0xaNDBDd1JuWERxRFhOVm5SeFljWWZmWTgzblZRS2E0UHpsdGVwaXNOTEI4eU5pS1dJaFk2RXM3RlBjTzdoeVBZQVdTZnZpTDBTMEVUV3FKbXZRNmR5MGJ0dnk3RW15Mm1HdWFWU3UzRQ?oc=5",
+    "news.google.com/rss/articles/CBMikAFBVV95cUxNSHRkRndCTHFOb3ZBbHNpMnl6ZjFaMjJQY3hrQ0JtU0RLTjYtRk9GQmU3ZDFYbEdTVmQ4bXJOeHF4d2lGSk1jTHlPMHBMMlpYdXZQNDJISzZMWlJET1dsZUVxdmpIdDZHdFM0Y3IxMmtPNWFfM3NhVm11NFFLM1o4YWlQbnEtaUtrNk5JZUdkVkc?oc=5",
+    "news.google.com/rss/articles/CBMiwwFBVV95cUxQN05BOU1qMjUyNmVlZWtycDc1TTZsMjl6UUVyR2p5bjF2QXJfZ0FDbVoyRmU4NHAxTk5PSE9tTG5FNXlJUHBtekI4cmhUS01Dd3ZaUnYyYlhCOGFxWkNFcXYwekNQS19PYmt3dUlYLVlIeTY5Tmg3TEFDQm1DSHZFeHgzdmFKZl9XcmdidXFlQTNTTUUxVnMyUEwwUE41TDJDWHV1UHBIV3laRzZZSlRCbUJUdFo0Mm9kMG80eFMxQkRzY1k?oc=5",
+    "news.google.com/rss/articles/CBMirgFBVV95cUxQdV8xQTBlQVlKaVl5d1EyOEZpaXp6bDhybEpQelVjay1jRFlVQVVFOV9kWEdmMFVuNXJ6NWpFMHhCbWl6TXdrYjZPRGJWbUVIOVJhOFhWdDBGRUtkcWYyY01yclVPd1JRaUNQclI0SGU1bFVxVGMxS1pwblVmSnA2azlnazRWTEFRTlRFUllUVDljTk5WWnFJOTBOVV8waWZscW9rMDE4cWhKc3hseVE?oc=5",
+    "news.google.com/rss/articles/CBMiTEFVX3lxTE9hVHlUTV9UaFlEU1Rxam03Y3RCUFlkNWNHclFoVF9MZXYzRzVZZUdUQ3JFeWpKNzFtbGNGcHdFUzI5b3M1SDVMa05ScUM?oc=5",
+    "news.google.com/rss/articles/CBMipAFBVV95cUxQaFcwWEUxSDFiZU5VZDZ2UTlxRDQyYUFCNGl3NWk2X2J1Y3NILWVUUjdMa25DWXFSMzJaRFdlZ0sxWEN1YkQ1NUUxOTJtUnU3UG5tR0JWTzZDbjd4aG43QzV0djBUQzk5TjF4QTFzbm0zRV84VUJJY3otWVM3Nl82X2k3NGdNOXYzVFcwOWJjZ09hS2lIcEV2cS1zLU91OHVrbHJCN9IBqgFBVV95cUxOZXlueG1DRnNGUmZORE1HOVE5cVFmTmNrNVVkNFpTbG02WTJYS3lQa2xoZnJoTU9OSDl4VTdHak1ReWdOLXlQRlZOYVNWOGhhWlItLUxweXRMODd1alVkZXVLMExuRkNwNkV2LXZlWWk4Sy1DSUJrMXZmZlcwUFlzNHdfd0lMcm54SFNGbkRjajY2VjBzWWJyM0hfTk1fd3RIbmlvZkROSDJYdw?oc=5",
+    "news.google.com/rss/articles/CBMiwAFBVV95cUxQOVlMUVRiY3UycmR6eDN0NW1DS0hPWnExcVFqaGRWVy1nU3MzS0laaHg3b0xlUzNBcGx3TUdBVVVfZUMwU1VPa2MzVWRnd1I5ZnE1VWcwRlQ5RWxSdXE4ZENuUVVfSmdyNkZFV1Q0aF9iM3o4UmFnSHYtOUY4dnZkOVZVb3NkTXFNYUtKaER4RGxvZ05IZkdXNzZLZk9qdDFoSVN1dzAyQnRkcUY4MHZTcUpaaTltdFZkNWJCOXRVM2nSAcYBQVVfeXFMTkxQZnJodEFVaXgyODhTWHdHS1dOcnZ2ZE1LRklOWlVzUFNKTWhiSE40WmEzcnVuNkd4V1RoaHRLeXpWTVlMSlFMRGNPaWc4Tkl4UExWVXFVZ0taY0RuNVZPQWRuZXdnT0x4UWVzUlFJaHhPR3JpME9zTTA2Yk5Zd05oWlRKZVh4N1l6SGlTOUxUYTRwczdIMkdzX3RFR1RsbVlSZ1VOc2hjUDFveXVNZDZsQkQxMU9JZEVpcHEtRlRBNUVwajF3?oc=5",
+    "news.google.com/rss/articles/CBMitwFBVV95cUxPLXBraU14WVlUd2Z1eW5QZ21HV3daZWNuRnVCTklTb0ZFRzFLa2NacmtYQkZTYWtVYUwwdGNvQTFaMHhDcDMtTDBhYnptYVUyZUFEZTJxRTd5a3kzNFhRYmtpMGxwdkgtZnFPUVVrT3lUTWVrRmQtTTR1dmVaTmpzbUt0Y1I3WGlMSEo5aU1xcmlxaGRqSkM2cmdaZV9oeEl1NDRpclFOaWdkTG83cGdjUmR2OTJUMWfSAbwBQVVfeXFMUGxfMHpDbkp5UGhNLUE5bXRmbExWZHhyTExzVXBsdUxTV3pKLXd3OUd2Z3JFd0pyRU42QlNUWHhaMnprYXFqLTJTYWQ0NnBpZktmdEJIQ0RmaVNsMl9GVzAtVGVsbldrUlBBeGtueDhWQTF5b0tkSVJNSGJobFcxSnB1dkpZNnM1cjBHczdXRzhIYlBRbTBHV09GX1FCQ2szdWJhSGVkNGVVakduTlE3NTVqdVp0QmV0R1cyWUw?oc=5"
+   ],
+   "also": [
+    {
+     "source": "WCPO 9 Cincinnati",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNk52SENfTDZfTDVjRVEwcU4wa01tLXhtUmNCM2lMYW03WDMyT25jV3ZEVlFlLVVqNGt4aEdrTlZoM2VCR1VaMlZBOWNLcEZVb183ZUt4VVVzME5Ob2V2MXlXN212Qi1ZcVF1M2k3Sy1mcFRWUXBOMC1FMWFqNG9xekM5WDNtcXRGUUI3TDhfX3U4aUJzMVRBZlo3djJ3Q3RSdDZSOWVXemVKTDQ?oc=5"
+    },
+    {
+     "source": "News 5 Cleveland WEWS",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2drX0ZYcVlnbTFLcUNBM0d6UENDekhvdWlaRnJScHhRb2xDNHRrdjBuSDN5RUdiMUVRUTl1MTBzOEFWYno4T2tJNTNCNGdhcnFEeXRNejBYbTdKQ1hwM2hjQXNxZTViYVMxcjNWMFd3TTBYLXpjLXRrQUNBUFRQZF9TcGRwM0tiNWs5NjhhS0FlZjdXWXVRdXNqVlQtekNHaEZPTDZuUHNPb01mTXZIYV9ieUVSOE9N?oc=5"
+    },
+    {
+     "source": "WTXL ABC 27 Tallahassee News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0pRc2phN2R2ZlJUbmdsdWdiODZGNU9WSGx3a1EyY1c3cm5KVHNtU0J2UHc3R04wQWYzOG5JcGJMeUFYRDZ1bjRIZ09QX3NMRlI1V3F0alJ3Q0ZrTDRnNmpnMV9kR0dHTE5JSDRpTDVQeWpZcDlWdFNoTktoQkRERlVhWWNYSWJma0ZnaDUwcmMwMUQyMi1NYjlsMHBmZkt1M2FzZVB0enBWbms?oc=5"
+    },
+    {
+     "source": "Idaho News 6",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjdTOWFqME12cXNVb0lBN1dNWXRaNE1YWDQxS1dBek5QUVlQUUxlOHBKNUZNLUx5LXhWWnNxdE1QeEZrUklSdWZGZWpSUEFOLVk1UzlzS1czdGtZTUs3Q1Rqd05lSkJWanZnN0ctQ3NwMFJmVTdHREFiR0pfOXh6TWZsejdJTzIxWFM1cFRncGtVQVBxRzRSSFhKNjR1d1Uxbk1MR0xwejNiWWlQa1E?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "NASA prepares for Artemis III moon mission in 2027. See photos",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONHpEdUJYMXFiVWlfTjdGQm5UUHVYMWRDQVZTMDBtOUkxb2RLLXBWbExHQzhXUjdzb01CSERxWWVPaXdzQnFZbFVGT0ZEM3MwTW1WbElPX09YeTlaWGR0c1laTkFmZUc3SlE3VkE5MmlYeUNoM2NOUVBURTJHLXhCUERpU3VOR21uNGhnalVNRVljTnZaRUV2OTljN05XOW04UVdWNGJKVnp2VE1aUDJ3TWRwcmtzUnc5NXhtdnRWTm1HZGc4WVlz?oc=5",
+   "source": "Florida Today",
+   "date": 1798589842000,
+   "text": "",
+   "topic": "NASA",
+   "outlets": [
+    "Florida Today",
+    "USA Today",
+    "Palm Beach Daily News",
+    "The Florida Times-Union",
+    "Sarasota Herald-Tribune",
+    "AOL.com",
+    "FOX 35 Orlando",
+    "WESH",
+    "TalkOfTitusville.com",
+    "International Business Times UK",
+    "Space Coast Daily"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMixwFBVV95cUxONHpEdUJYMXFiVWlfTjdGQm5UUHVYMWRDQVZTMDBtOUkxb2RLLXBWbExHQzhXUjdzb01CSERxWWVPaXdzQnFZbFVGT0ZEM3MwTW1WbElPX09YeTlaWGR0c1laTkFmZUc3SlE3VkE5MmlYeUNoM2NOUVBURTJHLXhCUERpU3VOR21uNGhnalVNRVljTnZaRUV2OTljN05XOW04UVdWNGJKVnp2VE1aUDJ3TWRwcmtzUnc5NXhtdnRWTm1HZGc4WVlz?oc=5",
+    "news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5",
+    "news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5",
+    "news.google.com/rss/articles/CBMixwFBVV95cUxNRUV3SHU5LWM2OVU1bS05NFMxWS1UQ1ZUQ0Q4cDlBbm5KcnZ5UGtzTzVtLVhPcE5TYkFzYVBvOTBfQTZuWkNfU09BdXpDcHh6WDFfRkF5VE90d3lXOHlUYTJneWlXQ1FneWh1UmVjZjl5YnlDYmp2bThXZml3OG9rX2huNmYzTHN3Q19nOS1ldGlyNkZ3cWQzQThwWmFUbFNSaWh4dmoxR29rOEdWUjBvdFFFQnJQN0JXejZrc1BSX0NRN1FuMUs4?oc=5",
+    "news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1zb3lrZmhmNkZ1S19xaW1fSTA2cFE0UlFsSGdkZmluMnRxNWtJemEtTFVKaUR0bE9Na1NFalZVMHd5X1kzQmo4NFV2SmRDRzlIb05OSG1fQ3loT1Rxby1UXzQ2LWY5QkFOR3dZTWQ2SjN2RURaYUxVQW5VTW90UWpWRFk2eHdYVHpvUHpuS01CbmhRYXBnaE1zMjJyV3NBdmRvSWREdkRkOWx6ZzkzVHBzMHJ0dkZUVDFDSFdHMmtKOENFbjI2ag?oc=5",
+    "news.google.com/rss/articles/CBMiqgFBVV95cUxNcFJqMVl1V3ZXeldMY2RtNmN2Z1o3ZHFsSG1LaW93SnRCRUdSNm1ERE02anl2dVRoTnZpVU1Db2Z1dHh5YmlReG9WTnFLYTQ1ZkJiOG9pRFFfbVhqQXhTVWJuUFcya2kwQzJDTXFLYXNoS1pXQnBtSEQycWhqVjVyVWY3TzZnSU04QXk0OWh3Z0c4eWtaYkFjLXluc04wZjNBQlFyTHdhX2c4Zw?oc=5",
+    "news.google.com/rss/articles/CBMinAFBVV95cUxNZGFPMnhBU3hhUUhLdjhyRWRYOUlMc00zQmxzd3ZPZnBxODNJSndwa0xRWV8yMC15cklYaS1paHpjQkl5UGdFb0N0Vmhkanh6ZXduTzlJXzNxZDlzeUtHUVcxWC1sbG5BLVFTeld0d2xidlZoVThibVh3YlFUdjdpT05RSENNSlFYajZnTTU0ZjhWZUd6SGMtaDJLcGM?oc=5",
+    "news.google.com/rss/articles/CBMimgFBVV95cUxQblJyOHpCWm9CMmdzWVNEdUhUWXpGYXlPdnRRY2FXQm9KQkNwNE1xMVk4OU1WeXpyQTJDZ2NLSXJJOENVZEg4WDJIMHZCRF9NXzJnNG13eC1SU1piMkIzYkg3Ujd4dl9QNDMzWVZ4dm5FdEZfaDdWbTgwNlJtSVFQVWNJaF9WdmVBV1gxMnhQYkdVZGJabF9jdWhB?oc=5",
+    "news.google.com/rss/articles/CBMiggFBVV95cUxNb2NXSzJGQlozZG9KUG14ZFhmSllVenlGRmhLU0hkaUE4c3BHRUxrelFZaUJzcFhSRURvOUdQNnF1SDVOLTlwcHZXTkV1X3FVd0swQ0NLNVh0YkFJMS1aNTBfMTBRNlhSWnh0WUUxREFkSkoyYVJsdklKTVhWZWc3bTBB?oc=5",
+    "news.google.com/rss/articles/CBMinAFBVV95cUxOSHVWTWhFeGZ6NTFGamdZRkU4RlVCZER5anRmb3ZRMV9WNERQUW5MNnI1WHFkUlp6T204bFFmakdpSUowQzR5WW9OVkNYWnAxczFVeGx5UDRKUDlwbXRXTGJhUjVrRldKODF6anM0QkFtdGZHV2V4SDhpWHRzOXF5eEw2LS1mXzgzMlEzZ09BcUpwYzc2LVhKMWRtd07SAaIBQVVfeXFMUENGVjlNQnh5WURfRFkwNnhwcUFDOWU0SnRuY3hmMXp3azllQ0p4UFhNcHZnRXZFZDNRcmpGcGZxRkJMNndMNE1EbkRvZXZibzZRa014cGpMVGtqNkkyb0U5YUNLWjRwdEp3SFZpeXhZRFJNem93RGh5V3Z2XzJNVk14SGRhVGVSOWg2aDNobUlQRm91ZnI2SDdmcFozM3lZQW5B?oc=5",
+    "news.google.com/rss/articles/CBMinAFBVV95cUxNWFhIcW43LTFQWmFvS1VienVhZUlYenVqSGpySEdhZVFlVjVURk9ZeENHcDZFRW5DdWE0S0liejBBTHY3MDZZbkNGQS1PeHBmTlRCMHN2SjdHaFdBZGh5MU9ycGlqMGFVYlNTTHlQRHdFZEtfcHJpT0Y1SDJXNWNXRlJnVHdyZVlFZ21KMndmUTRySUNTLW56YXp4aE4?oc=5",
+    "news.google.com/rss/articles/CBMipgFBVV95cUxPdUVCS1ZaNDR6T2JBMm5wb0Jhc2kzclJJQklJeWN6Q25KVnFKdjRieXBKUFJTVmdmSFA4SlpUVVhyVF94UHRUVkRtbm1ieXppdTNCdzBNaXUxaU9DN3RFcWhaVkMtZkdIdzlhQlFfcXJra2ppam52bFZzMnpzQjB4MmhZSFZ4UWZJTUZ3YmV0Q3lwTV9pMkFRaXltTkc1dnpVcWlzUWtB?oc=5",
+    "news.google.com/rss/articles/CBMiggFBVV95cUxOZ3VDUnExek5YSlotY0c0TDhjbWZWRkhua1l1WnlXRnlnaTFQc3ZydEJPel92Wjh0emlvdmE1MjBGeE1laXhaeU9DZDM1SG5wN2gyZWZnckY4OGNRQ2lURHRDa29oRjlKZ05EbHNCajNXVUM3ckwxTHFMRjRhYmRoTXdR?oc=5",
+    "news.google.com/rss/articles/CBMi0wFBVV95cUxPNkxsRFlVZ3ZadlVEcnVLczhyaG1jOGdxZl82UDg0YVRUM1dKaEZlRHhyd25VTnZtdTFoUkRmT2RmOXVyMDhOUnhYS0h0WjFYdjc1Ni13VFEtUi1UeVNpekhZLWtVUVo4MzNPN0NERUMyaWpfMldobVVHMjVlWjFTcnlkLV95eWRjVFU3ZGFUZzNzQ1l3UmtXRWc3NV9jNUQtVTNwNDBzWDJEUGwtbmllM0tPcE9xMGdaVDZMLXkzeTZZMnZ6LTNEWXFwdDlMMUl4YWpF?oc=5"
+   ],
+   "also": [
+    {
+     "source": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFluQTB5LWJnWW1uYjlKb29fUnAzTGVIRV9LNjZITWFjazh4eklTcGhpSkw1X0dGVkVKTlJXQWI4RFo5S1Y5U29qNEtCLVYyYjllOTZvSmczeUY0YmdyeWNGNHpDUnNzbDRfZzN4V0o5TzMwZlphZ0JVdkMzUzAtbkl3VkZDX1ZoVzJGejl1ZWNvMGxjWE1rWmd1V0hwR3A0Tkg4MGxDR2ozeFVLMUZyVUtDUmoxeXJBMFVoOE5POHhRUQ?oc=5"
+    },
+    {
+     "source": "Palm Beach Daily News",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm5CNWNuWTJ1UHRuNHpGcHBhemxOZExPOE9NUDY5dWVxMnZVMjVycWxTV3BkZmhUb1MzOTgwaUVtaUwzdkZyVVExT0djMHFjOWV3eC1IOFZLbmFXMlg5MFhoeXZObkIyQmRQal9nb0hDVlNEZS1xRHZtbk1VdHp4SUJyVndfdlE5WWUxenowX1h0T2ZrbXJtdzkzM2NfYjlpOHIyVVhVWFAyVzZmVE9KZTVnNG1hQ1ZQRnFOSzdXa3RvLVZ0VmpRbWNlU28yMUE?oc=5"
+    },
+    {
+     "source": "The Florida Times-Union",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUV3SHU5LWM2OVU1bS05NFMxWS1UQ1ZUQ0Q4cDlBbm5KcnZ5UGtzTzVtLVhPcE5TYkFzYVBvOTBfQTZuWkNfU09BdXpDcHh6WDFfRkF5VE90d3lXOHlUYTJneWlXQ1FneWh1UmVjZjl5YnlDYmp2bThXZml3OG9rX2huNmYzTHN3Q19nOS1ldGlyNkZ3cWQzQThwWmFUbFNSaWh4dmoxR29rOEdWUjBvdFFFQnJQN0JXejZrc1BSX0NRN1FuMUs4?oc=5"
+    },
+    {
+     "source": "Sarasota Herald-Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1zb3lrZmhmNkZ1S19xaW1fSTA2cFE0UlFsSGdkZmluMnRxNWtJemEtTFVKaUR0bE9Na1NFalZVMHd5X1kzQmo4NFV2SmRDRzlIb05OSG1fQ3loT1Rxby1UXzQ2LWY5QkFOR3dZTWQ2SjN2RURaYUxVQW5VTW90UWpWRFk2eHdYVHpvUHpuS01CbmhRYXBnaE1zMjJyV3NBdmRvSWREdkRkOWx6ZzkzVHBzMHJ0dkZUVDFDSFdHMmtKOENFbjI2ag?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "source": "Hacker News",
+   "date": 1798581722000,
+   "text": "",
+   "topic": "security",
+   "outlets": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "keys": [
+    "openwall.com/lists/oss-security/2026/12/29/9"
+   ],
+   "also": [],
+   "points": 205,
+   "pointsFrom": "Hacker News",
+   "comments": 33,
+   "discussion": "https://news.ycombinator.com/item?id=51109304"
+  },
+  {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTF3WldjTGZPOE9aUlRCSkh6dV9IcjVlWTlvRzg0OTU1ZThQRkY4M29HVzlVbU16TTdzYlh2bG02UTl5d0xjMExyU2FwTjMyc0x3TlJsT2hZU2R6UW9WWHdWUGRqb3ZZaEFmWHU4cWZwbDdScHdnTnVwN3VzM0tscE5n?oc=5",
+   "source": "The Hacker News",
+   "date": 1798571852000,
+   "text": "",
+   "topic": "AI",
+   "outlets": [
+    "The Hacker News",
+    "BleepingComputer"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMiggFBVV95cUxONTF3WldjTGZPOE9aUlRCSkh6dV9IcjVlWTlvRzg0OTU1ZThQRkY4M29HVzlVbU16TTdzYlh2bG02UTl5d0xjMExyU2FwTjMyc0x3TlJsT2hZU2R6UW9WWHdWUGRqb3ZZaEFmWHU4cWZwbDdScHdnTnVwN3VzM0tscE5n?oc=5",
+    "news.google.com/rss/articles/CBMipgFBVV95cUxOdVdmajBpRTdFbVk3MkxJZjlDU2kwMWdNeG9RSDZ6QzRmRXp0RDl2ZUtwaFM0Q2NKQ09IX2lsd2NfYXVDNHpQRnpOSFhhX05EM3UzeURpWWk1SlVVSEZ2RjRoNUNZV2d5M3FaZVZsbmViaTBfWS1tS2JUMWt6U21SU3dsSGl5a0VHSFp4Qm03Qy10VDUwUnNjSWV6bXJleWtTeG9rNG1B?oc=5"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVdmajBpRTdFbVk3MkxJZjlDU2kwMWdNeG9RSDZ6QzRmRXp0RDl2ZUtwaFM0Q2NKQ09IX2lsd2NfYXVDNHpQRnpOSFhhX05EM3UzeURpWWk1SlVVSEZ2RjRoNUNZV2d5M3FaZVZsbmViaTBfWS1tS2JUMWt6U21SU3dsSGl5a0VHSFp4Qm03Qy10VDUwUnNjSWV6bXJleWtTeG9rNG1B?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "Ant's Inclusion AI open-sources LLaDA3.0-Live duplex speech LLM",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm0zMkEwZmZpLUp1ZVZoUzBEMFZqS3h5MG03UVFoMmhMYkNGbUo2by1tWkYtXzAyWkl3NlNQY3FfeVBkVlZpRUZJWllTNEZtZ21oZ3VpWUpVWG41OHVlTDFJc0VtZ2luWDlSWmZDaTNOWmxia1U2VG5CcFR5Y1h1YXQ1bE1uaDVDSGxaVS1NcE43UQ?oc=5",
+   "source": "AI Weekly",
+   "date": 1798541677000,
+   "text": "",
+   "topic": "open source",
+   "outlets": [
+    "AI Weekly",
+    "Emergent",
+    "MLQ.ai"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMikgFBVV95cUxQSm0zMkEwZmZpLUp1ZVZoUzBEMFZqS3h5MG03UVFoMmhMYkNGbUo2by1tWkYtXzAyWkl3NlNQY3FfeVBkVlZpRUZJWllTNEZtZ21oZ3VpWUpVWG41OHVlTDFJc0VtZ2luWDlSWmZDaTNOWmxia1U2VG5CcFR5Y1h1YXQ1bE1uaDVDSGxaVS1NcE43UQ?oc=5",
+    "news.google.com/rss/articles/CBMie0FVX3lxTE5TTVI0NTJvS1AtVEpSdjRNRGV4b3RWdE80UVY1UzhqZDVtekFsMHdiLW5TcnJnZXIyN0dDOHN5SERhQjZkbF9nYjNnR1ZOTDJZM3JRWnBmdmhsSVh2V0JfcVcwR1FJQVU1UVRqb2RhcS1yOHk2OGladDBlbw?oc=5",
+    "news.google.com/rss/articles/CBMihwFBVV95cUxPM2ZpWXV1ZEl2c0NrZTQySi1UYVY2SnFiYnNkMm4xLWdUNWV2UWNOSmVwbFNFRzFxalBJNGdmbkJQTTBPc19CTFgteDBYWnU0MEpKZkcyMVJHYU1GU1AyNzFvQk9fOHhkMHVKZHdHV1VSMVJiRWhkSWFGYWtpV190eWVSTW9SZVk?oc=5"
+   ],
+   "also": [
+    {
+     "source": "Emergent",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TTVI0NTJvS1AtVEpSdjRNRGV4b3RWdE80UVY1UzhqZDVtekFsMHdiLW5TcnJnZXIyN0dDOHN5SERhQjZkbF9nYjNnR1ZOTDJZM3JRWnBmdmhsSVh2V0JfcVcwR1FJQVU1UVRqb2RhcS1yOHk2OGladDBlbw?oc=5"
+    },
+    {
+     "source": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2ZpWXV1ZEl2c0NrZTQySi1UYVY2SnFiYnNkMm4xLWdUNWV2UWNOSmVwbFNFRzFxalBJNGdmbkJQTTBPc19CTFgteDBYWnU0MEpKZkcyMVJHYU1GU1AyNzFvQk9fOHhkMHVKZHdHV1VSMVJiRWhkSWFGYWtpV190eWVSTW9SZVk?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "Firefly Aerospace Lands Key Role In NASA-Backed Moon Rover Program As Lunar Outpost Selects Solux System",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzlBT050S1E4TGJEWlVsRTgtRF9XWC1ZazZTV1gySmhqbzhiSWRReFI1X0J4R3dITDlDZW1ETEcwN1lybl9fZmlrY1FHMEZuOUpWcHF1c0puenZqQXZZdWpEV0pRUkF2MlR3RE1lN1gtTnJQQWhSNFBSajA0ellIZnBCMU04blZkMHBQWTZLdWdSTzJSYUN3Uw?oc=5",
+   "source": "Yahoo Finance",
+   "date": 1798569621000,
+   "text": "",
+   "topic": "NASA",
+   "outlets": [
+    "Benzinga",
+    "Yahoo Finance",
+    "StreetInsider"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMixgFBVV95cUxQd3owQVc2dVdEeV9jZ1FKRWdCajM0ekMyVGN4MXEwUFZMNjRBdUk5djZCZGE5aEhGM1ZUNlJnRWo5SWhuN2VNZndCT3BDcHlXLVRMeXJtcVZyQkl6bWRwWTU3azg3TDJHQTNiTjFEOUZSWk1fN20wY1hxeFRsNVdkaUg5bTROdFp1UjhoeGl6YlV3ekp4Tkgxb1RyWTIwQW9NVmhPdFIwTzA4Ri04a3p6cEc0NFRhdTFMX3h5QW5zWTE5Q0JoR3c?oc=5",
+    "news.google.com/rss/articles/CBMimAFBVV95cUxPZzlBT050S1E4TGJEWlVsRTgtRF9XWC1ZazZTV1gySmhqbzhiSWRReFI1X0J4R3dITDlDZW1ETEcwN1lybl9fZmlrY1FHMEZuOUpWcHF1c0puenZqQXZZdWpEV0pRUkF2MlR3RE1lN1gtTnJQQWhSNFBSajA0ellIZnBCMU04blZkMHBQWTZLdWdSTzJSYUN3Uw?oc=5",
+    "news.google.com/rss/articles/CBMiugFBVV95cUxPSmlzOTM2bXJhZGt4ZlpVTFIyU2lNSGQ0UnlITF9DTEY2cjhRUTM1UHJLeV8tWXRGUngyQnN3dDZ3UjBvTE5pa0NDWDgwVTZORTl6YVJFbGJuZkxBRjlqdkhsSC1KYXJZMjV5aDBUVHVjSW00VU1EQzhSWnUyX2lZdmtBYUZndHI2VkZpc1lxY3FiZ3V0d2xvM0ZtSVl6blhGbVRtS1YyeFlaN0R4VmJnWmVRZE1QWm5oUkE?oc=5"
+   ],
+   "also": [
+    {
+     "source": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd3owQVc2dVdEeV9jZ1FKRWdCajM0ekMyVGN4MXEwUFZMNjRBdUk5djZCZGE5aEhGM1ZUNlJnRWo5SWhuN2VNZndCT3BDcHlXLVRMeXJtcVZyQkl6bWRwWTU3azg3TDJHQTNiTjFEOUZSWk1fN20wY1hxeFRsNVdkaUg5bTROdFp1UjhoeGl6YlV3ekp4Tkgxb1RyWTIwQW9NVmhPdFIwTzA4Ri04a3p6cEc0NFRhdTFMX3h5QW5zWTE5Q0JoR3c?oc=5"
+    },
+    {
+     "source": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmlzOTM2bXJhZGt4ZlpVTFIyU2lNSGQ0UnlITF9DTEY2cjhRUTM1UHJLeV8tWXRGUngyQnN3dDZ3UjBvTE5pa0NDWDgwVTZORTl6YVJFbGJuZkxBRjlqdkhsSC1KYXJZMjV5aDBUVHVjSW00VU1EQzhSWnUyX2lZdmtBYUZndHI2VkZpc1lxY3FiZ3V0d2xvM0ZtSVl6blhGbVRtS1YyeFlaN0R4VmJnWmVRZE1QWm5oUkE?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "Ultimate: the best web framework for AI coding agents",
+   "url": "https://dev.to/sebyx07/ultimate-the-best-web-framework-for-ai-coding-agents-10gd",
+   "source": "DEV",
+   "date": 1798529552000,
+   "text": "Declare an action once and get the route, typed client, job, MCP tool and contract test. One command says if it can ship. Bun, Postgres, SolidJS.",
+   "topic": "AI",
+   "outlets": [
+    "DEV"
+   ],
+   "keys": [
+    "dev.to/sebyx07/ultimate-the-best-web-framework-for-ai-coding-agents-10gd"
+   ],
+   "also": [],
+   "points": 24,
+   "pointsFrom": "DEV",
+   "comments": 11,
+   "discussion": null
+  },
+  {
+   "title": "GitHub - kantiai/kanti-tts: English text to speech in 254 KB, engine included. Plain C99.",
+   "url": "https://github.com/kantiai/kanti-tts",
+   "source": "#opensource on Mastodon",
+   "date": 1798609088365,
+   "text": "Kanti Tiny: open source English text to speech, 254 KB including weights, plain C99, no malloc",
+   "topic": "open source",
+   "outlets": [
+    "#opensource on Mastodon",
+    "MLQ.ai"
+   ],
+   "keys": [
+    "github.com/kantiai/kanti-tts",
+    "news.google.com/rss/articles/CBMilAFBVV95cUxNbWxULWZ5RGF2MmgwZVh5NGV4TWtOd2FOcG5hMTlNa0hCS3RWWndiWU9sT2xGMnIyemtrREpSdVlSdmtKNnNDRVV2NEd6bXVsLXk3WDFaQjgwTDBYR3RNLU9INmVNaVRLalNKUlBPcEhHSDM0V2l0V2JXS0VDdklfSkZPR29RRWpHVTRWNUpkY2xyVkUx?oc=5"
+   ],
+   "also": [
+    {
+     "source": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWxULWZ5RGF2MmgwZVh5NGV4TWtOd2FOcG5hMTlNa0hCS3RWWndiWU9sT2xGMnIyemtrREpSdVlSdmtKNnNDRVV2NEd6bXVsLXk3WDFaQjgwTDBYR3RNLU9INmVNaVRLalNKUlBPcEhHSDM0V2l0V2JXS0VDdklfSkZPR29RRWpHVTRWNUpkY2xyVkUx?oc=5"
+    }
+   ],
+   "points": 2,
+   "pointsFrom": "#opensource on Mastodon",
+   "comments": 0,
+   "discussion": "https://programming.dev/post/61618323"
+  },
+  {
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "source": "Hacker News",
+   "date": 1798571649000,
+   "text": "",
+   "topic": "privacy",
+   "outlets": [
+    "Hacker News"
+   ],
+   "keys": [
+    "media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+   ],
+   "also": [],
+   "points": 190,
+   "pointsFrom": "Hacker News",
+   "comments": 97,
+   "discussion": "https://news.ycombinator.com/item?id=51108394"
+  }
+ ],
+ "failed": []
+}
