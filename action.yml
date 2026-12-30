@@ -19,12 +19,7 @@ runs:
       run: node "$GITHUB_ACTION_PATH/bin/enough-news.js" build --site "$RUNNER_TEMP/site"
     - name: Save the day
       shell: bash
-      run: |
-        git add days
-        git diff --cached --quiet && exit 0
-        git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "News for $(ls days | tail -1 | cut -c1-10)"
-        for _ in 1 2 3; do git push -q && exit 0; git pull -q --rebase; done
-        exit 1
+      run: bash "$GITHUB_ACTION_PATH/bin/save.sh"
     - if: steps.pages.outcome == 'success'
       uses: actions/upload-pages-artifact@v3
       with: { path: "${{ runner.temp }}/site" }

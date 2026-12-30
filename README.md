@@ -55,6 +55,8 @@ You need a free GitHub account. It works from a phone browser too.
 4. Under **Settings → Pages**, set **Source** to **GitHub Actions**.
 5. Under **Actions → Enough News**, press **Run workflow**. After that it runs every morning by itself.
 
+If your page shows this kind of text instead of news, step 4 still says "Deploy from a branch".
+
 On a computer, `npx github:techwithhanis/enough-news init` writes both files for you.
 
 ## Where it can read from
