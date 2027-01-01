@@ -1,0 +1,590 @@
+{
+ "day": "2027-01-01",
+ "made": "2027-01-01T08:17:28.243Z",
+ "title": "Enough News",
+ "language": "en",
+ "footer": "Made by Tech With Hanish https://techwithhanish.com/?utm_source=enough-news",
+ "read": 1246,
+ "hidden": 2,
+ "repeated": 0,
+ "stories": [
+  {
+   "title": "Nasa astronaut Anil Menon greets India from space as 10 astronauts welcome 2027 | Watch",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcFBjaFNlUF9Eb29UUEZJMTZwXzBVU2RyM00tWFoxYTlFVDh0bmtCN3ZZdHdwQlYwblBMQXJrYXZZQ01FVkdZOWVXZ0VxbnExSnB1OEhzMDlKSzNkS2NodzVlZXBIZWdqMWJ2MmZLbHkzRGNDVWlXVWVvaEZoNGdrZ3RuX1I1WmtLYUpBNDNIb3Atb0R6Z25TeUJIMEx6OS0ydVNEdlllSXdJNEd3QWl2OUpLSjhIQUNPNHppUmxmZDljWUNmd29YR2NoakVaMFdnSTgyeHg5YmJWdTVSQzZnQdIB5gFBVV95cUxONVRKUGZWVjZUeFZjT2JQbWE3TFZJS2NidUE4OGVOeDF1MmhlaGpHVFBGT085WmxxSEd6b0ZmXzVacDNSX1BNMW9HbDlSa2lNVzBscmE1eEh0RW9IQWY2Vm4zMDR4TGhrLVFacGlqbkNkVklsUzFqR2FEX25Bd0lRWHdWaE1WamgyU1B2dUFENkUtMHVRWU5wMHFNX2MtdC1tTmN5QjdvdW4wYklTM0h2a0YySVltY2VUUzVjMFRkRlZ1OHJxQ1dZd0loMHBlcEpzNnlkWmV6bTg0LUdLbDVhNExjLWF0Zw?oc=5",
+   "source": "Firstpost",
+   "date": 1798788000000,
+   "text": "",
+   "topic": "NASA",
+   "outlets": [
+    "NKTV",
+    "NDTV",
+    "Firstpost",
+    "Gulf News",
+    "Mathrubhumi English",
+    "The Tribune",
+    "WION",
+    "Hindustan Times",
+    "India Today",
+    "News18",
+    "Starlust.org"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMiugFBVV95cUxNcjVKdVpsR1liWHNwNUhKclEzMDkxNFlRV29ZTThWWlI4eU82ODJfTzFSYWIxOGNWdmVvcXU1Rm5oX2NXMFhobzQtNXFkUWx5bXhBNXA4QXlsZi14TVRURHpEU0EzRWtyVU5DVjluY2lCcnd4c0dMdHVaQ2MxUndoU0IxbHRSemJhajRZS2NhcDhZeS1WZW9sb1paNjduNWVkWjhHRkxFcDl1MFd2QjVyMGVrYS03SzN0eFE?oc=5",
+    "news.google.com/rss/articles/CBMi0AFBVV95cUxOT2lZVTlhWHFoVVVrMnVsd09VWHRUSThWYlFKMjJ3QmpmMmdOR0pqLXdHU0tBTmJKeHJfY0pWcVlyd1NDM2pfNGtKNkVBNGRuTUsxWlNhbW5WcjliOWZXUm5ZcFJpREpWRkRFRHFEUW1DbTBPSlo4V1BtbnlaNDhncEtkOXEzdDRxRUVCdTBDNXJUOGcyamZlYkRlNy1ab25STTRleVVPVzZhekFWYTNCc1d0ZXRqT2s5M3dlMXFaLW1qNXRzeEEwVkg3TklMb0JO0gHYAUFVX3lxTE9VZ2Vqd1l2T05WTURadHRSU0UtenVwTUQtVW9aUkdKeFB3Q3dHTWtnNkw3UzlYX0tnTzJEMnFLcGFoRXJnTVBrVlc3WVh1bTNVcV9zMW55eW93R2VDQWFqbkhsUUtqNjlwVk85M29xbEdPaWdyaHFIbm9ETDJNQk9Qa3kyZ1J2Q1BxM1RIaTV0ZFZZSVdrVWo0SmVMYVNmTEU2eDhvaDdYeUc1c0ljN3pjeUV5Q3VWaGVzb1R0dDV3ZVRoUUtWaTVmbWVzVGdKNFFpVDB4aTc1aQ?oc=5",
+    "news.google.com/rss/articles/CBMi4AFBVV95cUxQcFBjaFNlUF9Eb29UUEZJMTZwXzBVU2RyM00tWFoxYTlFVDh0bmtCN3ZZdHdwQlYwblBMQXJrYXZZQ01FVkdZOWVXZ0VxbnExSnB1OEhzMDlKSzNkS2NodzVlZXBIZWdqMWJ2MmZLbHkzRGNDVWlXVWVvaEZoNGdrZ3RuX1I1WmtLYUpBNDNIb3Atb0R6Z25TeUJIMEx6OS0ydVNEdlllSXdJNEd3QWl2OUpLSjhIQUNPNHppUmxmZDljWUNmd29YR2NoakVaMFdnSTgyeHg5YmJWdTVSQzZnQdIB5gFBVV95cUxONVRKUGZWVjZUeFZjT2JQbWE3TFZJS2NidUE4OGVOeDF1MmhlaGpHVFBGT085WmxxSEd6b0ZmXzVacDNSX1BNMW9HbDlSa2lNVzBscmE1eEh0RW9IQWY2Vm4zMDR4TGhrLVFacGlqbkNkVklsUzFqR2FEX25Bd0lRWHdWaE1WamgyU1B2dUFENkUtMHVRWU5wMHFNX2MtdC1tTmN5QjdvdW4wYklTM0h2a0YySVltY2VUUzVjMFRkRlZ1OHJxQ1dZd0loMHBlcEpzNnlkWmV6bTg0LUdLbDVhNExjLWF0Zw?oc=5",
+    "news.google.com/rss/articles/CBMiowFBVV95cUxQaUpsYm9zcG1jY3dzdklXQUJLR1lVU195Y1lkajYzNjNHV0VocHZPQlVYVnFmVlo3bzVlVjZiRlE1RW0zeDJBUnJ6dnVFQlNlT2dBWmQtM1UtRkI5ZXZPVnFlUTdwVVIxaWRrU01VTFo2ZHRnVlh5Y1VVUFY0WVhfUHhSMUNHQnd5U0k4X3k2cTh6cjZ3YjN5U1N4N0U2MXVrZ2tn0gGzAUFVX3lxTE9Ma3EyUkQ2em9rQTVOZnFKY0RMRWpxZ3dMdlZUWXJJZzh1cWRKdjJ2eUJCZGJCOEMwVzdMR2NXYmRnMnVSMlRxY25IOHNZM1kyUjI0QnJ6a3M1Z3JjSnpuZmtCcDV3SW1TbjhDQjFHS2ctemJYSW9aUUd6cWZHUzR3VDRyRk1vR2w4Zng3Q19jTEdyT21qbjdaTmx3ekRyMFlqVkZLemozQXE2T1ZkeXE1SDlr?oc=5",
+    "news.google.com/rss/articles/CBMi7gFBVV95cUxQemxYeTFCeVFIR0doUGEzQ1VCRVdBM09sTy02MWpEVERFRFR1U25xLTJXcmUxMm85MGdoNHBhSVZyVnhqRGNmTGt1WUtEZUhsWmZiYTZrSTRYSUFJcmN6VmY1VEJxOTRFRURSN05zVUNTZjFXa1A1NkExQlRVOWlzNktnaTNGb09TWmRRUEt6NVdrU2tFbkt3QnVrTm8zenVsTnQwWkp4SGY1UmFaalpHLXhoNy1YNUFweWMxVTZWVEo2U1RwUXlkaDJWdkE5eXJvNnY1ZWZqYWJjSUhIbXBaTlpDcDc2dTA2bzBjQlFB0gHzAUFVX3lxTE4xMkxIdE5kM29Jc19scmdkQUlwdk1aN1BHd2k5R3ljZEpqS1Q4RmRzUVBaTm5WbVJYVzh1SXhzYW91TXVycTZTYjZZYll5RUxOVWI4WWVXT2JUQUs5YU5RaFFJaktVQ0xBY013b2l1UzJ6Z1IxcTVnOURtMlhYYURKMkpYZkpnN29RVXMyTVN1Q3UzVXcyUmNqTkFqYTZIVDBLOVpFTi1mNEFfSDNlMnpkMV8xNDhMdzlQTU56YktzRVUxeDYtZFNrcG9ibmgwNFJHazN5LS1waUxZR3ItVW82Vk00REUzalU4NnR3V3ZtNVlxQQ?oc=5",
+    "news.google.com/rss/articles/CBMi-gFBVV95cUxQV2RHb1Y2NE5IbFF1VmIwTERkdVNmNkRSdzc0eXZuUW1fZlRQaktrRW92bmVzVllVWVJXVHB4NHIybTZrdjVkWXpsM3ItOGMzUUN0ODE4dWVweEQ1U1VQNE5laERibHdpR1NfNDYxZlNiQm1YWUhqSU9iUFZmMVp3em1ESm13U0kwRWptWDd2TXM5ZEp0TVJEQVFVLWFLU1k4TjlnXy05bDU0Zk5taWZEZmRHVUlxMDdzT2JXS01FSWtPTWpZTG9oOERxN2lYOHBPUXRxcE1qR21zQVdhR2FZZUcxa0tmMlNUTHp6X2NXSndLaTVJcWd5dFFn0gH6AUFVX3lxTFBXZEdvVjY0TkhsUXVWYjBMRGR1U2Y2RFJ3NzR5dm5RbV9mVFBqS2tFb3ZuZXNWWVVZUldUcHg0cjJtNmt2NWRZemwzci04YzNRQ3Q4MTh1ZXB4RDVTVVA0TmVoRGJsd2lHU180NjFmU2JCbVhZSGpJT2JQVmYxWnd6bURKbXdTSTBFam1YN3ZNczlkSnRNUkRBUVUtYUtTWThOOWdfLTlsNTRmTm1pZkRmZEdVSXEwN3NPYldLTUVJa09NallMb2g4RHE3aVg4cE9RdHFwTWpHbXNBV2FHYVllRzFrS2YyU1RMenpfY1dKd0tpNUlxZ3l0UWc?oc=5",
+    "news.google.com/rss/articles/CBMi3gFBVV95cUxNWXpHMktfRHFfZzhLUHM5Z0hyZ1RJbkdnTWV4bldFNllvSGNyUUF6YVRiMV9FeWNPS25WSWlyZmxULWxzeEtteHgzMUpQRnMtdEdjU0psQ1o2NVRkU3BQZ2pQZzZxSnJwT2xJWFBVRGNFdkRwZzJtZ0JwXzB5VlBfSmYydVFnTVBkUE9PMXZvNTQ2YXoxYTBLODR6Q0JzUXpPT1JSSkszUmVQc0pWWjRnSDIzYUJtdUV6NmpTa1NvWjJfN3RLUnQ2bC1GYmhmOEV5bXVSX1dyR2Rwc1RRUFHSAeMBQVVfeXFMTmZhYWlpd0FzT01LcmdpMThsUERSU0trQmV0S1RhN05STUVlRzhIOV9CeHlhOWxZbjlXeFc2MWxrTFZzS0g2WDdHbXRqb2Y3VTZYZzhnSENwbG5vZkRwNlRxX09HWEdBbk1uTFFaNldMb1NmYUFhQjZvcF80M0c2cXJfT2F2Nk84UThzRF9uN0UwRVY2NlFwWFRteUMzV0kybDNsYk42UkQ0RmZlczh3a1VWVnZQWWJDN0lrenc3dmxwTTFxUjJySXRfekNvTmxFT01rb054RFZ2WXl2bTV1NEJoelk?oc=5",
+    "news.google.com/rss/articles/CBMi-gFBVV95cUxOSkZFLUNDbUE1VmFuUnR1NE5rYjFSd0pVSE4yTE5aaXVrcmtjWkpjTVdqYUlmZ3E3S09QY0kxb3gwTmFBMlRDMlE3amtidTY5OVY3TThtWXJIdGp5UXlTRWZVdU9mZUQ4bFVGRWo1SnJuQjFTdEh5RVBMSEZwX20tNVBFcEVoN2JUWlZkZDVON3dsbEVGbWE1SEw3RThUV1lfYnExek5wZGZhdFVIWnZBVWNnWGJWQVEwZzRSYzVUUEU5ckVlZFVqemhMU0RDbE5JVmxCNkVYbTVLUzJXVU5IVWlPdE5jOGhhWFpnQlN0N1JlWXpidUc1V09R0gH_AUFVX3lxTE4yTTk3T2tkNld4ZWJfXzFyZXg1UzFLNFpJSkx5N1BoZDVYaGNlWW9NX3k5MEdKX0tsOUFtNXdnelJzQnhSNnlxNldkbjZhWjBNYUxHb1JheUItblZvNGR3VThLTmU5TmJtRmVEaFdCcmJreUdIa20yUV9TcGdweTA0MWV3bDVtbXhUWFJEeGp5S2tpenlYcGw0MkZwbzRsUDlPZUhLM3JSTzJrbmFTSVh5OHdhejhacHVRVWd0T2w0a2Y2b0Q2MDhwSE1HWi1YazBTWm0zdDRyV19vWUIzc1B1TXk0Q1hnTTBrY2ZVcVVYaE14RzhONEhHbm5GeWdvaw?oc=5",
+    "news.google.com/rss/articles/CBMiuAFBVV95cUxPczdsVmRESEpHZzR0Y0JrcHBjS3pYY1ZDYS02NWJJSVU3eWpwcnBOdzRmdWdvMl9hS3M1bDV3dEdpRUhSODFHRm9UN041czBzcXFJeWU0UEgxTmdNbzRKbm84dXM1dHdUYThIdDJvZDRaMFFaUW1DR1dybmlESTd1R2wtRDVJakVhT0NQdXBDV0FlN19KSkk4OXFqX0c3SHRXQ0lieDJ6RTVibzc5ZzBoZ3JwRTJTOWtp0gG-AUFVX3lxTE12ekR1VXJ6N0FmN2RNUFhjdW5PWnlMZmN1VXJZaVhubGtrQ2ttUDk1MFRnYzY3a3FZN3piZmoyRUxka0hCOTI1MnpEWDl6TklXcW55dlRBenpRYXEzVHh2VzJIT3czZTJqYWVVWWl5U0FiUXJJWWtsR0p1cDhkekVNME8tUmN3QjYtQVpKb2thOEZiNWlEc1QxTHByYXh2TzZ5OURvZmllckRCdWtRNkpHUndiOVhCWWYzNi1KRHc?oc=5",
+    "news.google.com/rss/articles/CBMi7wFBVV95cUxOVWw0Y2tDbmpLZmxfQzlsb0N1NE9tNi1TRnZicTRJOWIxcUwxMnllaUxZM0g5VE5qNGhHZFNZZ0EzcDRHNTd4dzNDMlY5RlF3ZGo1bGZaaGRYOUc3QVFBRTdnWkd6VWltX1VyYTN2Skc4S2tyWWxqR0p3UXlNUGZrV1BSNVd3bGs4RHZtc2lRenZwQTBUems5OEpxcVVHdmJqRU0zaXN0eU5GWUpHbXp0YmZpUE00QW5weTZvVDVTM0JZWElGaGdfSXUwUW5ieWFORjhDSGlONGx5SGlscy0yQU5zZVhzb0lJdVc5bzRqb9IB9AFBVV95cUxOOW5KTE5udjNGQTdYb2RpbFVxRlQzc3F4TmRpOWtMUW1Zd05PclFkdEpkeUlOczhPcmxwUGpJcmZuWDQxSWhXaGlCWWVTNTMzMXJvZ1o0dklUR0poMk9EdG5kSDNYZ0hvbE5oRkllbWFWcjEwTnVxM1Y2TFhPTldZV2RPTnRIUFJydXlOVi1EaGFDNmJ4NGdjMUttbzB0MUFlQTZNSjJSNWRuLXpzLWVUWTUzNXhDZFYzcTVaZHJpQ1gySzI5ZHdVVjFIam5zcFVjME9KTGFqSGY1bEdlSl9Hb2FRZFhXS3RweTdoUGhEbHBrZU90?oc=5",
+    "news.google.com/rss/articles/CBMiswFBVV95cUxPV1BSSXViT2dTS1BnMThMa0ZzV3A3QWhVV3ZPYTRtdXVXZmJKb0dCeGpLajlJYUtwR25jSkR4OE1jR1FWa0R2NkV2QVNFTVpoeWdXbHprOUdyREJrNm5reG56QUU5aUVKMzR6ajB5WXU2NjRkMkZfaUxmdVVYQ203YkFxdnViX0wzYTVZb29oc0c1ajItVFctaVZabUZzMzZkWVBXSmUzcFZmY0dWa25xZk1nMA?oc=5"
+   ],
+   "also": [
+    {
+     "source": "NKTV",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcjVKdVpsR1liWHNwNUhKclEzMDkxNFlRV29ZTThWWlI4eU82ODJfTzFSYWIxOGNWdmVvcXU1Rm5oX2NXMFhobzQtNXFkUWx5bXhBNXA4QXlsZi14TVRURHpEU0EzRWtyVU5DVjluY2lCcnd4c0dMdHVaQ2MxUndoU0IxbHRSemJhajRZS2NhcDhZeS1WZW9sb1paNjduNWVkWjhHRkxFcDl1MFd2QjVyMGVrYS03SzN0eFE?oc=5"
+    },
+    {
+     "source": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2lZVTlhWHFoVVVrMnVsd09VWHRUSThWYlFKMjJ3QmpmMmdOR0pqLXdHU0tBTmJKeHJfY0pWcVlyd1NDM2pfNGtKNkVBNGRuTUsxWlNhbW5WcjliOWZXUm5ZcFJpREpWRkRFRHFEUW1DbTBPSlo4V1BtbnlaNDhncEtkOXEzdDRxRUVCdTBDNXJUOGcyamZlYkRlNy1ab25STTRleVVPVzZhekFWYTNCc1d0ZXRqT2s5M3dlMXFaLW1qNXRzeEEwVkg3TklMb0JO0gHYAUFVX3lxTE9VZ2Vqd1l2T05WTURadHRSU0UtenVwTUQtVW9aUkdKeFB3Q3dHTWtnNkw3UzlYX0tnTzJEMnFLcGFoRXJnTVBrVlc3WVh1bTNVcV9zMW55eW93R2VDQWFqbkhsUUtqNjlwVk85M29xbEdPaWdyaHFIbm9ETDJNQk9Qa3kyZ1J2Q1BxM1RIaTV0ZFZZSVdrVWo0SmVMYVNmTEU2eDhvaDdYeUc1c0ljN3pjeUV5Q3VWaGVzb1R0dDV3ZVRoUUtWaTVmbWVzVGdKNFFpVDB4aTc1aQ?oc=5"
+    },
+    {
+     "source": "Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUpsYm9zcG1jY3dzdklXQUJLR1lVU195Y1lkajYzNjNHV0VocHZPQlVYVnFmVlo3bzVlVjZiRlE1RW0zeDJBUnJ6dnVFQlNlT2dBWmQtM1UtRkI5ZXZPVnFlUTdwVVIxaWRrU01VTFo2ZHRnVlh5Y1VVUFY0WVhfUHhSMUNHQnd5U0k4X3k2cTh6cjZ3YjN5U1N4N0U2MXVrZ2tn0gGzAUFVX3lxTE9Ma3EyUkQ2em9rQTVOZnFKY0RMRWpxZ3dMdlZUWXJJZzh1cWRKdjJ2eUJCZGJCOEMwVzdMR2NXYmRnMnVSMlRxY25IOHNZM1kyUjI0QnJ6a3M1Z3JjSnpuZmtCcDV3SW1TbjhDQjFHS2ctemJYSW9aUUd6cWZHUzR3VDRyRk1vR2w4Zng3Q19jTEdyT21qbjdaTmx3ekRyMFlqVkZLemozQXE2T1ZkeXE1SDlr?oc=5"
+    },
+    {
+     "source": "Mathrubhumi English",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQemxYeTFCeVFIR0doUGEzQ1VCRVdBM09sTy02MWpEVERFRFR1U25xLTJXcmUxMm85MGdoNHBhSVZyVnhqRGNmTGt1WUtEZUhsWmZiYTZrSTRYSUFJcmN6VmY1VEJxOTRFRURSN05zVUNTZjFXa1A1NkExQlRVOWlzNktnaTNGb09TWmRRUEt6NVdrU2tFbkt3QnVrTm8zenVsTnQwWkp4SGY1UmFaalpHLXhoNy1YNUFweWMxVTZWVEo2U1RwUXlkaDJWdkE5eXJvNnY1ZWZqYWJjSUhIbXBaTlpDcDc2dTA2bzBjQlFB0gHzAUFVX3lxTE4xMkxIdE5kM29Jc19scmdkQUlwdk1aN1BHd2k5R3ljZEpqS1Q4RmRzUVBaTm5WbVJYVzh1SXhzYW91TXVycTZTYjZZYll5RUxOVWI4WWVXT2JUQUs5YU5RaFFJaktVQ0xBY013b2l1UzJ6Z1IxcTVnOURtMlhYYURKMkpYZkpnN29RVXMyTVN1Q3UzVXcyUmNqTkFqYTZIVDBLOVpFTi1mNEFfSDNlMnpkMV8xNDhMdzlQTU56YktzRVUxeDYtZFNrcG9ibmgwNFJHazN5LS1waUxZR3ItVW82Vk00REUzalU4NnR3V3ZtNVlxQQ?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "Thick as Thieves goes open source, but not everything’s in the bag",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5OWnlYUXhkMHZKZElXT2pwTTVKZ3JXd1hJaTh2d1pLeEZJYlVGR3AxcTh1bTdEN19HaXAzVWZpUXZtSFVjRWNz?oc=5",
+   "source": "Digg",
+   "date": 1798790905000,
+   "text": "",
+   "topic": "open source",
+   "outlets": [
+    "TechPowerUp",
+    "Digg",
+    "KarloBag.eu",
+    "mxdwn Games",
+    "PC Gamer",
+    "Eurogamer.net"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMitAFBVV95cUxNNWZKQ1ROTGVSSkJlTlFWbUN2aGRybDZsMS16MGVGakphdDJtd283YkFUdHdselFKSWwwMkdQeW83aUNTSE9DVjNvUXA3M1ctUDV2Q25OZ3M5a1BGencxazBMa1ltRjhZMDlfY1pqbTZTY0FCOU5MWjA5NGJfWkxHNTU5VUx4NHdQWFRzN1hhMTE5VGt3cUs0RFhNMlZmRE80NE45SjA1dFZyeGpRRU1raWFaSTnSAboBQVVfeXFMUE1lcGI1UXNXYXQzUjc5dWNNd0d2MVlqbEJzUnI3ZnRYbEZHWWpFS0p2emJfNF9KR1ZLbFk1M3BBS2ZpeW4tT2pMUllSdFpNMUVGcnJ4dFZVS21PcTZLZm9VZERCZDB4YTFOZDJ2bW1ybm1oZENjdENUU2NTN0U4R2VpWFhRMXJfelVPVVBWQy1tM2FGZW1vTEdDT0JoQm9EU2pENHViQ01ZdTcyQ0otWklvTXFiNzBDT093?oc=5",
+    "news.google.com/rss/articles/CBMiR0FVX3lxTE5OWnlYUXhkMHZKZElXT2pwTTVKZ3JXd1hJaTh2d1pLeEZJYlVGR3AxcTh1bTdEN19HaXAzVWZpUXZtSFVjRWNz?oc=5",
+    "news.google.com/rss/articles/CBMivgFBVV95cUxQZXo0S2lGaDNZQ1JjNmJ2cnp1Z3RldEdnSHRwZURzNVFhQnBrRTd3eUprS3NYcjRkaGJiLW1vdmtiY0o0MGFuN2ozdktCT2FPdW9YWGpBY2RrR3h3ZkdrZC1yZ2JiOHRqUnhPMWF6WkVKeU9OTzF1QlpTUUNmTDlOQkJGdjRkOXhRd2FRMjc3X2x3M0diM3VyLVBHbDdxMHVPSzdZak9QR21QVS1JQUp3NnpyanFUellmTmJmekdn?oc=5",
+    "news.google.com/rss/articles/CBMixgFBVV95cUxPWHBLSmxWbkZnMEZ6NXNyLUlnUm96X05VUG9IeVFlUkFPYlZES280ZlBNSTBZX2EwRjNYVm5aQXFwV3dURkhfM3k1MEExWThiUFdGZExLMTJoQWNTczJNNVZlXzZQYVhfRzFrd0tjYjJGTXZTdXNZUHRWaVBRQUhBUVllUUZNaFdTRUhOQ0NLTnZpMlQzb1BmX2l4MVo1QVk2ZnBVOGJFTHBGV0tyR3pEaV8wWmNCVGYwTFp3R21TUjV4RWxTd1HSAcsBQVVfeXFMT3BrV2hsUmNXV0daVWc3dHpNYTBBWUx0a2N3bDRMTTJpa1BTVDEtSUZ3aVZxWHByY2dSMUd5TXRHbWFfbTRIbGhkbjRGbHB2UzdCRENUd2k5c1NLM2E2S0xtb3ozaWp3dVNHNFVOX2VqYnFPb0NITk5EQjUwQXpWeXJuQVZuenlMTTR5SHY2b3RZc3lHZUhoVGt4YnVMUmtmTE02THQwMWQtRHdDWnlZbzM4SG5ENTczcHlEUXZjTktCa0UyODlPYklNZVE?oc=5",
+    "news.google.com/rss/articles/CBMiwgFBVV95cUxOZUFoLU5UU2hwYmRhNGlBX294RUR4MDA5UDBkZW5TVjN1bTN0OTY0TmtWbDRsVzFreFlzRGEtLVhHTlFDY1RxZ09sQWZKeE14U3QyY0o3OXhWeGYtRE5Ld2Y5aTJLZE1BdndqelRqbVVPbWczWUVvTXpUVlR5YThLX1BVMXk0XzQya2Y2dDNuemxZSGxJUUVnVWpfeWFRbTZBbkk3UXRuTTRiSTlYcVZpSHNZWF8yOUs0bTZKWXpXYmJ2UQ?oc=5",
+    "news.google.com/rss/articles/CBMihgFBVV95cUxOUjhOTWVfOC1UMWNqZmNIczNuOTRUUUFSRGVPMko1YnlQTDVNTVg5bGxDRDZjLTM2bWdHUF9xcmEzcHVMclZGN0xkN2paV29NX1R6Skdwbm9KUVJxNzZfZU9vRS15ZlVpcDJ3TjNZQlFKNTF6QmNTdzVNenR4WEVVUWJWdHlWQQ?oc=5"
+   ],
+   "also": [
+    {
+     "source": "TechPowerUp",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNWZKQ1ROTGVSSkJlTlFWbUN2aGRybDZsMS16MGVGakphdDJtd283YkFUdHdselFKSWwwMkdQeW83aUNTSE9DVjNvUXA3M1ctUDV2Q25OZ3M5a1BGencxazBMa1ltRjhZMDlfY1pqbTZTY0FCOU5MWjA5NGJfWkxHNTU5VUx4NHdQWFRzN1hhMTE5VGt3cUs0RFhNMlZmRE80NE45SjA1dFZyeGpRRU1raWFaSTnSAboBQVVfeXFMUE1lcGI1UXNXYXQzUjc5dWNNd0d2MVlqbEJzUnI3ZnRYbEZHWWpFS0p2emJfNF9KR1ZLbFk1M3BBS2ZpeW4tT2pMUllSdFpNMUVGcnJ4dFZVS21PcTZLZm9VZERCZDB4YTFOZDJ2bW1ybm1oZENjdENUU2NTN0U4R2VpWFhRMXJfelVPVVBWQy1tM2FGZW1vTEdDT0JoQm9EU2pENHViQ01ZdTcyQ0otWklvTXFiNzBDT093?oc=5"
+    },
+    {
+     "source": "KarloBag.eu",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXo0S2lGaDNZQ1JjNmJ2cnp1Z3RldEdnSHRwZURzNVFhQnBrRTd3eUprS3NYcjRkaGJiLW1vdmtiY0o0MGFuN2ozdktCT2FPdW9YWGpBY2RrR3h3ZkdrZC1yZ2JiOHRqUnhPMWF6WkVKeU9OTzF1QlpTUUNmTDlOQkJGdjRkOXhRd2FRMjc3X2x3M0diM3VyLVBHbDdxMHVPSzdZak9QR21QVS1JQUp3NnpyanFUellmTmJmekdn?oc=5"
+    },
+    {
+     "source": "mxdwn Games",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHBLSmxWbkZnMEZ6NXNyLUlnUm96X05VUG9IeVFlUkFPYlZES280ZlBNSTBZX2EwRjNYVm5aQXFwV3dURkhfM3k1MEExWThiUFdGZExLMTJoQWNTczJNNVZlXzZQYVhfRzFrd0tjYjJGTXZTdXNZUHRWaVBRQUhBUVllUUZNaFdTRUhOQ0NLTnZpMlQzb1BmX2l4MVo1QVk2ZnBVOGJFTHBGV0tyR3pEaV8wWmNCVGYwTFp3R21TUjV4RWxTd1HSAcsBQVVfeXFMT3BrV2hsUmNXV0daVWc3dHpNYTBBWUx0a2N3bDRMTTJpa1BTVDEtSUZ3aVZxWHByY2dSMUd5TXRHbWFfbTRIbGhkbjRGbHB2UzdCRENUd2k5c1NLM2E2S0xtb3ozaWp3dVNHNFVOX2VqYnFPb0NITk5EQjUwQXpWeXJuQVZuenlMTTR5SHY2b3RZc3lHZUhoVGt4YnVMUmtmTE02THQwMWQtRHdDWnlZbzM4SG5ENTczcHlEUXZjTktCa0UyODlPYklNZVE?oc=5"
+    },
+    {
+     "source": "PC Gamer",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZUFoLU5UU2hwYmRhNGlBX294RUR4MDA5UDBkZW5TVjN1bTN0OTY0TmtWbDRsVzFreFlzRGEtLVhHTlFDY1RxZ09sQWZKeE14U3QyY0o3OXhWeGYtRE5Ld2Y5aTJLZE1BdndqelRqbVVPbWczWUVvTXpUVlR5YThLX1BVMXk0XzQya2Y2dDNuemxZSGxJUUVnVWpfeWFRbTZBbkk3UXRuTTRiSTlYcVZpSHNZWF8yOUs0bTZKWXpXYmJ2UQ?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+   "url": "https://www.wvtm13.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
+   "source": "wvtm13.com",
+   "date": 1798789849000,
+   "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "topic": "India",
+   "outlets": [
+    "kvnf.org",
+    "waer.org",
+    "krwg.org",
+    "ksfr.org",
+    "northcountrypublicradio.org",
+    "wuwf.org",
+    "kuow.org",
+    "wrvo.org",
+    "wutc.org",
+    "northernpublicradio.org",
+    "interlochenpublicradio.org",
+    "wmuk.org",
+    "kpcw.org",
+    "wfsu.org",
+    "apr.org",
+    "wyomingpublicmedia.org",
+    "wdiy.org",
+    "aspenpublicradio.org",
+    "wsiu.org",
+    "wvtm13.com",
+    "wmtw.com",
+    "okcfox.com",
+    "wxii12.com",
+    "jamaica-gleaner.com",
+    "latimes.com",
+    "koco.com",
+    "winnipegfreepress.com",
+    "thesunchronicle.com",
+    "dailyadvance.com",
+    "record-eagle.com",
+    "sbs.com.au",
+    "arabnews.com",
+    "irishtimes.com",
+    "aol.co.uk",
+    "BBC News",
+    "thetimes-tribune.com",
+    "nydailynews.com",
+    "bignewsnetwork.com",
+    "theage.com.au",
+    "thenationalnews.com",
+    "kenya-today.com",
+    "aa.com.tr",
+    "emirates247.com",
+    "dailymail.com",
+    "jpost.com",
+    "ibtimes.co.uk",
+    "theindianawaaz.com",
+    "orissapost.com",
+    "southeastasiapost.com",
+    "vietnamtribune.com",
+    "utahindependent.com",
+    "israelherald.com",
+    "mainemirror.com",
+    "orlandoecho.com",
+    "londonmercury.com",
+    "russiaherald.com",
+    "phoenixherald.com"
+   ],
+   "keys": [
+    "kvnf.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "waer.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "krwg.org/national-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "ksfr.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "northcountrypublicradio.org/news/npr/nx-s1-6097252/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "wuwf.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "kuow.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "wrvo.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "wutc.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "northernpublicradio.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "interlochenpublicradio.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "wmuk.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "kpcw.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "news.wfsu.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "apr.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "wyomingpublicmedia.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "wdiy.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "aspenpublicradio.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "wsiu.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+    "wvtm13.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
+    "wmtw.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
+    "okcfox.com/news/nation-world/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir",
+    "wxii12.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
+    "jamaica-gleaner.com/article/world-news/20261231/least-65-people-killed-avalanche-himalayan-village-kashmir",
+    "latimes.com/world-nation/story/2026-12-31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir",
+    "koco.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
+    "winnipegfreepress.com/world/2027/01/01/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65",
+    "thesunchronicle.com/news/nation_world/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65/article_148bae59-12c8-5bc0-9064-c299662482b4.html",
+    "dailyadvance.com/news/world/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65/article_6af2e36f-7c6e-59d4-87be-364240830286.html",
+    "record-eagle.com/ap/international/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65/article_5ae1c484-7514-5d53-a6d4-d8109e200960.html",
+    "sbs.com.au/news/article/avalanche-kills-65-villagers-in-kashmir/y33m0taks",
+    "arabnews.com/world/dozens-feared-dead-after-avalanche-buries-kashmir-village-amid-heaviest-snowfall-in-decades-3018409",
+    "irishtimes.com/world/asia-pacific/2026/12/31/dozens-feared-dead-after-avalanche-buries-kashmir-village",
+    "aol.co.uk/articles/dozens-feared-dead-avalanche-buries-111201000.html",
+    "bbc.co.uk/news/articles/cwlyy8dexke3o",
+    "bbc.co.uk/news/articles/cw0778394981o",
+    "thetimes-tribune.com/2026/12/31/avalanche-kashmir-himalayas",
+    "nydailynews.com/2026/12/31/avalanche-kashmir-himalayas",
+    "bignewsnetwork.com/news/279535569/avalanche-kills-dozens-in-remote-kashmir-village",
+    "theage.com.au/world/asia/around-60-feared-killed-in-avalanche-in-indian-kashmir-20261231-p61pkr.html",
+    "thenationalnews.com/news/2026/12/31/dozens-feared-dead-after-avalanche-hits-indian-administered-kashmir",
+    "kenya-today.com/report-over-60-feared-dead-after-avalanche-hits-village-in-indianadministered-kashmir-49683",
+    "aa.com.tr/en/asia-pacific/over-65-feared-dead-after-massive-avalanche-hits-indian-administered-kashmir/4176704",
+    "emirates247.com/world/around-60-feared-killed-in-avalanche-in-indian-administered-kashmir/9420",
+    "dailymail.com/news/article-16403729/More-60-people-killed-avalanche-buries-village-Indian-Kashmir.html",
+    "jpost.com/international/article-919911",
+    "ibtimes.co.uk/kashmir-avalanche-gund-gul-sheikh-bodies-recovered-1842187",
+    "theindianawaaz.com/jk-over-60-people-feared-dead-in-massive-gurez-avalanche-tragedy",
+    "orissapost.com/jk-avalanche-kills-65-several-feared-missing-in-gurez-village",
+    "southeastasiapost.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir",
+    "vietnamtribune.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir",
+    "utahindependent.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir",
+    "israelherald.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir",
+    "mainemirror.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir",
+    "orlandoecho.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir",
+    "londonmercury.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir",
+    "russiaherald.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir",
+    "phoenixherald.com/news/279535569/scores-die-as-avalanche-buries-village-in-kashmir"
+   ],
+   "also": [
+    {
+     "source": "kvnf.org",
+     "url": "https://www.kvnf.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir"
+    },
+    {
+     "source": "waer.org",
+     "url": "https://www.waer.org/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir"
+    },
+    {
+     "source": "krwg.org",
+     "url": "https://www.krwg.org/national-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir"
+    },
+    {
+     "source": "ksfr.org",
+     "url": "https://www.ksfr.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "Trump Signs 2026 NASA Authorization Act",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmFENk85RHFka3NtaElxREoyTnlrMll5WXZzWDZEaUZLRjEzTDBhQ0l0cTZrYmp6WjNoQ01zcXRfYVpkelNraTkwV3FhM281S0czRFB3TG1yNzRtTGR1cHFrWXplaTNMeTFpUU5ZUWdRWG0zRFVkMTY1dU9mYlBVMTUtMHFzbzN3eDhYa1RDSFRMaVZQNGRVZGlkOA?oc=5",
+   "source": "Aviation Week",
+   "date": 1798780863000,
+   "text": "",
+   "topic": "NASA",
+   "outlets": [
+    "NASA (.gov)",
+    "Aviation Week",
+    "House.gov",
+    "EIN Presswire",
+    "Taipei Times",
+    "Focus Taiwan",
+    "Taiwan News",
+    "The Defiant",
+    "The News International",
+    "National Review",
+    "FOX 35 Orlando",
+    "KarloBag.eu"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMiUEFVX3lxTFBJem9VODR5YlhvVThPQ2lqaFozTExBYjlEZHBNTU1zVEViOXlsWWtLclR2ZU0tNXBQQ1VDTkpsWTF0cDhOdTkwOVNNdUNNaTZz?oc=5",
+    "news.google.com/rss/articles/CBMimwFBVV95cUxQRmFENk85RHFka3NtaElxREoyTnlrMll5WXZzWDZEaUZLRjEzTDBhQ0l0cTZrYmp6WjNoQ01zcXRfYVpkelNraTkwV3FhM281S0czRFB3TG1yNzRtTGR1cHFrWXplaTNMeTFpUU5ZUWdRWG0zRFVkMTY1dU9mYlBVMTUtMHFzbzN3eDhYa1RDSFRMaVZQNGRVZGlkOA?oc=5",
+    "news.google.com/rss/articles/CBMixAFBVV95cUxNeU5KV0ZCRDZhLVJEVzBNbE9kSU0tNXJkdzNQSlN6X18zdFY0U0lOOHFKazlWNWZRMEVHSnpkcWdha3VEWFFiNkItTlZHVldDeUhmS1FFamdsSVpZN0JCVGpTcnZTbF9hdzBPcHRfbS1sQjJvQ1diX09Ma2NYLUhHWmVRTDdYcHhaRnRZeWZXRl9XaE9hZ2lscW45aXhmREJ6SVc5U2p3WGQ5S3EtVnBJWXhpdTZfbF9leEpIM3kxYVFYRDRO?oc=5",
+    "news.google.com/rss/articles/CBMi1gFBVV95cUxNeHd2OUR4aDBSSjktZWtPNkdrSERZcVZRaE1xY0lQUXhyaV80TWRfb041dDAzX2RaYmxsMUZZaHd2NEFhbGJCZHNsLUNFTlVtdFNhU3Y5cVRLd3ltRkVVcnlUR2JYcmhBeU9BT0NsekFpN2dMS1kyeDZZMVhkRFRRRFRvckJmai10VlBhd0x4bWNoZThRczAwdk9rcWpGak9BWDZNUWRhTmpuTU93d3V1ZmZ4S3VHNHpPb3RqTlhIcFpYZU1zWkR2RFpxZm4zN1pyTlotTGdR?oc=5",
+    "news.google.com/rss/articles/CBMiekFVX3lxTFB3bTd5bFVKQ2o2dmNhWW56WEh1OE16Zzkxa1JKYUFxcUZhT2U4dmJWMmhQOFpNOTlmN21IVE1XZ1k4R1Fjd2Uxd25VRi1oUHRvbVF3dGhscWNiQTV0MktkeVRKMzZnYjVuSzVTeEJGN1M2TklSSHo5Sk9B?oc=5",
+    "news.google.com/rss/articles/CBMiV0FVX3lxTE9lOTJqNWZEcm5qalFNR2l0NnF6V2cyVW9FVVRMSGlkMHBhbTZHQzNBWnhOYlNNTXFEc213c2lmczJOeEhId3RaSWd0cF9qZzVuNTRMazlXOA?oc=5",
+    "news.google.com/rss/articles/CBMiVEFVX3lxTE9sQ1NUdC1SemN1LW5xWW9QRHhteGFFMHdWOC01YTVhZDJyVVJUZ1JVS2djYkpRYnk4T1RROUxKdXNpdW9nTHoxUXp5WllBU24wSWdhTA?oc=5",
+    "news.google.com/rss/articles/CBMilwFBVV95cUxNNzh2bHZjUkF1V2hNdjR4OXFzRXRra2xWOHVCdkt6UnJ6YUY5VkZHaUVRMGNKeFlWRzRjQzdoUl95WFVzYnkwNjUwZEhyY0FpNDNnUXVpMnVuUW9rYXB1YXlDNWxsZUVHcXlEdnZaNkFCemFpZXk0N0FBNFlHcmdPNEJuUmFFdFpOdGRhY2NSTnZoaVpuN2J3?oc=5",
+    "news.google.com/rss/articles/CBMiqAFBVV95cUxNWEF5OGJxdVpqVzB0TEQ0Q3JnS0xCU181REJLcEdSZzRZUXpJcGtVck5jZ0lJNjJUaWpRY1dlaER0TFZtMkNqRTAyWTNCLVdJUElxOTdXOGxDbzlfczF6cG01eDlVOFluVGdIb2luTFZyNFpGd3loaVhQSlczY1hxcTltdEU2clNCX1ZRaEhFcnZ2MmN1OV9LTkRpcGUzMGtNOGJKcjczdknSAaQBQVVfeXFMUDJrT3ZKT1BMSUxqSnV2VEI3MlJGcW5tdDhBSEdGbUd2a0xEY2hlSWRuc2NmSUhtaC1WS3JoVUllYnEzUW1ZWlZkOVdvbmY1Z0RGb2QwNXhLSHd6WktOUS11b1VoMGpFVlIwYVlNQU1JclVKMjc0b2g3WFY4NU1vX012SFF6MUEwdTFrWWlQNFVfRHhvbXIxLTU1SlFIYXZoSTNCaG4?oc=5",
+    "news.google.com/rss/articles/CBMib0FVX3lxTE1fNlVBVzAzTUtTUTdQY0QtMThoTENjX2sxYXdHMmpOSHJTZEVrMFh4em1tNnZMVFlFWmhyU0hGV2x0dkEzSzFqV1p1cWhEaDZMQ2U2LUxoYjNMVHFaa3d4blc5dDFDejhrZVBzZW1Bdw?oc=5",
+    "news.google.com/rss/articles/CBMiZkFVX3lxTFBDTFFuQWpDeDBTQWlJZUYtWWNQTW5xYl9LdkVkdHRSMVRGUVlrVmRrQzE2Q2QzSkpyQ0dueHp0S3pOeVdnOU1zY3ozelFIM1NGRUpoazNzUEpiUFdPZ1Z5LVZZVEZWd9IBa0FVX3lxTE5sc1FxbDVrZjlndXFjYTZXOVpWUXJFLS1wWXpCbWNLY0JpS1U2M09qM1pnNDlXLURDNkpiaTVDYjBGaXpSZHRXS0NUNDljOGVNMm9ldXVBbDZ3aVA1SFdXOEo1LTI3OWlIVEFJ?oc=5",
+    "news.google.com/rss/articles/CBMivAFBVV95cUxQanRtaWsxUzlyeTU5YzNaZ1lNbjNxM0o1bGlGb3VUazJ3SXpDRW52N2x2SnhONUl5Zkg2YkJjTmFaS044UWlBS2pVXzVzUmJuVUUteXpVeGw1b3FSNXY0VFdWdWpBX1p2Y0pvRDNjSGp5dkVtTmNndUp0WmlYSmFqQ2NpWEI4RGFWOXFiOUdGNDRhSnlvdTQyc2xmUzliU2JBQWpuQkVmNzdFQU8ycGZvaEZFNjdRZldCQU5SUg?oc=5"
+   ],
+   "also": [
+    {
+     "source": "NASA (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJem9VODR5YlhvVThPQ2lqaFozTExBYjlEZHBNTU1zVEViOXlsWWtLclR2ZU0tNXBQQ1VDTkpsWTF0cDhOdTkwOVNNdUNNaTZz?oc=5"
+    },
+    {
+     "source": "House.gov",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeU5KV0ZCRDZhLVJEVzBNbE9kSU0tNXJkdzNQSlN6X18zdFY0U0lOOHFKazlWNWZRMEVHSnpkcWdha3VEWFFiNkItTlZHVldDeUhmS1FFamdsSVpZN0JCVGpTcnZTbF9hdzBPcHRfbS1sQjJvQ1diX09Ma2NYLUhHWmVRTDdYcHhaRnRZeWZXRl9XaE9hZ2lscW45aXhmREJ6SVc5U2p3WGQ5S3EtVnBJWXhpdTZfbF9leEpIM3kxYVFYRDRO?oc=5"
+    },
+    {
+     "source": "EIN Presswire",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHd2OUR4aDBSSjktZWtPNkdrSERZcVZRaE1xY0lQUXhyaV80TWRfb041dDAzX2RaYmxsMUZZaHd2NEFhbGJCZHNsLUNFTlVtdFNhU3Y5cVRLd3ltRkVVcnlUR2JYcmhBeU9BT0NsekFpN2dMS1kyeDZZMVhkRFRRRFRvckJmai10VlBhd0x4bWNoZThRczAwdk9rcWpGak9BWDZNUWRhTmpuTU93d3V1ZmZ4S3VHNHpPb3RqTlhIcFpYZU1zWkR2RFpxZm4zN1pyTlotTGdR?oc=5"
+    },
+    {
+     "source": "Taipei Times",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3bTd5bFVKQ2o2dmNhWW56WEh1OE16Zzkxa1JKYUFxcUZhT2U4dmJWMmhQOFpNOTlmN21IVE1XZ1k4R1Fjd2Uxd25VRi1oUHRvbVF3dGhscWNiQTV0MktkeVRKMzZnYjVuSzVTeEJGN1M2TklSSHo5Sk9B?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "source": "Hacker News",
+   "date": 1798744534000,
+   "text": "https://x.com/river_ai_inc/status/2138699338805301254",
+   "topic": "AI",
+   "outlets": [
+    "Hacker News",
+    "TOKENPOST"
+   ],
+   "keys": [
+    "river.ai/river-1-base",
+    "news.google.com/rss/articles/CBMiW0FVX3lxTFBDaVJPYkctbW96MzdHbjFCLTVtR1RsM29fVElqN0FOXzF6amhXVEdjNnE1bmpRTGg4anBqQkFOZThIcDFKMkxDdWwxa19wb2JnWkhMOHR1aVdqdnM?oc=5"
+   ],
+   "also": [
+    {
+     "source": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDaVJPYkctbW96MzdHbjFCLTVtR1RsM29fVElqN0FOXzF6amhXVEdjNnE1bmpRTGg4anBqQkFOZThIcDFKMkxDdWwxa19wb2JnWkhMOHR1aVdqdnM?oc=5"
+    }
+   ],
+   "points": 813,
+   "pointsFrom": "Hacker News",
+   "comments": 193,
+   "discussion": "https://news.ycombinator.com/item?id=51136885"
+  },
+  {
+   "title": "DCB Bank detects cyber security incident, says no financial impact on customer accounts",
+   "url": "https://news.webindia123.com/news/Articles/Business/20261231/4539094.html",
+   "source": "webindia123.com",
+   "date": 1798757100000,
+   "text": "",
+   "topic": "security",
+   "outlets": [
+    "webindia123.com",
+    "calcuttanews.net",
+    "iraqsun.com",
+    "indiagazette.com"
+   ],
+   "keys": [
+    "news.webindia123.com/news/Articles/Business/20261231/4539094.html",
+    "calcuttanews.net/news/279535883/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts",
+    "iraqsun.com/news/279535883/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts",
+    "indiagazette.com/news/279535883/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts"
+   ],
+   "also": [
+    {
+     "source": "calcuttanews.net",
+     "url": "http://www.calcuttanews.net/news/279535883/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts"
+    },
+    {
+     "source": "iraqsun.com",
+     "url": "http://www.iraqsun.com/news/279535883/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts"
+    },
+    {
+     "source": "indiagazette.com",
+     "url": "http://www.indiagazette.com/news/279535883/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "RBI sees private investment cycle reviving as capex pipeline rises to Rs 3.2 lakh crore",
+   "url": "http://www.parisguardian.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+   "source": "parisguardian.com",
+   "date": 1798789500000,
+   "text": "",
+   "topic": "India",
+   "outlets": [
+    "parisguardian.com",
+    "middleeaststar.com",
+    "batonrougepost.com",
+    "kenyastar.com",
+    "floridastatesman.com",
+    "shanghainews.net",
+    "newzealandstar.com",
+    "srilankasource.com",
+    "massachusettssun.com",
+    "neworleanssun.com",
+    "laosnews.net",
+    "afghanistannews.net",
+    "sierraleonetimes.com",
+    "hongkongherald.com",
+    "oklahomastar.com",
+    "thehindubusinessline.com"
+   ],
+   "keys": [
+    "parisguardian.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "middleeaststar.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "batonrougepost.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "kenyastar.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "floridastatesman.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "shanghainews.net/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "newzealandstar.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "srilankasource.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "massachusettssun.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "neworleanssun.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "laosnews.net/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "afghanistannews.net/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "sierraleonetimes.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "hongkongherald.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "oklahomastar.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore",
+    "thehindubusinessline.com/money-and-banking/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-32-lakh-crore/article71878946.ece"
+   ],
+   "also": [
+    {
+     "source": "middleeaststar.com",
+     "url": "http://www.middleeaststar.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore"
+    },
+    {
+     "source": "batonrougepost.com",
+     "url": "http://www.batonrougepost.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore"
+    },
+    {
+     "source": "kenyastar.com",
+     "url": "http://www.kenyastar.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore"
+    },
+    {
+     "source": "floridastatesman.com",
+     "url": "http://www.floridastatesman.com/news/279536566/rbi-sees-private-investment-cycle-reviving-as-capex-pipeline-rises-to-rs-32-lakh-crore"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "ps2nt Firmware Brings Windows NT 4.0 to PlayStation 2, With DOOM and Quake",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDFUWmRBTlI5VEJZYVNXSnpwcUZZVVE5b25Qc2pCZy0wdVJSdjdhQ1p6MFdlNlVpei1jUzM4MHFGd0drSHBBVkxKcFhsSnJsalpzMXlidF9rYl82YVNiT3A0Qi1MRTdlOG5hck1abkZwV0g2WThrd2EwME9iM2RfbWo4eWJVVjZ5RmxRT1VrY0JuNmptWDhldEFOOXRNX3FuYTAzUQ?oc=5",
+   "source": "news.lavx.hu",
+   "date": 1798773593000,
+   "text": "",
+   "topic": "open source",
+   "outlets": [
+    "news.lavx.hu",
+    "KarloBag.eu",
+    "Tom's Hardware",
+    "A 90s Kid"
+   ],
+   "keys": [
+    "news.google.com/rss/articles/CBMipAFBVV95cUxNcDFUWmRBTlI5VEJZYVNXSnpwcUZZVVE5b25Qc2pCZy0wdVJSdjdhQ1p6MFdlNlVpei1jUzM4MHFGd0drSHBBVkxKcFhsSnJsalpzMXlidF9rYl82YVNiT3A0Qi1MRTdlOG5hck1abkZwV0g2WThrd2EwME9iM2RfbWo4eWJVVjZ5RmxRT1VrY0JuNmptWDhldEFOOXRNX3FuYTAzUQ?oc=5",
+    "news.google.com/rss/articles/CBMivgFBVV95cUxPS3J3YWNpY2RIZXFOQWxhM0xTU3prS05kSkUtUlhTUkhpQ1JfRDZROW0yRjZpWllOVlZvSmdoNndkYWhyWERSeFJGWkFtRmtEbUFRWmxIdXZiMVJycUhZWkgwVUc1YkJtTWN2dmhGalFpaGVELVNESkY3dXcydDJKTHE5SVlKR1pETW5VYVlsd21yZmQzaGI2SjVaZEU2ckhWWHFDR3ZoZ3NLdmpwcU40Y2xRbG5yZmhjbzFPbDF3?oc=5",
+    "news.google.com/rss/articles/CBMiyAJBVV95cUxNSDRnN2FabWFQd0xnMlRYMzkxWFNheXdCdnQ4RkxCZkxnY0tsWnlZMndMZU5LT01KTTQxcWd5VDg2WGhaLS1KSU9jOHRBZVVDWll2ZV9tYjdxN3FUZXlFaVJkZ3NoU1EwOEZRZm5abnRYOTVUNURQQTE2UjNYYWtHVWlJQmZoMVM1MVROdnl2OFp1NkdxeVpFMFlZdERwdFVQMHJ6TUlUR0dyTzh4azVlN3RmNWF3Qlh3eUtZQVdvdXhxbzhSTWlpazR2US0tbnVpbWw5Slo5QmNKd3c5ZzJXR2ZPbHR0Q202RWNoQlFLWVZEbjF4eDA1aU5zN2o0NjhIRWd4eHBCUXN0UVRYVl9TSHF5TlZfZzNqZGlTSkNYQjFwTkhiNGJReV92SnAwU0lCUW1USUdNR09QX0l2QlRtNlFBbVdmdGQ3?oc=5",
+    "news.google.com/rss/articles/CBMimgFBVV95cUxPeXJOUUVLekFDQWN1b3YwcERVZllDbmFmWHRHWDBwRENjRXIzZDJ0czFwNFRPSnc4czlaaTh2VHhmeWt6ZmR4ZF9sUWlrSXVVT3lodG82eWZGQmV2NHpzMlJuWDUzZlJ3MmNYZW9TRWdIcXVIZ1RXZzZ2SEJ1OEFLZnFsYVdQRWtoWGJjYklGdXhkQ1hNbE5WY2p3?oc=5"
+   ],
+   "also": [
+    {
+     "source": "KarloBag.eu",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS3J3YWNpY2RIZXFOQWxhM0xTU3prS05kSkUtUlhTUkhpQ1JfRDZROW0yRjZpWllOVlZvSmdoNndkYWhyWERSeFJGWkFtRmtEbUFRWmxIdXZiMVJycUhZWkgwVUc1YkJtTWN2dmhGalFpaGVELVNESkY3dXcydDJKTHE5SVlKR1pETW5VYVlsd21yZmQzaGI2SjVaZEU2ckhWWHFDR3ZoZ3NLdmpwcU40Y2xRbG5yZmhjbzFPbDF3?oc=5"
+    },
+    {
+     "source": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNSDRnN2FabWFQd0xnMlRYMzkxWFNheXdCdnQ4RkxCZkxnY0tsWnlZMndMZU5LT01KTTQxcWd5VDg2WGhaLS1KSU9jOHRBZVVDWll2ZV9tYjdxN3FUZXlFaVJkZ3NoU1EwOEZRZm5abnRYOTVUNURQQTE2UjNYYWtHVWlJQmZoMVM1MVROdnl2OFp1NkdxeVpFMFlZdERwdFVQMHJ6TUlUR0dyTzh4azVlN3RmNWF3Qlh3eUtZQVdvdXhxbzhSTWlpazR2US0tbnVpbWw5Slo5QmNKd3c5ZzJXR2ZPbHR0Q202RWNoQlFLWVZEbjF4eDA1aU5zN2o0NjhIRWd4eHBCUXN0UVRYVl9TSHF5TlZfZzNqZGlTSkNYQjFwTkhiNGJReV92SnAwU0lCUW1USUdNR09QX0l2QlRtNlFBbVdmdGQ3?oc=5"
+    },
+    {
+     "source": "A 90s Kid",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXJOUUVLekFDQWN1b3YwcERVZllDbmFmWHRHWDBwRENjRXIzZDJ0czFwNFRPSnc4czlaaTh2VHhmeWt6ZmR4ZF9sUWlrSXVVT3lodG82eWZGQmV2NHpzMlJuWDUzZlJ3MmNYZW9TRWdIcXVIZ1RXZzZ2SEJ1OEFLZnFsYVdQRWtoWGJjYklGdXhkQ1hNbE5WY2p3?oc=5"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "10 Dynamic Leaders Who Shaped 2026 and Are Worth Watching in 2027",
+   "url": "http://www.haitisun.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+   "source": "haitisun.com",
+   "date": 1798789500000,
+   "text": "",
+   "topic": "India",
+   "outlets": [
+    "haitisun.com",
+    "iranherald.com",
+    "bignewsnetwork.com",
+    "israelherald.com",
+    "utahindependent.com",
+    "nigeriasun.com",
+    "birminghamstar.com",
+    "austinglobe.com",
+    "orlandoecho.com",
+    "europesun.com",
+    "londonmercury.com",
+    "trinidadtimes.com",
+    "chinanationalnews.com",
+    "sierraleonetimes.com",
+    "kenyastar.com"
+   ],
+   "keys": [
+    "haitisun.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "iranherald.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "bignewsnetwork.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "israelherald.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "utahindependent.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "nigeriasun.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "birminghamstar.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "austinglobe.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "orlandoecho.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "europesun.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "londonmercury.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "trinidadtimes.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "chinanationalnews.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "sierraleonetimes.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027",
+    "bignewsnetwork.com/news/279535635/10-impactful-leaders-who-made-their-mark-in-2026-and-are-worth-watching-in-2027",
+    "europesun.com/news/279535604/10-healthcare-leaders-who-stood-out-in-2026-and-are-worth-watching-in-2027",
+    "kenyastar.com/news/279536810/10-visionary-leaders-who-made-a-difference-in-2026-and-are-worth-watching-in-2027",
+    "sierraleonetimes.com/news/279536810/10-visionary-leaders-who-made-a-difference-in-2026-and-are-worth-watching-in-2027"
+   ],
+   "also": [
+    {
+     "source": "iranherald.com",
+     "url": "http://www.iranherald.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027"
+    },
+    {
+     "source": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027"
+    },
+    {
+     "source": "israelherald.com",
+     "url": "http://www.israelherald.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027"
+    },
+    {
+     "source": "utahindependent.com",
+     "url": "http://www.utahindependent.com/news/279535434/10-dynamic-leaders-who-shaped-2026-and-are-worth-watching-in-2027"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  },
+  {
+   "title": "India's semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
+   "url": "http://www.calcuttanews.net/news/279535873/india-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027",
+   "source": "calcuttanews.net",
+   "date": 1798757100000,
+   "text": "",
+   "topic": "AI",
+   "outlets": [
+    "calcuttanews.net",
+    "indiagazette.com",
+    "webindia123.com"
+   ],
+   "keys": [
+    "calcuttanews.net/news/279535873/india-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027",
+    "indiagazette.com/news/279535873/india-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027",
+    "news.webindia123.com/news/Articles/Business/20261231/4539103.html"
+   ],
+   "also": [
+    {
+     "source": "indiagazette.com",
+     "url": "http://www.indiagazette.com/news/279535873/india-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027"
+    },
+    {
+     "source": "webindia123.com",
+     "url": "https://news.webindia123.com/news/Articles/Business/20261231/4539103.html"
+    }
+   ],
+   "points": null,
+   "pointsFrom": null,
+   "comments": null,
+   "discussion": null
+  }
+ ],
+ "failed": [],
+ "world": 191
+}
